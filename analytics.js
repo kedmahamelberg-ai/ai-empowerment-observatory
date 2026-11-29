@@ -78,7 +78,7 @@
   }
 
   function recordVisiblePage() {
-    if (recorded || document.visibilityState !== "visible") return;
+    if (navigator.onLine === false || recorded || document.visibilityState !== "visible") return;
     recorded = true;
     fetch("https://tricsbvxamjzfeckivhz.supabase.co/rest/v1/rpc/observatory_record_page_view", {
       method: "POST",
@@ -117,5 +117,6 @@
     recordVisiblePage();
   });
   document.addEventListener("visibilitychange", recordVisiblePage);
+  window.addEventListener("online", recordVisiblePage);
   recordVisiblePage();
 })();
