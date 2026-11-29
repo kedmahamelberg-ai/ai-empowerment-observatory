@@ -95,3 +95,11 @@ test('counts a cached return once in both systems using the existing tag', () =>
   assert.equal(page.window.dataLayer.filter(call => call[1] === 'page_view').length, 2);
   assert.equal(page.scripts.length, 1);
 });
+
+test('extensionless index pages send the same path to the counter and GA4', () => {
+  const page = openPage({url: site + '/edu/index'});
+  assert.equal(page.requests.length, 1);
+  assert.equal(JSON.parse(page.requests[0].options.body).p_path, '/edu/');
+  const view = page.window.dataLayer.find(call => call[0] === 'event' && call[1] === 'page_view');
+  assert.equal(view[2].page_location, site + '/edu/');
+});

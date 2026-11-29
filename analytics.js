@@ -9,7 +9,7 @@
     "/", "/about/", "/contact/", "/edu/", "/methodology/", "/privacy/",
     "/pro/", "/report/", "/reports/", "/status/"
   ]);
-  const pagePath = location.pathname.replace(/\/index\.html$/, "/");
+  const pagePath = location.pathname.replace(/\/index(?:\.html)?$/, "/");
   if (!pages.has(pagePath)) return;
 
   const namedSources = new Map([
