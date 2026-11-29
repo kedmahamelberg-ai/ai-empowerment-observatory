@@ -6,7 +6,8 @@ import { runInNewContext } from 'node:vm';
 const code = readFileSync(new URL('../analytics.js', import.meta.url), 'utf8');
 const site = 'https://observatory.hamelberg-ai.com';
 
-function openPage({ url = site + '/edu/', referrer = '', hidden = false, userAgent = 'Chrome' } = {}) {
+function openPage({ url = site + '/edu/', referrer = '', hidden = false, online = true, userAgent = 'Chrome' } = {}) {
+  const navigator = { userAgent, onLine: online };
   const requests = [];
   const listeners = new Map();
   const scripts = [];
@@ -20,14 +21,16 @@ function openPage({ url = site + '/edu/', referrer = '', hidden = false, userAge
     removeEventListener: event => listeners.delete(event)
   };
   runInNewContext(code, {
-    window, document, URL, URLSearchParams, location: new URL(url), navigator: { userAgent },
+    window, document, URL, URLSearchParams, location: new URL(url), navigator,
     fetch: (url, options) => {
       requests.push({ url, options });
       return Promise.resolve();
     }
   });
   return {
-    requests, scripts, window, document, restore: persisted => listeners.get('pageshow')({persisted}),
+    requests, scripts, window, document,
+    reconnect() { navigator.onLine = true; listeners.get('online')(); },
+    restore: persisted => listeners.get('pageshow')({persisted}),
     show() {
       document.visibilityState = 'visible';
       listeners.get('visibilitychange')?.();
@@ -102,4 +105,13 @@ test('extensionless index pages send the same path to the counter and GA4', () =
   assert.equal(JSON.parse(page.requests[0].options.body).p_path, '/edu/');
   const view = page.window.dataLayer.find(call => call[0] === 'event' && call[1] === 'page_view');
   assert.equal(view[2].page_location, site + '/edu/');
+});
+
+test('reconnect records an offline page once in both counters', () => {
+  const page = openPage({online: false});
+  assert.equal(page.requests.length, 0);
+  page.reconnect();
+  page.reconnect();
+  assert.equal(page.requests.length, 1);
+  assert.equal(page.window.dataLayer.filter(event => event[1] === 'page_view').length, 1);
 });
