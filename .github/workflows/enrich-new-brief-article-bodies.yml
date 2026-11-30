@@ -85,6 +85,7 @@ jobs:
           AIEO_AI_PROVIDER=local python -m unittest discover -s tests -p 'test_article_body_recovery.py' -v
           AIEO_AI_PROVIDER=local python -m unittest tests/test_article_database_recovery.py -v
           AIEO_AI_PROVIDER=local python -m unittest discover -s tests -p 'test_article_consent.py' -v
+          AIEO_AI_PROVIDER=local python -m unittest discover -s tests -p 'test_syndicated_source_scope.py' -v
 
       - name: Validate private body-evidence contract
         env:

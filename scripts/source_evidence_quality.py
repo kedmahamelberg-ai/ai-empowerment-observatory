@@ -5,7 +5,7 @@ import hashlib
 import re
 from typing import Any
 
-QUALITY_VERSION = "stored_source_quality_v2"
+QUALITY_VERSION = "stored_source_quality_v3"
 ACCESS_GATES = (
     r"you have\s+\d+(?:[.,]\d+)?\s*%\s+of (?:this|the) article",
     r"(?:remaining|reste)\s+\d+(?:[.,]\d+)?\s*%",
@@ -17,12 +17,21 @@ ACCESS_GATES = (
 )
 
 
+def syndicated_summary_only(body: str) -> bool:
+    """A career-advice digest is not the original report it links to."""
+    normalized = re.sub(r"\s+", " ", str(body)).casefold()
+    return all(marker in normalized for marker in (
+        "the story in brief", "what this means for your career", "original reporting"))
+
+
 def assess_body(row: dict[str, Any], *, language: str = "") -> dict[str, Any]:
     body = str(row.get("body_text") or "").strip()
     flags = []
     actual_hash = hashlib.sha256(str(row.get("body_text") or "").encode("utf-8")).hexdigest()
     if not body:
         flags.append("body_missing")
+    if syndicated_summary_only(body):
+        flags.append("syndicated_summary_only")
     if body and row.get("text_sha256") and actual_hash != row["text_sha256"]:
         flags.append("body_hash_mismatch")
     if row.get("paywall_detected") is True or str(row.get("paywall_detected")).lower() == "true":
