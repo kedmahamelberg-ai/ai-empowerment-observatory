@@ -15,6 +15,7 @@ from collections import Counter
 from copy import deepcopy
 from pathlib import Path
 from urllib.parse import urlparse
+from publication_source_reviews import publication_source_views
 
 POLICY = "complete_content_2026_09_v1"
 SCHEMA = "aieo_complete_content_v1"
@@ -83,6 +84,7 @@ def summarize(rows):
 
 
 def build_cohort(release, relationship):
+    release, relationship = publication_source_views(release, relationship)
     for key in ("release_id", "period_start", "period_end"):
         if not release.get(key) or release[key] != relationship.get(key):
             raise ValueError("Cohort inputs differ: " + key)
@@ -144,6 +146,7 @@ def build_cohort(release, relationship):
 
 def brief_export(release, relationship, cohort):
     """An atomic, filtered export. It contains no excluded story or source."""
+    release, relationship = publication_source_views(release, relationship)
     allowed = {row["event_id"]: set(row["eligible_article_ids"]) for row in cohort["records"] if row["eligible"]}
     aids = set().union(*allowed.values()) if allowed else set()
     events = []
