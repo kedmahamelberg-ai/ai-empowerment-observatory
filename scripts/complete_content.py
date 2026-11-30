@@ -46,6 +46,18 @@ def source_check(source, basis):
     quality = (basis.get("source_quality") or {}).get(aid) or {}
     fingerprint = (basis.get("source_fingerprints") or {}).get(aid)
     reasons = []
+    parsed = urlparse(str(source.get("url") or ""))
+    # Career digests are discovery leads, never complete originals. Apply at
+    # publication as well as extraction, so old snapshots cannot bypass it.
+    if parsed.hostname in {"lsbr.uk", "www.lsbr.uk"} and parsed.path.startswith("/news/"):
+        reasons.append("syndicated_digest_not_original")
+    stale = {
+        "www.concordia.ca": "/research/learning-performance/projects/theme-1-1.html",
+        "www.dfmc.com.cn": "/dfmc/kjcx/tyzn/tjdmx/index.html",
+        "www.umontpellier.fr": "/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit",
+    }
+    if stale.get(parsed.hostname) == parsed.path.rstrip("/"):
+        reasons.append("original_news_date_unverified")
     if quality.get("usable_complete_body") is not True or quality.get("flags"):
         reasons.append("complete_body_unavailable")
     if not isinstance(fingerprint, str) or not SHA256.fullmatch(fingerprint) or fingerprint != quality.get("body_sha256"):

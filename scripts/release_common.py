@@ -152,6 +152,9 @@ def parse_date(value: Any) -> date | None:
 
 
 def date_for_article(row: dict[str, Any]) -> date | None:
+    review = (row.get("source_metadata") or {}).get("source_review") or {}
+    if review.get("publication_date_status") == "unverified":
+        return None
     return (
         parse_date(row.get("published_at"))
         or parse_date(row.get("first_seen_at"))
