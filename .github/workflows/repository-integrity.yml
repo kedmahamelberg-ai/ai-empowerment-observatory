@@ -155,5 +155,6 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_article_infographic.py' -v
           python -m unittest discover -s tests -p 'test_article_database_recovery.py' -v
+          python -m unittest discover -s tests -p 'test_syndicated_source_scope.py' -v
       - name: Exercise both dependency boundaries
         run: python -m unittest discover -s tests -p 'test_dependency_profiles.py' -v

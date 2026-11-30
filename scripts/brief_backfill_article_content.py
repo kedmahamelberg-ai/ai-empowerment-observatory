@@ -39,7 +39,7 @@ USER_AGENT = "AIEOResearchBot/1.2 (+https://observatory.hamelberg-ai.com/methodo
 ROBOTS_TIMEOUT = (5, 10)
 TDM_TIMEOUT = (5, 10)
 ARTICLE_TIMEOUT = (10, 30)
-from source_evidence_quality import assess_body
+from source_evidence_quality import assess_body, syndicated_summary_only
 import article_recovery_support as recovery
 from article_consent import needs_consent_browser
 MIN_WORDS = MIN_FULL_BODY_EVIDENCE_UNITS
@@ -844,6 +844,10 @@ def extract_html_result(html, result, *, consent_checked=False):
         return {**result, "outcome": "blocked_paywall_or_login", "paywall_detected": True}
     if recovery.abstract_only(html):
         return {**result, "outcome": "abstract_only"}
+    # Check the page before extractors can strip the digest's scope labels.
+    # A linked original needs its own identity, access and full-body checks.
+    if syndicated_summary_only(recovery.visible_text(html)):
+        return {**result, "outcome": "syndicated_summary_only"}
     picked = choose_best_extraction(html, result.get("final_url", ""))
     if picked["word_count"] < MIN_WORDS:
         from article_infographic import image_article, ocr_image
