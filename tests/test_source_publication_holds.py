@@ -8,7 +8,7 @@ from release_common import date_for_article
 class SourcePublicationHoldTests(unittest.TestCase):
     def test_digest_cannot_qualify_even_with_old_full_body_flag(self):
         basis = {"source_quality": {"a": {"usable_complete_body": True, "flags": [], "body_sha256": "a"*64}}, "source_fingerprints": {"a": "a"*64}}
-        result = source_check({"article_id": "a", "url": "https://www.lsbr.uk/news/a"}, basis)
+        result = source_check({"article_id": "a", "url": "https://www.lsbr.uk/news/503b-fda-inspection-surge-driven-by-artificial-intelligence"}, basis)
         self.assertFalse(result["eligible"])
         self.assertIn("syndicated_digest_not_original", result["reason_codes"])
 
