@@ -1,0 +1,40 @@
+{
+  "schema_version": "aieo_source_identity_reviews_v1",
+  "release_id": "2026-W48",
+  "records": [
+    {
+      "event_id": "0aec79b8-fbba-44c8-ba2c-d20803ec1534",
+      "article_id": "e7275ca5a8129cb306334bcb071ca960",
+      "previous_url": "https://www.lsbr.uk/news/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies",
+      "previous_body_sha256": "2bb5764f4f1837c7512a659deb80c0231ffffe50129202ba5812d64f777fa37a",
+      "source_url": "https://bioengineer.org/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies/",
+      "publisher": "Bioengineer.org",
+      "headline": "Delphi Study Reveals How Artificial Intelligence Reshapes Foundational Human Competencies",
+      "published_date": "2026-11-28",
+      "body_sha256": "2a32196992dca24ec97820f6461aab21f2be17e16a39c8ce07f95e130a4c2969",
+      "characters": 13781,
+      "source_language": "en",
+      "review_origin": "source_reviewed_agent",
+      "source_reading_complete": true,
+      "source_note": "The full original reports a five-round expert survey, not observed employment outcomes. It distinguishes current narrow AI from hypothetical general AI; projected skill relevance varies across competencies.",
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "mixed",
+          "evidence": "Experts expected reasoning skills to become more important and foreign-language skills less important under AI scenarios. These are expectations about future skill needs."
+        },
+        "ai": {
+          "direction": "none",
+          "evidence": "The study compares current task-specific AI with hypothetical general AI."
+        },
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "evidence_complete": true,
+        "unresolved_reason": ""
+      }
+    }
+  ]
+}

@@ -16,6 +16,8 @@ on:
       - 'scripts/search_metadata.py'
       - 'scripts/build_public_site.py'
       - 'scripts/complete_content.py'
+      - 'scripts/publication_source_reviews.py'
+      - 'validation/source-identity-reviews.json'
       - 'scripts/source_evidence_quality.py'
       - 'scripts/public_directional_release.py'
       - 'index.html'
