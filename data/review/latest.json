@@ -2,14 +2,14 @@
   "meta": {
     "stage": "7A.2",
     "status": "unclassified review candidates",
-    "run_key": "run_20261130T034017Z",
-    "run_id": "cb9fcf96-c14b-45e5-9ee3-c0f6d4a8c320",
-    "collected_at": "2026-11-30T03:40:17.479672Z",
+    "run_key": "run_20261130T052803Z",
+    "run_id": "ebe8dcbb-5cbd-4f19-9da8-3b8b466e927a",
+    "collected_at": "2026-11-30T05:28:03.599483Z",
     "run_date": "2026-11-30",
     "successful_searches": 6,
     "configured_searches": 6,
     "candidate_count_before_global_deduplication": 180,
-    "candidate_count_after_global_deduplication": 164,
+    "candidate_count_after_global_deduplication": 156,
     "private_history": "Supabase PostgreSQL + private raw-news bucket",
     "warning": "These are discovery results, not validated AI-empowerment events. Search market does not establish event country."
   },
@@ -22,9 +22,9 @@
       "status": "success",
       "raw_result_count": 100,
       "normalized_candidate_count": 30,
-      "serpapi_search_id": "6b0cf02296162127a75f0906",
+      "serpapi_search_id": "6b0d0964d757f36ab3a52aa5",
       "google_news_url": "https://news.google.com/search?q=%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+%22AI+policy%22+OR+%22AI+regulation%22+OR+%22AI+model%22%29+when%3A8d&hl=en&gl=US",
-      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T034017Z/usa-en.json"
+      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T052803Z/usa-en.json"
     },
     {
       "country": "China",
@@ -34,9 +34,9 @@
       "status": "success",
       "raw_result_count": 100,
       "normalized_candidate_count": 30,
-      "serpapi_search_id": "6b0cf027346aa6fc455203f9",
+      "serpapi_search_id": "6b0d0967758ad40978b0954a",
       "google_news_url": "https://news.google.com/search?q=%28%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+%E7%94%9F%E6%88%90%E5%BC%8F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B+OR+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9B%91%E7%AE%A1+OR+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%94%BF%E7%AD%96%29+when%3A8d&hl=zh-cn&gl=CN",
-      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T034017Z/chn-zh-cn.json"
+      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T052803Z/chn-zh-cn.json"
     },
     {
       "country": "United Kingdom",
@@ -46,9 +46,9 @@
       "status": "success",
       "raw_result_count": 100,
       "normalized_candidate_count": 30,
-      "serpapi_search_id": "6b0cf02a0a76672115120025",
+      "serpapi_search_id": "6b0d096ba97f52db03b387c5",
       "google_news_url": "https://news.google.com/search?q=%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+%22AI+policy%22+OR+%22AI+regulation%22+OR+%22AI+model%22%29+when%3A8d&hl=en&gl=UK",
-      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T034017Z/gbr-en.json"
+      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T052803Z/gbr-en.json"
     },
     {
       "country": "France",
@@ -58,9 +58,9 @@
       "status": "success",
       "raw_result_count": 100,
       "normalized_candidate_count": 30,
-      "serpapi_search_id": "6b0cf02e27e2c1fe62622447",
+      "serpapi_search_id": "6b0d0972a5b1160db897e011",
       "google_news_url": "https://news.google.com/search?q=%28%22intelligence+artificielle%22+OR+%22IA+g%C3%A9n%C3%A9rative%22+OR+%22r%C3%A9glementation+de+l%E2%80%99IA%22+OR+%22politique+de+l%E2%80%99IA%22+OR+%22mod%C3%A8le+d%E2%80%99IA%22%29+when%3A8d&hl=fr&gl=FR",
-      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T034017Z/fra-fr.json"
+      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T052803Z/fra-fr.json"
     },
     {
       "country": "Canada",
@@ -70,9 +70,9 @@
       "status": "success",
       "raw_result_count": 100,
       "normalized_candidate_count": 30,
-      "serpapi_search_id": "6b0cf036bad3e112587c02f5",
+      "serpapi_search_id": "6b0d0975eabc4d2d8e300364",
       "google_news_url": "https://news.google.com/search?q=%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+%22AI+policy%22+OR+%22AI+regulation%22+OR+%22AI+model%22%29+when%3A8d&hl=en&gl=CA",
-      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T034017Z/can-en.json"
+      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T052803Z/can-en.json"
     },
     {
       "country": "Canada",
@@ -82,13 +82,40 @@
       "status": "success",
       "raw_result_count": 100,
       "normalized_candidate_count": 30,
-      "serpapi_search_id": "6b0cf0393ee5df0b7127f162",
+      "serpapi_search_id": "6b0d0982cf83f959a1dad8ed",
       "google_news_url": "https://news.google.com/search?q=%28%22intelligence+artificielle%22+OR+%22IA+g%C3%A9n%C3%A9rative%22+OR+%22politique+de+l%E2%80%99IA%22+OR+%22r%C3%A9glementation+de+l%E2%80%99IA%22+OR+%22mod%C3%A8le+d%E2%80%99IA%22%29+when%3A8d&hl=fr&gl=CA",
-      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T034017Z/can-fr.json"
+      "raw_storage_path": "serpapi/google-news/2026/11/30/run_20261130T052803Z/can-fr.json"
     }
   ],
   "errors": [],
   "candidates": [
+    {
+      "id": "4f20986fd35b7d3fbf7b",
+      "title": "上海交大重庆人工智能研究院六款创新平台与产品集中发布",
+      "link": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621614.html",
+      "publisher": "中国科技网",
+      "iso_date": "2026-11-30T04:24:35Z",
+      "displayed_date": "11/30/2026, 04:24 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWFlbk5mZWpCcWJHMVNTMGxCVFJDekFSaWFBaWdCTWdZVlVvSnNKUWs",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "China",
+          "iso2": "CN",
+          "iso3": "CHN",
+          "language": "zh-cn",
+          "rank": 13,
+          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
     {
       "id": "af7e68d732c9eced1e4c",
       "title": "八闽开新局丨福建人工智能产业加速布局 赋能实体经济提质增效",
@@ -100,7 +127,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -111,7 +138,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 30,
+          "rank": 29,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -127,7 +154,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -138,7 +165,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 25,
+          "rank": 24,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -154,7 +181,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -165,7 +192,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 13,
+          "rank": 11,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -181,7 +208,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -192,7 +219,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 20,
+          "rank": 19,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -208,7 +235,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -219,35 +246,8 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 27,
+          "rank": 21,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "fda3439cc06eaf1c7b71",
-      "title": "Comment magasiner en ligne sans tomber dans les pièges de l’IA?",
-      "link": "https://www.ledevoir.com/economie/consommation/1028636/comment-magasiner-ligne-tomber-pieges-ia",
-      "publisher": "Le Devoir",
-      "iso_date": "2026-11-30T00:41:46Z",
-      "displayed_date": "11/30/2026, 12:41 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUlRV2RTZFZOUGMxcDJlRW8wVFJDM0FSaVRBaWdCTWdhaGNvaU5OUVE",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "fr",
-          "rank": 11,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -262,7 +262,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -273,7 +273,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 13,
+          "rank": 15,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -289,7 +289,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -300,23 +300,23 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 15,
+          "rank": 12,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
     },
     {
-      "id": "83faa9650faa572ec145",
-      "title": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks",
-      "link": "https://www.theglobeandmail.com/investing/markets/stocks/UBER-N/pressreleases/9050288/billionaire-investor-bill-ackman-has-invested-32-of-pershing-square-s-20-5-billion-stock-portfolio-in-just-3-artificial-intelligence-ai-stocks",
-      "publisher": "The Globe and Mail",
-      "iso_date": "2026-11-29T22:20:21Z",
-      "displayed_date": "11/29/2026, 10:20 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVBjSGh3Tm5rd1NtWjFaMEpzVFJDUUF4allCQ2dLTWdiQkVvRXpXUUk",
+      "id": "fda3439cc06eaf1c7b71",
+      "title": "Comment magasiner en ligne sans tomber dans les pièges de l’IA?",
+      "link": "https://www.ledevoir.com/economie/consommation/1028636/comment-magasiner-ligne-tomber-pieges-ia",
+      "publisher": "Le Devoir",
+      "iso_date": "2026-11-29T21:52:00Z",
+      "displayed_date": "11/29/2026, 09:52 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUlRV2RTZFZOUGMxcDJlRW8wVFJDM0FSaVRBaWdCTWdhaGNvaU5OUVE",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -326,9 +326,9 @@
           "country": "Canada",
           "iso2": "CA",
           "iso3": "CAN",
-          "language": "en",
-          "rank": 25,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+          "language": "fr",
+          "rank": 5,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -343,7 +343,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -354,7 +354,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 17,
+          "rank": 14,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -370,16 +370,16 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
       "notes": "",
       "matched_searches": [
         {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
+          "country": "United States",
+          "iso2": "US",
+          "iso3": "USA",
           "language": "en",
           "rank": 29,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
@@ -397,7 +397,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -408,7 +408,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 20,
+          "rank": 26,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -424,7 +424,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -435,34 +435,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 17,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "a655f86fc1e277a3d5de",
-      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-      "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-      "publisher": "Decrypt",
-      "iso_date": "2026-11-29T16:01:02Z",
-      "displayed_date": "11/29/2026, 04:01 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWpjRjl5WXpoUFlUUkpMVGN0VFJDb0FSaXNBaWdCTWdhbFZKQ3RKUWM",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 25,
+          "rank": 22,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -478,7 +451,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -489,7 +462,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 21,
+          "rank": 23,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -505,7 +478,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -516,61 +489,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 18,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "dc23d65b417fa131d32f",
-      "title": "NH's Business: Artificial Intelligence changing the way N...",
-      "link": "https://www.lsbr.uk/news/nh-s-business-artificial-intelligence-changing-the-way-new-hampshire-businesses-operate-2",
-      "publisher": "London School of Business and Research (LSBR)",
-      "iso_date": "2026-11-29T14:25:00Z",
-      "displayed_date": "11/29/2026, 02:25 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNHlORXhtVUU0eE1HeFJTazU1VFJDZkF4ampCU2dLTWdZQk1aakNtQWs",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 23,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "b15d37bbda5e278bc845",
-      "title": "From Pixels to Practice: Artificial Intelligence-Integrated Three-Dimensional Printing of Patient-Specific Congenital Heart Models for Surgical Planning and Training",
-      "link": "https://www.cureus.com/articles/549881-from-pixels-to-practice-artificial-intelligence-integrated-three-dimensional-printing-of-patient-specific-congenital-heart-models-for-surgical-planning-and-training",
-      "publisher": "Cureus",
-      "iso_date": "2026-11-29T14:19:11Z",
-      "displayed_date": "11/29/2026, 02:19 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNXNVVE5VWDA5UlEyVk9kbUpMVFJEbEF4ajRCQ2dLTWdrQkFJcUdHZVl0QkFN",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 28,
+          "rank": 15,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -586,7 +505,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -597,7 +516,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 19,
+          "rank": 16,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -613,7 +532,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -624,7 +543,7 @@
           "iso2": "US",
           "iso3": "USA",
           "language": "en",
-          "rank": 28,
+          "rank": 30,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -640,7 +559,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -659,7 +578,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 10,
+          "rank": 4,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         },
         {
@@ -667,7 +586,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 22,
+          "rank": 24,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -683,7 +602,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -694,7 +613,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 28,
+          "rank": 29,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -710,7 +629,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -721,35 +640,35 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 19,
+          "rank": 13,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
     {
-      "id": "63b9d1f4c9e9d08e4be0",
-      "title": "Le boom boursier de l’intelligence artificielle vacille sous l’effet des taux élevés et des financements circulaires",
-      "link": "https://www.letemps.ch/economie/finance/le-boom-boursier-de-l-intelligence-artificielle-vacille-sous-l-effet-des-taux-eleves-et-des-financements-circulaires",
-      "publisher": "Le Temps",
-      "iso_date": "2026-11-29T09:13:19Z",
-      "displayed_date": "11/29/2026, 09:13 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNWpOalJuWW5obFV6bDBZWHBvVFJDZkF4amlCU2dLTWdrVlE0YU9QU1NhNndF",
+      "id": "61e5885fddac1a7fdec3",
+      "title": "Intelligence artificielle : et si l’Europe imposait ses règles au reste du monde ?",
+      "link": "https://www.wedemain.fr/societe-de-demain/nouvelles-technologies/intelligence-artificielle-et-si-leurope-imposait-ses-regles-au-reste-du-monde-1162222",
+      "publisher": "we demain",
+      "iso_date": "2026-11-29T09:09:36Z",
+      "displayed_date": "11/29/2026, 09:09 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iJ0NnNTZVMFI0WW5wU1ptazBaVU5zVFJEUUJCaUdCQ2dLTWdPUll4UQ",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
       "notes": "",
       "matched_searches": [
         {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
           "language": "fr",
-          "rank": 30,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
+          "rank": 26,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -764,7 +683,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -791,7 +710,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -802,34 +721,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 5,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "80581912dbce9ecdc9da",
-      "title": "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
-      "link": "https://www.cureus.com/articles/551896-the-dermatologist-standard-a-proposed-framework-for-evaluating-consumer-skin-analysis-artificial-intelligence-models",
-      "publisher": "Cureus",
-      "iso_date": "2026-11-29T06:10:33Z",
-      "displayed_date": "11/29/2026, 06:10 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iJ0NnNW1lakJOWDNsQ01YSkdhaTAzVFJDVkF4ajJCU2dLTWdNQlV4SQ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 27,
+          "rank": 1,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -845,7 +737,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -864,7 +756,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 11,
+          "rank": 5,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         },
         {
@@ -872,34 +764,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 9,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "24045ce1a67694ab0ad7",
-      "title": "503B FDA Inspection Surge Driven by Artificial Intelligence",
-      "link": "https://www.lsbr.uk/news/503b-fda-inspection-surge-driven-by-artificial-intelligence",
-      "publisher": "London School of Business and Research (LSBR)",
-      "iso_date": "2026-11-29T05:00:00Z",
-      "displayed_date": "11/29/2026, 05:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNVpTWEJrV2pGUVZ6TXdZWGRtVFJDUUF4allCQ2dLTWdrQklJalVrQ3FpckFF",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 30,
+          "rank": 5,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -915,7 +780,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -926,14 +791,14 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 9,
+          "rank": 10,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
     },
     {
-      "id": "31eef14f34de65a896cf",
-      "title": "Trump erupts at Fox host for not using ‘SI’ when talking about artificial intelligence",
+      "id": "3fef95c06a55793cc520",
+      "title": "Trump erupts at Fox host for not using ‘SI’ when talking about AI",
       "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-super-artificial-intelligence-fox-b3093332.html",
       "publisher": "The Independent",
       "iso_date": "2026-11-28T22:45:00Z",
@@ -942,7 +807,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -953,7 +818,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 15,
+          "rank": 27,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -969,7 +834,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -980,7 +845,7 @@
           "iso2": "US",
           "iso3": "USA",
           "language": "en",
-          "rank": 24,
+          "rank": 25,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -996,7 +861,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1007,7 +872,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 18,
+          "rank": 23,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1023,7 +888,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1034,7 +899,34 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 22,
+          "rank": 29,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "c8403f038b70bf163d02",
+      "title": "The Human Limitation of Artificial Intelligence",
+      "link": "https://www.cpapracticeadvisor.com/2026/11/28/the-human-limitation-of-artificial-intelligence/194750",
+      "publisher": "CPA Practice Advisor",
+      "iso_date": "2026-11-28T20:49:25Z",
+      "displayed_date": "11/28/2026, 08:49 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNU9ZemN0TTFCSFFUUkNlbUpxVFJEU0F4aVRCU2dLTWdZTmNZeXZNQWM",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "iso3": "USA",
+          "language": "en",
+          "rank": 23,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1050,7 +942,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1077,7 +969,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1088,7 +980,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 25,
+          "rank": 18,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -1104,7 +996,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1123,34 +1015,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 16,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "d4651392d8f64c8393f9",
-      "title": "Black Friday's hottest new shopper? Artificial intelligence.",
-      "link": "https://www.lsbr.uk/news/black-friday-s-hottest-new-shopper-artificial-intelligence",
-      "publisher": "London School of Business and Research (LSBR)",
-      "iso_date": "2026-11-28T15:36:00Z",
-      "displayed_date": "11/28/2026, 03:36 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNHhPRk5RYlhsUFRYbGtUM3BCVFJEV0FSajhBaWdLTWdZdFJaU3VKUWc",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 27,
+          "rank": 13,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1166,7 +1031,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1177,7 +1042,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 12,
+          "rank": 6,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1193,7 +1058,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1204,7 +1069,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 6,
+          "rank": 5,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -1220,7 +1085,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1247,7 +1112,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1264,56 +1129,29 @@
       ]
     },
     {
-      "id": "3e00df67c3a98b0058a0",
-      "title": "Delphi Study Reveals How Artificial Intelligence Reshapes Foundational Human Competencies",
-      "link": "https://www.lsbr.uk/news/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies",
-      "publisher": "London School of Business and Research (LSBR)",
-      "iso_date": "2026-11-28T07:48:00Z",
-      "displayed_date": "11/28/2026, 07:48 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNURTekpGUWs4dE4xWTVkekY2VFJDZUF4amxCU2dLTWdZaE00d3ptUWs",
+      "id": "49348ce9ff54aa48cf12",
+      "title": "SMS politiques, données personnelles, intelligence artificielle… Comment la bataille du ciblage politique a évolué pour devenir omniprésente et diffuse à l'aube de l'élection présidentielle de 2027",
+      "link": "https://www.bfmtv.com/tech/actualites/reseaux-sociaux/sms-politiques-donnees-personnelles-intelligence-artificielle-comment-la-bataille-du-ciblage-politique-a-evolue-pour-devenir-omnipresente-et-diffuse-a-l-aube-des-elections-presidentielles-de-2027_AV-202611280220.html",
+      "publisher": "BFM",
+      "iso_date": "2026-11-28T08:53:34Z",
+      "displayed_date": "11/28/2026, 08:53 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXBkblJWZG5Rd1kxbDNNV2hXVFJDZkF4ampCU2dLTWdhbFFvcFBLUWM",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
       "notes": "",
       "matched_searches": [
         {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 26,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "e0ff02ff2ed0eecbf961",
-      "title": "How Artificial Intelligence Is Reshaping University Assessment",
-      "link": "https://al-fanarmedia.org/2026/11/how-artificial-intelligence-is-reshaping-university-assessment",
-      "publisher": "Al-Fanar Media",
-      "iso_date": "2026-11-28T07:24:01Z",
-      "displayed_date": "11/28/2026, 07:24 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVJMVGhaUzI1MlNVMWhiMUZ3VFJEc0F4andCQ2dLTWdhcFJaak5vUWc",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 26,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 25,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -1328,7 +1166,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1339,7 +1177,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 19,
+          "rank": 25,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1355,7 +1193,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1366,7 +1204,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 14,
+          "rank": 16,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1382,7 +1220,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1393,7 +1231,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 21,
+          "rank": 14,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -1402,14 +1240,14 @@
       "id": "66b61affca321f1b678b",
       "title": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/attention-aux-fausses-publicites-generees-par-intelligence-artificielle-pendant-le-black-friday_8303706.html",
-      "publisher": "Franceinfo",
+      "publisher": "franceinfo",
       "iso_date": "2026-11-28T06:55:38Z",
       "displayed_date": "11/28/2026, 06:55 AM, +0000 UTC",
       "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWlhV3hZV1dnMVdtVjVlR1JRVFJEekFSaXdBeWdLTWdZcFpKU05MUWM",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1420,7 +1258,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 16,
+          "rank": 9,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -1436,7 +1274,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1447,7 +1285,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 16,
+          "rank": 20,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1463,7 +1301,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1490,7 +1328,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1501,7 +1339,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 7,
+          "rank": 1,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         },
         {
@@ -1509,7 +1347,34 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 23,
+          "rank": 25,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "3354e7af9ad69fc6b4d5",
+      "title": "Generative Artificial Intelligence Reshapes Academic Publishing and Strains Peer Review Integrity",
+      "link": "https://www.lsbr.uk/news/generative-artificial-intelligence-reshapes-academic-publishing-and-strains-peer-review-integrity",
+      "publisher": "London School of Business and Research (LSBR)",
+      "iso_date": "2026-11-27T23:02:00Z",
+      "displayed_date": "11/27/2026, 11:02 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUVVRUZ1VGpoWGNWbFphVTgxVFJDZUF4amxCU2dLTWdZQlVwS2xwZ2M",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 24,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1525,7 +1390,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1536,7 +1401,61 @@
           "iso2": "US",
           "iso3": "USA",
           "language": "en",
-          "rank": 21,
+          "rank": 22,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "bb9a5c2e7ad7e56a5f84",
+      "title": "BigBear.ai vs. Cerebras Systems: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+      "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Motley%20Fool/9036538/bigbear-ai-vs-cerebras-systems-which-artificial-intelligence-stock-is-a-better-buy-for-2027",
+      "publisher": "The Globe and Mail",
+      "iso_date": "2026-11-27T19:26:33Z",
+      "displayed_date": "11/27/2026, 07:26 PM, +0000 UTC",
+      "thumbnail": null,
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 17,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "0cb6ad857e2fccb5dbd0",
+      "title": "Global AI Regulation: EU AI Act, U.S., UK, China, And Key Compliance Risks For Companies",
+      "link": "https://www.legal500.com/intelligence/united-states/technology/global-ai-regulation-eu-ai-act-us-uk-china-and-key-compliance-risks-for-companies",
+      "publisher": "Legal 500",
+      "iso_date": "2026-11-27T18:59:22Z",
+      "displayed_date": "11/27/2026, 06:59 PM, +0000 UTC",
+      "thumbnail": null,
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 2,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1552,7 +1471,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1579,7 +1498,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1590,8 +1509,35 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 6,
+          "rank": 3,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "26a9949b2b127f9ddf7d",
+      "title": "Grande Sécu, intelligence artificielle : La CFE-CGC Assurance veut peser dans le débat politique à l’approche de 2027",
+      "link": "https://www.argusdelassurance.com/acteurs-institutionnels/partenaires-sociaux/cfe-cgc/grande-secu-intelligence-artificielle-la-cfe-cgc-assurance-veut-peser-dans-le-debat-politique-a-lapproche-de-2027.OIBYDKU74RDC5PQCHTNFSB7FRQ.html",
+      "publisher": "L'Argus de l'assurance",
+      "iso_date": "2026-11-27T18:42:13Z",
+      "displayed_date": "11/27/2026, 06:42 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUliRlJpT0RWNGVIZE5ObGxIVFJEb0FoaWNCQ2dLTWdhWlY1SkpvZ2c",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 17,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -1606,7 +1552,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1617,23 +1563,23 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 5,
+          "rank": 4,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
     {
-      "id": "ed44ece42f33cac65455",
-      "title": "Paris Paloma tackles Greek mythology, generative AI in her second album 'The Fatal Flaw'",
-      "link": "https://www.france24.com/en/tv-shows/arts24/20261127-paris-paloma-tackles-greek-mythology-generative-ai-in-her-second-album-the-fatal-flaw",
-      "publisher": "France 24",
-      "iso_date": "2026-11-27T17:25:27Z",
-      "displayed_date": "11/27/2026, 05:25 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXRWSGM1WTJnM2FIVXdPRUUwVFJDZkF4ampCU2dLTWdZcFJwcnRIUWs",
+      "id": "748496a0ee68c238a5f4",
+      "title": "When everyone says AI, mostly they mean generative AI",
+      "link": "https://www.accountancydaily.co/when-everyone-says-ai-mostly-they-mean-generative-ai",
+      "publisher": "Business & Accountancy Daily",
+      "iso_date": "2026-11-27T16:25:16Z",
+      "displayed_date": "11/27/2026, 04:25 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNXNSRzl4ZW1sVU5taFlSV1ZtVFJDN0F4aTBCU2dLTWdrZFE0UXNwU2h6dHdB",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1644,7 +1590,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 29,
+          "rank": 7,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1660,7 +1606,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1671,7 +1617,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 14,
+          "rank": 18,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1687,7 +1633,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1698,8 +1644,35 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 24,
+          "rank": 16,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "b8c6f67ff25a6a301f89",
+      "title": "Trustee’s view | Shaping changes from AI",
+      "link": "https://www.newcivilengineer.com/ice/trustees-view-shaping-changes-from-ai-27-11-2026",
+      "publisher": "New Civil Engineer",
+      "iso_date": "2026-11-27T14:53:07Z",
+      "displayed_date": "11/27/2026, 02:53 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXVZM055VTFaM09FOVpZbE5QVFJEREF4aW9CU2dLTWdZQklJU3p5QU0",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 14,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
     },
@@ -1714,7 +1687,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1725,7 +1698,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 29,
+          "rank": 28,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -1741,7 +1714,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1752,7 +1725,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 20,
+          "rank": 21,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -1768,7 +1741,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1779,7 +1752,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 21,
+          "rank": 28,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -1795,7 +1768,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1822,7 +1795,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1833,8 +1806,205 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 15,
+          "rank": 17,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "6a60df1f3a454fc341ab",
+      "title": "AI regulation is still evolving. Governance cannot wait",
+      "link": "https://www.techradar.com/pro/ai-regulation-is-still-evolving-governance-cannot-wait",
+      "publisher": "TechRadar",
+      "iso_date": "2026-11-27T12:04:15Z",
+      "displayed_date": "11/27/2026, 12:04 PM, +0000 UTC",
+      "thumbnail": null,
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 9,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "f52ae251462bd1d8a586",
+      "title": "L’IA générative récompense ceux qui osent se réorganiser",
+      "link": "https://www.silicon.fr/data-ia-1372/lia-generative-recompense-ceux-qui-osent-se-reorganiser-230714",
+      "publisher": "Silicon.fr",
+      "iso_date": "2026-11-27T12:00:39Z",
+      "displayed_date": "11/27/2026, 12:00 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNTRVMEpMTFc5dFdqazNjbmN0VFJDREJCalRCQ2dLTWdhdFpJNlBMUWM",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 10,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "8125d1ad545e00c561b8",
+      "title": "The Meat Forum highlights innovation, artificial intelligence and consumer confidence as key to the future of the meat industry",
+      "link": "https://www.irta.cat/en/noticia/the-meat-forum-highlights-innovation-artificial-intelligence-and-consumer-confidence-as-key-to-the-future-of-the-meat-industry",
+      "publisher": "IRTA",
+      "iso_date": "2026-11-27T11:46:02Z",
+      "displayed_date": "11/27/2026, 11:46 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNHpSeTFDY0VsSU5rcG9aamRLVFJDM0F4aTZCU2dLTWdhQllZaE9wUVE",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 13,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 29,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "022b7427e81fb6f3576e",
+      "title": "Genesis AI Corp. (CN:AIG) Faces Downside Pressure as Investors Reassess Artificial Intelligence Applications",
+      "link": "https://kalkine.ca/news/artificial-intelligence/genesis-ai-corp-cnaig-faces-downside-pressure-as-investors-reassess-artificial-intelligence-applications",
+      "publisher": "kalkine.ca",
+      "iso_date": "2026-11-27T11:27:00Z",
+      "displayed_date": "11/27/2026, 11:27 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUdhbFJ0TmtkZmNuWkpVV2x6VFJEZUFoaVBCU2dLTWdZQklJNHZGUW8",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 9,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "5d8e28eb53dedaa8201b",
+      "title": "When The Model Becomes The Crime Scene — Responding When An AI Model Is Compromise",
+      "link": "https://www.legal500.com/intelligence/united-states/technology/when-the-model-becomes-the-crime-scene-responding-when-an-ai-model-is-compromise",
+      "publisher": "Legal 500",
+      "iso_date": "2026-11-27T11:00:44Z",
+      "displayed_date": "11/27/2026, 11:00 AM, +0000 UTC",
+      "thumbnail": null,
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 19,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "9e4ab042a93ed9de427a",
+      "title": "University of Bedfordshire appoints two new professors in artificial intelligence and higher education",
+      "link": "https://www.lutontoday.co.uk/your-world/university-of-bedfordshire-appoints-two-new-professors-in-artificial-intelligence-and-higher-education-9377935",
+      "publisher": "Luton Today",
+      "iso_date": "2026-11-27T11:00:00Z",
+      "displayed_date": "11/27/2026, 11:00 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNTBjek5KTlRFeWVFczFjMHBCVFJDckF4aUFCU2dLTWdtSlFKeTNuR201S1FJ",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 15,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "9c44fdb6506d373a2865",
+      "title": "Intelligence artificielle : Comment certains pays apprennent l'éthique à l'IA",
+      "link": "https://www.lecanardenchaine.fr/technologie-sciences/55480-comment-certains-pays-apprennent-l-ethique-a-l-ia",
+      "publisher": "Le Canard enchaîné",
+      "iso_date": "2026-11-27T10:59:00Z",
+      "displayed_date": "11/27/2026, 10:59 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWhUMnRRTld4MFVGRk9kRGx0VFJDNkF4aTJCU2dLTWdZUk00NXRIUWs",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 14,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -1849,7 +2019,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1860,7 +2030,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 10,
+          "rank": 11,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -1876,7 +2046,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1887,7 +2057,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 26,
+          "rank": 20,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -1903,7 +2073,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1914,7 +2084,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 14,
+          "rank": 17,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -1930,7 +2100,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1957,7 +2127,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1984,7 +2154,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -1995,7 +2165,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 18,
+          "rank": 12,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -2011,212 +2181,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 10,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "883876f8d3635af3f1c3",
-      "title": "GTA VI et intelligence artificielle : ce que dit vraiment la déclaration",
-      "link": "https://www.neoteo.com/fr/gta-vi-et-intelligence-artificielle-ce-que-dit-vraiment-la-declaration",
-      "publisher": "NeoTeo",
-      "iso_date": "2026-11-27T08:00:00Z",
-      "displayed_date": "11/27/2026, 08:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iMkNnNVFRemRxVEdOR2VYcGFibE0yVFJDZEF4am1CU2dLTWdzQk1vWkFtcVZEOEFqeTJB",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "fr",
-          "rank": 29,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "690e4037de887a5e6fd1",
-      "title": "Artificial intelligence - Reasoning, Algorithms, Automation",
-      "link": "https://www.britannica.com/technology/artificial-intelligence/Reasoning",
-      "publisher": "Britannica",
-      "iso_date": "2026-11-27T08:00:00Z",
-      "displayed_date": "11/27/2026, 08:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNVdZa2hpWW1RNGRWcFBSVEJGVFJDcUJCaXFCQ2dLTWdrQlFvejBsR25na0FF",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 13,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        },
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 11,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "d5bd3d0bf04d6137ce59",
-      "title": "AI Act",
-      "link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "publisher": "Shaping Europe’s digital future",
-      "iso_date": "2026-11-27T08:00:00Z",
-      "displayed_date": "11/27/2026, 08:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNDFNVUZ6V0ZOT1RuaEpOSFI2VFJDeEFSaWNBaWdCTWdZVlZvaEpyZ1E",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 1,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        },
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 12,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "c014cdf50405186b8731",
-      "title": "IA agentique : les TPE et PME séduites par les gains de productivité, mais encore prudentes",
-      "link": "https://www.ipsos.com/fr-fr/meta-ia-agentique-petites-entreprises-france",
-      "publisher": "Ipsos",
-      "iso_date": "2026-11-27T07:55:00Z",
-      "displayed_date": "11/27/2026, 07:55 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNWpRbkZ4U1hGU2JYTm9kazVTVFJETEFSajRBU2dCTWdreEVKcHZIYWtHeFFJ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 28,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "577d9d3ba3d6fd76b377",
-      "title": "杭州未来科技城：大模型产业何以集聚成势",
-      "link": "http://www.news.cn/liangzi/20261127/e688062c51ed49d7abf6cc55b8301518/c.html",
-      "publisher": "新华网",
-      "iso_date": "2026-11-27T07:32:32Z",
-      "displayed_date": "11/27/2026, 07:32 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNHpXVXBoWTIxTlVHWlpTMWxtVFJDM0FSaVRBaWdCTWdZQm9JS3VQUVk",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "China",
-          "iso2": "CN",
-          "iso3": "CHN",
-          "language": "zh-cn",
-          "rank": 24,
-          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
-        }
-      ]
-    },
-    {
-      "id": "99e2f05155695f05fa76",
-      "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
-      "link": "https://www.reuters.com/technology/russian-ai-model-fills-void-unfinished-gogol-novel-not-everyone-is-happy-2026-11-27",
-      "publisher": "Reuters",
-      "iso_date": "2026-11-27T07:03:00Z",
-      "displayed_date": "11/27/2026, 07:03 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNTNVa3RCV0dwUk1XeHJhbWxOVFJESEF4aWpCU2dLTWdrSk5KQ09NZWlTemdF",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United States",
-          "iso2": "US",
-          "iso3": "USA",
-          "language": "en",
-          "rank": 26,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "17b00624e01feeaaf278",
-      "title": "Intelligence artificielle : style(s), langue(s) et langage(s) (Paris, Sorbonne Nouvelle)",
-      "link": "https://www.fabula.org/actualites/138089/intelligence-artificielle-style-s-langue-s-et-langage-s-paris-sorbonne-nouvelle.html",
-      "publisher": "Fabula, la recherche en littérature",
-      "iso_date": "2026-11-27T07:00:00Z",
-      "displayed_date": "11/27/2026, 07:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNVRTalYxYjJGbmNGcExWSEp6VFJEN0FSakpBU2dCTWdraEpJU3VGV3BqRXdF",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2233,44 +2198,44 @@
       ]
     },
     {
-      "id": "f485d7116732c3afe79b",
-      "title": "普京：俄需更新2036年前人工智能国家战略",
-      "link": "https://cn.chinadaily.com.cn/a/202611/27/WS6b0930e2e4b0e14252fcdefc.html",
-      "publisher": "中国日报网",
-      "iso_date": "2026-11-27T06:47:57Z",
-      "displayed_date": "11/27/2026, 06:47 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXFTMTgyV2xaM1drWTJaemhsVFJERUF4aW5CU2dLTWdhVlE1aFJuUWs",
+      "id": "883876f8d3635af3f1c3",
+      "title": "GTA VI et intelligence artificielle : ce que dit vraiment la déclaration",
+      "link": "https://www.neoteo.com/fr/gta-vi-et-intelligence-artificielle-ce-que-dit-vraiment-la-declaration",
+      "publisher": "NeoTeo",
+      "iso_date": "2026-11-27T08:00:00Z",
+      "displayed_date": "11/27/2026, 08:00 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iMkNnNVFRemRxVEdOR2VYcGFibE0yVFJDZEF4am1CU2dLTWdzQk1vWkFtcVZEOEFqeTJB",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
       "notes": "",
       "matched_searches": [
         {
-          "country": "China",
-          "iso2": "CN",
-          "iso3": "CHN",
-          "language": "zh-cn",
-          "rank": 11,
-          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "fr",
+          "rank": 30,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
     {
-      "id": "cbb5cecd0cfb4a8759e5",
-      "title": "L’ IA détruira-t-elle l’humanité ? Un fantasme catastrophiste qui masque les vrais problèmes",
-      "link": "https://reporterre.net/IApocalypse-un-fantasme-qui-masque-les-dangers-reels-derriere-l-intelligence-artificielle",
-      "publisher": "Reporterre, le média de l'écologie",
-      "iso_date": "2026-11-27T05:30:00Z",
-      "displayed_date": "11/27/2026, 05:30 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUZiMVpCTWw5VFUzQkpUVVJVVFJERUF4aW1CU2dLTWdZQkFJYW9GQVU",
+      "id": "c014cdf50405186b8731",
+      "title": "IA agentique : les TPE et PME séduites par les gains de productivité, mais encore prudentes",
+      "link": "https://www.ipsos.com/fr-fr/meta-ia-agentique-petites-entreprises-france",
+      "publisher": "Ipsos",
+      "iso_date": "2026-11-27T07:55:00Z",
+      "displayed_date": "11/27/2026, 07:55 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNWpRbkZ4U1hGU2JYTm9kazVTVFJETEFSajRBU2dCTWdreEVKcHZIYWtHeFFJ",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2281,23 +2246,131 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 30,
+          "rank": 22,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
     {
-      "id": "460c865017bf923b246e",
-      "title": "华南理工大学加入联合国大学全球人工智能网络",
-      "link": "https://news.scut.edu.cn/2026/1126/c41a60996/page.htm",
-      "publisher": "华南理工大学新闻网",
-      "iso_date": "2026-11-27T04:12:57Z",
-      "displayed_date": "11/27/2026, 04:12 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUJWVE10U0RWUVlYTm9jbVpyVFJDM0FSaVRBaWdCTWdZQlVJYXJuUWM",
+      "id": "577d9d3ba3d6fd76b377",
+      "title": "杭州未来科技城：大模型产业何以集聚成势",
+      "link": "http://www.news.cn/liangzi/20261127/e688062c51ed49d7abf6cc55b8301518/c.html",
+      "publisher": "新华网",
+      "iso_date": "2026-11-27T07:32:32Z",
+      "displayed_date": "11/27/2026, 07:32 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNHpXVXBoWTIxTlVHWlpTMWxtVFJDM0FSaVRBaWdCTWdZQm9JS3VQUVk",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "China",
+          "iso2": "CN",
+          "iso3": "CHN",
+          "language": "zh-cn",
+          "rank": 23,
+          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
+    {
+      "id": "99e2f05155695f05fa76",
+      "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
+      "link": "https://www.reuters.com/technology/russian-ai-model-fills-void-unfinished-gogol-novel-not-everyone-is-happy-2026-11-27",
+      "publisher": "Reuters",
+      "iso_date": "2026-11-27T07:03:00Z",
+      "displayed_date": "11/27/2026, 07:03 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNTNVa3RCV0dwUk1XeHJhbWxOVFJESEF4aWpCU2dLTWdrSk5KQ09NZWlTemdF",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "iso3": "USA",
+          "language": "en",
+          "rank": 28,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "d93faadee24fd37d8861",
+      "title": "Intelligence artificielle : quand les salariés se mettent à parler comme des robots pour satisfaire leur employeur",
+      "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/intelligence-artificielle-quand-les-salaries-se-mettent-a-parler-comme-des-robots-pour-satisfaire-leur-employeur_8280269.html",
+      "publisher": "franceinfo",
+      "iso_date": "2026-11-27T07:01:30Z",
+      "displayed_date": "11/27/2026, 07:01 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWxielU1Wlhsb05HbGxiVzVhVFJEekFSaXdBeWdLTWdZUlE0NkluZ2s",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 27,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "17b00624e01feeaaf278",
+      "title": "Intelligence artificielle : style(s), langue(s) et langage(s) (Paris, Sorbonne Nouvelle)",
+      "link": "https://www.fabula.org/actualites/138089/intelligence-artificielle-style-s-langue-s-et-langage-s-paris-sorbonne-nouvelle.html",
+      "publisher": "Fabula, la recherche en littérature",
+      "iso_date": "2026-11-27T07:00:00Z",
+      "displayed_date": "11/27/2026, 07:00 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNVRTalYxYjJGbmNGcExWSEp6VFJEN0FSakpBU2dCTWdraEpJU3VGV3BqRXdF",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 3,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "f485d7116732c3afe79b",
+      "title": "普京：俄需更新2036年前人工智能国家战略",
+      "link": "https://cn.chinadaily.com.cn/a/202611/27/WS6b0930e2e4b0e14252fcdefc.html",
+      "publisher": "中国日报网",
+      "iso_date": "2026-11-27T06:47:57Z",
+      "displayed_date": "11/27/2026, 06:47 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXFTMTgyV2xaM1drWTJaemhsVFJERUF4aW5CU2dLTWdhVlE1aFJuUWs",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2314,17 +2387,44 @@
       ]
     },
     {
-      "id": "393ddcd9cb3304aa2065",
-      "title": "我国已牵头制定78项人工智能国际标准",
-      "link": "https://paper.people.com.cn/rmrb/pc/content/202611/27/content_30193331.html",
-      "publisher": "人民日报",
-      "iso_date": "2026-11-27T04:06:32Z",
-      "displayed_date": "11/27/2026, 04:06 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNDNjVzE1ZUdNeU1sODNXblppVFJDTEFoaTlBU2dCTWdZTlU0cUp4UVE",
+      "id": "cbb5cecd0cfb4a8759e5",
+      "title": "L’ IA détruira-t-elle l’humanité ? Un fantasme catastrophiste qui masque les vrais problèmes",
+      "link": "https://reporterre.net/IApocalypse-un-fantasme-qui-masque-les-dangers-reels-derriere-l-intelligence-artificielle",
+      "publisher": "Reporterre, le média de l'écologie",
+      "iso_date": "2026-11-27T05:30:00Z",
+      "displayed_date": "11/27/2026, 05:30 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUZiMVpCTWw5VFUzQkpUVVJVVFJERUF4aW1CU2dLTWdZQkFJYW9GQVU",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 24,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "460c865017bf923b246e",
+      "title": "华南理工大学加入联合国大学全球人工智能网络",
+      "link": "https://news.scut.edu.cn/2026/1126/c41a60996/page.htm",
+      "publisher": "华南理工大学新闻网",
+      "iso_date": "2026-11-27T04:12:57Z",
+      "displayed_date": "11/27/2026, 04:12 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUJWVE10U0RWUVlYTm9jbVpyVFJDM0FSaVRBaWdCTWdZQlVJYXJuUWM",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2335,8 +2435,62 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 4,
+          "rank": 9,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
+    {
+      "id": "393ddcd9cb3304aa2065",
+      "title": "我国已牵头制定78项人工智能国际标准",
+      "link": "https://paper.people.com.cn/rmrb/pc/content/202611/27/content_30193331.html",
+      "publisher": "人民日报",
+      "iso_date": "2026-11-27T04:06:32Z",
+      "displayed_date": "11/27/2026, 04:06 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNDNjVzE1ZUdNeU1sODNXblppVFJDTEFoaTlBU2dCTWdZTlU0cUp4UVE",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "China",
+          "iso2": "CN",
+          "iso3": "CHN",
+          "language": "zh-cn",
+          "rank": 3,
+          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
+    {
+      "id": "8d4b75f875ce378ec7b6",
+      "title": "Prévention santé : les Français connaissent les bons gestes, mais peinent à les adopter durablement",
+      "link": "https://www.ipsos.com/fr-fr/festicom-prevention-sante-francais-engagement-durable",
+      "publisher": "Ipsos",
+      "iso_date": "2026-11-27T04:00:00Z",
+      "displayed_date": "11/27/2026, 04:00 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXhXVFp2U0ZWcE1qVkxObk5wVFJETEFSajRBU2dCTWdhZEZZUU1rZ28",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 28,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -2351,7 +2505,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2368,33 +2522,6 @@
       ]
     },
     {
-      "id": "3e9991d6c78868dcb248",
-      "title": "Opinion: Sunaina Sharma discusses generative AI use in Ontario classrooms",
-      "link": "https://brocku.ca/brock-news/2026/11/opinion-sunaina-sharma-discusses-generative-ai-use-in-ontario-classrooms",
-      "publisher": "Brock University",
-      "iso_date": "2026-11-26T22:23:01Z",
-      "displayed_date": "11/26/2026, 10:23 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNUpVSHA1VUVWVGIzZHNOVlpPVFJERUF4aW1CU2dLTWdrTlFaaXlJT3FwQ3dJ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 1,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
       "id": "bd5da0e31b62200a0427",
       "title": "Druide lance une nouvelle version d'Antidote gérée par intelligence artificielle générative",
       "link": "https://www.journaldequebec.com/2026/11/26/druide-lance-une-nouvelle-version-dantidote-geree-par-intelligence-artificielle-generative",
@@ -2405,7 +2532,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2416,7 +2543,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 22,
+          "rank": 23,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -2428,11 +2555,11 @@
       "publisher": "Le Devoir",
       "iso_date": "2026-11-26T19:36:04Z",
       "displayed_date": "11/26/2026, 07:36 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUNRbEpYVEVWU1VrbDJkekZzVFJDM0FSaVRBaWdCTWdZdEVveFBGUWM",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUNRbEpYVEVWU1VrbDJkekZzVFJERUF4aW1CU2dLTWdZdEVveFBGUWM",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2443,7 +2570,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 4,
+          "rank": 11,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -2459,7 +2586,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2470,7 +2597,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 27,
+          "rank": 28,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -2486,7 +2613,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2503,68 +2630,6 @@
       ]
     },
     {
-      "id": "19251c1cd87faef3a29b",
-      "title": "Appel de Paris pour la sécurité de l'intelligence artificielle.",
-      "link": "https://it.diplomatie.gouv.fr/fr/appel-de-paris-pour-la-securite-de-lintelligence-artificielle",
-      "publisher": "La France en Italie",
-      "iso_date": "2026-11-26T16:47:36Z",
-      "displayed_date": "11/26/2026, 04:47 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNTZWVEZ6V1dJd05uRmFZVEJuVFJDZkF4ampCU2dLTWdZcFpaTE5LUWM",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 2,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "2e9a878b62c512d0ade3",
-      "title": "Artificial intelligence is democratising interference operations",
-      "link": "https://www.iiss.org/online-analysis/online-analysis/2026/11/artificial-intelligence-is-democratising-interference-operations",
-      "publisher": "The International Institute for Strategic Studies",
-      "iso_date": "2026-11-26T16:35:39Z",
-      "displayed_date": "11/26/2026, 04:35 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNTBWalZrZW5SYWJtMVNSMjAxVFJDZkF4ampCU2dLTWdZZElZaE52UVE",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 4,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        },
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 7,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
       "id": "e60f3e52c347c0d36d83",
       "title": "人工智能时代的中国文字学前沿论坛举办",
       "link": "http://paper.people.com.cn/rmrb/pc/content/202611/26/content_30193232.html",
@@ -2575,7 +2640,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2602,7 +2667,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2613,7 +2678,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 17,
+          "rank": 18,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -2629,7 +2694,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2640,7 +2705,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 18,
+          "rank": 19,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -2656,7 +2721,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2667,7 +2732,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 20,
+          "rank": 11,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -2683,7 +2748,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2710,34 +2775,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "fr",
-          "rank": 23,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "1c5c9c1fdac5583b22c4",
-      "title": "Intelligence artificielle | Quelle place pour la culture d’ici ?",
-      "link": "https://www.lapresse.ca/affaires/portfolio/2026-11-26/intelligence-artificielle/quelle-place-pour-la-culture-d-ici.php",
-      "publisher": "La Presse",
-      "iso_date": "2026-11-26T14:00:00Z",
-      "displayed_date": "11/26/2026, 02:00 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNHdUMVpJV0VoMWFqWlVkMFZLVFJERUF4aW1CU2dLTWdZSm9vb0V3UVE",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -2754,257 +2792,17 @@
       ]
     },
     {
-      "id": "dd3f18d082c258cdc024",
-      "title": "Intelligence artificielle | Prêt pas prêt, l’IA s’invite au bureau",
-      "link": "https://www.lapresse.ca/affaires/portfolio/2026-11-26/intelligence-artificielle/pret-pas-pret-l-ia-s-invite-au-bureau.php",
-      "publisher": "La Presse",
-      "iso_date": "2026-11-26T13:00:00Z",
-      "displayed_date": "11/26/2026, 01:00 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWhkbVo1WkdwVVFtWktabEl4VFJERUF4aW1CU2dLTWdhNVU0NHlJUWs",
+      "id": "13869d33e796b7a6cf10",
+      "title": "IA générative et acquisition : les limites de la mesure",
+      "link": "https://jai-un-pote-dans-la.com/ia-generative-et-acquisition-les-limites-de-la-mesure",
+      "publisher": "J'ai un pote dans la com",
+      "iso_date": "2026-11-26T14:33:31Z",
+      "displayed_date": "11/26/2026, 02:33 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUlPREUzT0ZFNWJWaFZkek5HVFJDUUF4ai1CU2dLTWdZdFE0VE9IUWs",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "fr",
-          "rank": 21,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "e80b83e3ee43d6ac8761",
-      "title": "Exclusive-US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "link": "https://ca.finance.yahoo.com/news/exclusive-us-chip-curbs-distillation-071923947.html",
-      "publisher": "Yahoo! Finance Canada",
-      "iso_date": "2026-11-26T12:57:24Z",
-      "displayed_date": "11/26/2026, 12:57 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXRjamRHU2xoTGJFNUdUVmxpVFJERUF4aW1CU2dLTWdhUmdaUXBNUWM",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 4,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "10cc1560567200f817f9",
-      "title": "联合国大学澳门人工智能大会探讨以人为本的人工智能教育- 可持续发展",
-      "link": "https://www.un.org/sustainabledevelopment/zh/2026/11/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E5%AD%A6%E6%BE%B3%E9%97%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A%E6%8E%A2%E8%AE%A8%E4%BB%A5%E4%BA%BA%E4%B8%BA%E6%9C%AC%E7%9A%84%E4%BA%BA%E5%B7%A5",
-      "publisher": "Welcome to the United Nations",
-      "iso_date": "2026-11-26T12:00:00Z",
-      "displayed_date": "11/26/2026, 12:00 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNDNlR1pPZWxaTmNrOVJPVXBmVFJEVUFoaXdCQ2dLTWdrWkVvU0lsU3BrRkFF",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "China",
-          "iso2": "CN",
-          "iso3": "CHN",
-          "language": "zh-cn",
-          "rank": 16,
-          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
-        }
-      ]
-    },
-    {
-      "id": "8cedd4ab0aee7cd45af5",
-      "title": "联合国大学澳门人工智能大会探讨以人为本的人工智能教育",
-      "link": "https://news.un.org/zh/story/2026/11/1143270",
-      "publisher": "UN News",
-      "iso_date": "2026-11-26T11:10:00Z",
-      "displayed_date": "11/26/2026, 11:10 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iJ0NnNXJaV3R2ZGxwVlJIWTJRMU01VFJEWkFoajRCaWdLTWdNUm9BWQ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "China",
-          "iso2": "CN",
-          "iso3": "CHN",
-          "language": "zh-cn",
-          "rank": 2,
-          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
-        }
-      ]
-    },
-    {
-      "id": "d164ed4eba60d28e3743",
-      "title": "我校案例荣获第五届智能教育大会“人工智能+教育”最佳案例",
-      "link": "https://news.nuist.edu.cn/info/1003/132244.htm",
-      "publisher": "南京信息工程大学",
-      "iso_date": "2026-11-26T09:53:05Z",
-      "displayed_date": "11/26/2026, 09:53 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUlZM1ZFTVd0aWNHUnhVM1pWVFJDTEFoaThBU2dCTWdhWkk0cHNsUW8",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "China",
-          "iso2": "CN",
-          "iso3": "CHN",
-          "language": "zh-cn",
-          "rank": 27,
-          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
-        }
-      ]
-    },
-    {
-      "id": "1eaa7e1ea7ca22da0169",
-      "title": "Universe Today's AI Policy",
-      "link": "https://www.universetoday.com/articles/universe-todays-ai-policy",
-      "publisher": "Universe Today",
-      "iso_date": "2026-11-26T09:45:00Z",
-      "displayed_date": "11/26/2026, 09:45 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUNja3MyV2tGUlpGbEVVRm90VFJDcUJCaXFCQ2dLTWdZZGM0eU1NUVk",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United States",
-          "iso2": "US",
-          "iso3": "USA",
-          "language": "en",
-          "rank": 14,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        },
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 24,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        },
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 24,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "2a865c94acbd0615b59a",
-      "title": "Generative AI and academic writing: From threat to teaching tool",
-      "link": "https://www.ucl.ac.uk/ioe/events/2026/nov/generative-ai-and-academic-writing-threat-teaching-tool",
-      "publisher": "UCL | University College London",
-      "iso_date": "2026-11-26T08:00:00Z",
-      "displayed_date": "11/26/2026, 08:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVRaMGRJVDJaNVlrTjBkelptVFJEZUFoajJCQ2dLTWdZQmtJcVZRQVE",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 2,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        },
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 30,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "6413ca96a2437c0ae2fa",
-      "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "link": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26",
-      "publisher": "Reuters",
-      "iso_date": "2026-11-26T07:30:27Z",
-      "displayed_date": "11/26/2026, 07:30 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNTNWekpNTUc1RFpURjRTSE5OVFJERUF4aW1CU2dLTWdhUmdaUXBNUWM",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United States",
-          "iso2": "US",
-          "iso3": "USA",
-          "language": "en",
-          "rank": 17,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "f3fcb4a2e8c66db6be44",
-      "title": "Comment vivre avec l’intelligence artificielle? – L’œil de Réforme du 26 novembre 2026",
-      "link": "https://www.reforme.net/oeil-reforme/comment-vivre-avec-lintelligence-artificielle-loeil-de-reforme-du-26-novembre-2026",
-      "publisher": "Reforme",
-      "iso_date": "2026-11-26T07:30:00Z",
-      "displayed_date": "11/26/2026, 07:30 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNURhVXczY2tKQ1VuQm5Ta2N6VFJERUF4aW1CU2dLTWdZWmNKU3pMQWM",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3021,17 +2819,98 @@
       ]
     },
     {
-      "id": "2e1720b0e69c5beb4bea",
-      "title": "聚焦人工智能与视听产业深度融合2026北京国际视听大会将在经开区举行_部门动态_首都之窗",
-      "link": "https://www.beijing.gov.cn/ywdt/gzdt/202611/t20261126_4958621.html",
-      "publisher": "北京市人民政府门户网站",
-      "iso_date": "2026-11-26T07:27:00Z",
-      "displayed_date": "11/26/2026, 07:27 AM, +0000 UTC",
-      "thumbnail": null,
+      "id": "1c5c9c1fdac5583b22c4",
+      "title": "Intelligence artificielle | Quelle place pour la culture d’ici ?",
+      "link": "https://www.lapresse.ca/affaires/portfolio/2026-11-26/intelligence-artificielle/quelle-place-pour-la-culture-d-ici.php",
+      "publisher": "La Presse",
+      "iso_date": "2026-11-26T14:00:00Z",
+      "displayed_date": "11/26/2026, 02:00 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNHdUMVpJV0VoMWFqWlVkMFZLVFJERUF4aW1CU2dLTWdZSm9vb0V3UVE",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "fr",
+          "rank": 15,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "dd3f18d082c258cdc024",
+      "title": "Intelligence artificielle | Prêt pas prêt, l’IA s’invite au bureau",
+      "link": "https://www.lapresse.ca/affaires/portfolio/2026-11-26/intelligence-artificielle/pret-pas-pret-l-ia-s-invite-au-bureau.php",
+      "publisher": "La Presse",
+      "iso_date": "2026-11-26T13:00:00Z",
+      "displayed_date": "11/26/2026, 01:00 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWhkbVo1WkdwVVFtWktabEl4VFJERUF4aW1CU2dLTWdhNVU0NHlJUWs",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "fr",
+          "rank": 22,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "e80b83e3ee43d6ac8761",
+      "title": "Exclusive-US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+      "link": "https://ca.finance.yahoo.com/news/exclusive-us-chip-curbs-distillation-071923947.html",
+      "publisher": "Yahoo! Finance Canada",
+      "iso_date": "2026-11-26T12:57:24Z",
+      "displayed_date": "11/26/2026, 12:57 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXRjamRHU2xoTGJFNUdUVmxpVFJERUF4aW1CU2dLTWdhUmdaUXBNUWM",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 2,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "10cc1560567200f817f9",
+      "title": "联合国大学澳门人工智能大会探讨以人为本的人工智能教育- 可持续发展",
+      "link": "https://www.un.org/sustainabledevelopment/zh/2026/11/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E5%AD%A6%E6%BE%B3%E9%97%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A%E6%8E%A2%E8%AE%A8%E4%BB%A5%E4%BA%BA%E4%B8%BA%E6%9C%AC%E7%9A%84%E4%BA%BA%E5%B7%A5",
+      "publisher": "Welcome to the United Nations",
+      "iso_date": "2026-11-26T12:00:00Z",
+      "displayed_date": "11/26/2026, 12:00 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNDNlR1pPZWxaTmNrOVJPVXBmVFJEVUFoaXdCQ2dLTWdrWkVvU0lsU3BrRkFF",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3042,8 +2921,151 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 18,
+          "rank": 6,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
+    {
+      "id": "d164ed4eba60d28e3743",
+      "title": "我校案例荣获第五届智能教育大会“人工智能+教育”最佳案例",
+      "link": "https://news.nuist.edu.cn/info/1003/132244.htm",
+      "publisher": "南京信息工程大学",
+      "iso_date": "2026-11-26T09:53:05Z",
+      "displayed_date": "11/26/2026, 09:53 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUlZM1ZFTVd0aWNHUnhVM1pWVFJDTEFoaThBU2dCTWdhWkk0cHNsUW8",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "China",
+          "iso2": "CN",
+          "iso3": "CHN",
+          "language": "zh-cn",
+          "rank": 26,
+          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
+    {
+      "id": "1eaa7e1ea7ca22da0169",
+      "title": "Universe Today's AI Policy",
+      "link": "https://www.universetoday.com/articles/universe-todays-ai-policy",
+      "publisher": "Universe Today",
+      "iso_date": "2026-11-26T09:45:00Z",
+      "displayed_date": "11/26/2026, 09:45 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUNja3MyV2tGUlpGbEVVRm90VFJDcUJCaXFCQ2dLTWdZZGM0eU1NUVk",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "iso3": "USA",
+          "language": "en",
+          "rank": 14,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 30,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "6294252caf72bb73b7d9",
+      "title": "Intelligence artificielle : qui décide des règles d’une technologie qui engage l’avenir du monde",
+      "link": "https://africa-news-agency.com/intelligence-artificielle-qui-decide-des-regles-dune-technologie-qui-engage-lavenir-du-monde",
+      "publisher": "Africa News Agency",
+      "iso_date": "2026-11-26T08:00:00Z",
+      "displayed_date": "11/26/2026, 08:00 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVJTRUZhT0VOV1lWWmliMjlaVFJDdUF4aktCU2dLTWdZQnNJcG1QQVU",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "fr",
+          "rank": 27,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "6413ca96a2437c0ae2fa",
+      "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+      "link": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26",
+      "publisher": "Reuters",
+      "iso_date": "2026-11-26T07:30:27Z",
+      "displayed_date": "11/26/2026, 07:30 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNTNWekpNTUc1RFpURjRTSE5OVFJERUF4aW1CU2dLTWdhUmdaUXBNUWM",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United States",
+          "iso2": "US",
+          "iso3": "USA",
+          "language": "en",
+          "rank": 17,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "7f96112c1ba91e5166a6",
+      "title": "Stratum AI model feeds Simberi’s mineral resource estimate",
+      "link": "https://www.mining.com/stratum-ai-model-feeds-simberis-mineral-resource-estimate",
+      "publisher": "Mining.com",
+      "iso_date": "2026-11-26T04:40:29Z",
+      "displayed_date": "11/26/2026, 04:40 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNTVZVzFQWkZCWFRFcDNObFZYVFJDZEF4am5CU2dLTWdhRnc0WUh6Z00",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 26,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
     },
@@ -3058,7 +3080,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3069,23 +3091,23 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 5,
+          "rank": 4,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
     },
     {
-      "id": "89ecd0b118baab7897f1",
+      "id": "e235113269445e8ebc22",
       "title": "L’intelligence artificielle de plus en plus présente en littérature",
-      "link": "https://ici.radio-canada.ca/videos/1-10819075/intelligence-artificielle-plus-en-plus-presente-en-litterature",
+      "link": "https://ici.radio-canada.ca/videos/1-10819075/intelligence-artificielle-plus-en-plus-presente-en-litterature?liste=28-34803",
       "publisher": "Radio-Canada",
-      "iso_date": "2026-11-26T03:50:42Z",
-      "displayed_date": "11/26/2026, 03:50 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNTRjRWwyZG5CcFJVVkRTbWRwVFJEb0FoaUFCU2dLTWdZaFo0QXJyZ2M",
+      "iso_date": "2026-11-26T03:52:02Z",
+      "displayed_date": "11/26/2026, 03:52 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVlUVEZrU1ZwRWVVMVJMV2hGVFJEb0FoaUFCU2dLTWdZQkk0d1RtUWs",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3112,7 +3134,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3123,7 +3145,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 3,
+          "rank": 2,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -3139,34 +3161,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "China",
-          "iso2": "CN",
-          "iso3": "CHN",
-          "language": "zh-cn",
-          "rank": 23,
-          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
-        }
-      ]
-    },
-    {
-      "id": "dd14358d1d7a68108b23",
-      "title": "哈萨克斯坦首次利用人工智能起草法案",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737869.shtml",
-      "publisher": "中国新闻网",
-      "iso_date": "2026-11-26T00:18:52Z",
-      "displayed_date": "11/26/2026, 12:18 AM, +0000 UTC",
-      "thumbnail": null,
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3183,6 +3178,33 @@
       ]
     },
     {
+      "id": "dd14358d1d7a68108b23",
+      "title": "哈萨克斯坦首次利用人工智能起草法案",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737869.shtml",
+      "publisher": "中国新闻网",
+      "iso_date": "2026-11-26T00:18:52Z",
+      "displayed_date": "11/26/2026, 12:18 AM, +0000 UTC",
+      "thumbnail": null,
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "China",
+          "iso2": "CN",
+          "iso3": "CHN",
+          "language": "zh-cn",
+          "rank": 16,
+          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
+    {
       "id": "846019863addc9dade90",
       "title": "UNC researchers study impact of generative AI on education as Google policy change approaches",
       "link": "https://www.wral.com/news/local/google-ai-policies-changing-effect-on-education-november-2026",
@@ -3193,7 +3215,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3203,6 +3225,33 @@
           "country": "United States",
           "iso2": "US",
           "iso3": "USA",
+          "language": "en",
+          "rank": 10,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "6a5df9d57f4f02552157",
+      "title": "Report claims Ubisoft staff must justify not using generative AI in pitches",
+      "link": "https://www.gamesindustry.biz/ubisoft-staff-must-justify-not-using-generative-ai-in-pitches-report-claims",
+      "publisher": "GamesIndustry.biz",
+      "iso_date": "2026-11-25T20:19:40Z",
+      "displayed_date": "11/25/2026, 08:19 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWpSa00zUkV4RVlUSkNUMmxzVFJEQkFoaTZCQ2dLTWdZbGRZaXROUVE",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
           "language": "en",
           "rank": 10,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
@@ -3220,7 +3269,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3247,7 +3296,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3274,34 +3323,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United States",
-          "iso2": "US",
-          "iso3": "USA",
-          "language": "en",
-          "rank": 30,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "053a7737e18a35151325",
-      "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing",
-      "link": "https://money.usnews.com/investing/articles/artificial-intelligence-stocks-the-10-best-ai-companies",
-      "publisher": "US News Money",
-      "iso_date": "2026-11-25T17:40:00Z",
-      "displayed_date": "11/25/2026, 05:40 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWxUbWd4YTJ4RGEyVnpkMjFKVFJDa0F4aUFCU2dLTWdZeFlKSlBKUWc",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3312,7 +3334,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 28,
+          "rank": 18,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         },
         {
@@ -3320,7 +3342,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 3,
+          "rank": 28,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -3336,7 +3358,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3347,7 +3369,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 19,
+          "rank": 20,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -3363,7 +3385,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3374,34 +3396,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 22,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "ad6a98d827e1168f4e0b",
-      "title": "Focus recherche – Thérapie ciblée, intelligence artificielle, immunologie … Trois autres avancées à suivre",
-      "link": "https://www.gustaveroussy.fr/actualites/decryptage/focus-recherche-therapie-ciblee-intelligence-artificielle-immunologie-trois",
-      "publisher": "Gustave Roussy",
-      "iso_date": "2026-11-25T13:59:41Z",
-      "displayed_date": "11/25/2026, 01:59 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUVOV3ByWkc1TVpVOWtaV2cxVFJDUkF4ajhCU2dLTWdhUmNwQUlyUVU",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 9,
+          "rank": 15,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -3417,7 +3412,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3428,7 +3423,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 6,
+          "rank": 2,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -3444,7 +3439,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3455,7 +3450,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 26,
+          "rank": 25,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -3471,7 +3466,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3490,7 +3485,7 @@
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 8,
+          "rank": 3,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         },
         {
@@ -3498,62 +3493,8 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "en",
-          "rank": 10,
+          "rank": 6,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "e0f819269fb449c9dbeb",
-      "title": "Je doute, donc je suis juriste ? L’impact de l’intelligence artificielle sur les professions juridiques",
-      "link": "https://www.jean-jaures.org/publication/je-doute-donc-je-suis-juriste-limpact-de-lintelligence-artificielle-sur-les-professions-juridiques",
-      "publisher": "Fondation Jean-Jaurès",
-      "iso_date": "2026-11-25T09:35:43Z",
-      "displayed_date": "11/25/2026, 09:35 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNWhSVXAxYmxFMk5Ha3pUME5HVFJDZkF4ampCU2dLTWdhUlFZSXBzZ00",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 11,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "7072c1271703d3ce4085",
-      "title": "Quand l’actuariat en assurance se met à l’intelligence artificielle générative",
-      "link": "https://www.argusdelassurance.com/tech/intelligence-artificielle/quand-lactuariat-en-assurance-se-met-a-lintelligence-artificielle-generative.2TCJRB42LNK4NHX52IGSTVQDV4.html",
-      "publisher": "L'Argus de l'assurance",
-      "iso_date": "2026-11-25T09:20:22Z",
-      "displayed_date": "11/25/2026, 09:20 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNUZWRXRVYjA0eUxYSlFXSGt5VFJERUF4aW1CU2dLTWdZdFJZYXVKUVk",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 17,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -3568,7 +3509,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3585,33 +3526,6 @@
       ]
     },
     {
-      "id": "8667447e9a1ff73daef7",
-      "title": "中国科大提出面向人工智能任务的能效建模与优化方法",
-      "link": "https://news.ustc.edu.cn/info/1048/97041.htm",
-      "publisher": "中国科大新闻网",
-      "iso_date": "2026-11-25T08:19:52Z",
-      "displayed_date": "11/25/2026, 08:19 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVRRMEZsTXpCeWR6UXplaTFqVFJEcUFSalhBU2dCTWdZSklvZ0huUWM",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "China",
-          "iso2": "CN",
-          "iso3": "CHN",
-          "language": "zh-cn",
-          "rank": 15,
-          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
-        }
-      ]
-    },
-    {
       "id": "d1e70384ec8cebe1141b",
       "title": "L’intelligence artificielle dans les petits commerces divise",
       "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-cafe-show/segments/rattrapage/2539180/intelligence-artificielle-dans-petits-commerces-divise",
@@ -3622,7 +3536,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3649,7 +3563,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3660,8 +3574,62 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 15,
+          "rank": 7,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "37b012ad2f993e0afc9f",
+      "title": "Près d’un Français sur deux a déjà interrogé une intelligence artificielle sur sa santé et un sur quatre a déjà, par la suite, remis en question le diagnostic du médecin",
+      "link": "https://www.bfmtv.com/sante/video-pres-d-un-francais-sur-deux-a-deja-interroge-une-intelligence-artificielle-sur-sa-sante-et-un-sur-quatre-a-deja-par-la-suite-remis-en-question-le-diagnostic-du-medecin_VN-202611250262.html",
+      "publisher": "BFM",
+      "iso_date": "2026-11-25T06:59:43Z",
+      "displayed_date": "11/25/2026, 06:59 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iJ0NnNWZXRzV6Y2tkc00zWkNURVp6VFJDZkF4ampCU2dLTWdPZG94UQ",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 30,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+        }
+      ]
+    },
+    {
+      "id": "a46cf6a18599062e3c2e",
+      "title": "中非广电视听人工智能培训在肯尼亚开班",
+      "link": "https://www.news.cn/world/20261125/d5ba21138cf54bf4a546dce0c73397a9/c.html",
+      "publisher": "新华网",
+      "iso_date": "2026-11-25T03:09:09Z",
+      "displayed_date": "11/25/2026, 03:09 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVFWalJtZWxCNWVtcFRXbE5DVFJDb0FSaXNBaWdCTWdZVmNwUUpLUWc",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "China",
+          "iso2": "CN",
+          "iso3": "CHN",
+          "language": "zh-cn",
+          "rank": 21,
+          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
     },
@@ -3676,7 +3644,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3693,60 +3661,6 @@
       ]
     },
     {
-      "id": "92c7dde1c4a113a2ac5a",
-      "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
-      "link": "https://www.liberation.fr/economie/stages-et-alternances-ce-que-lintelligence-artificielle-bouleverse-pour-lentree-des-jeunes-dans-le-monde-du-travail-20261124_FVPFQVH6RNBQ7JEATCXCNQXBBY",
-      "publisher": "Libération",
-      "iso_date": "2026-11-24T20:52:00Z",
-      "displayed_date": "11/24/2026, 08:52 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNUtRbE10YmpabU5reHRXVk5HVFJDM0FSaVNBaWdLTWdrQkFKeEFneTJEUkFJ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 14,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "7f14d0601d1772d32594",
-      "title": "Artificial Intelligence (AI) Since Barbenheimer (or How Resources Make AI a Little Less Scary)",
-      "link": "https://www.crea.ca/cafe/artificial-intelligence-ai-since-barbenheimer-or-how-resources-make-ai-a-little-less-scary",
-      "publisher": "crea.ca",
-      "iso_date": "2026-11-24T20:04:00Z",
-      "displayed_date": "11/24/2026, 08:04 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNU9ORmxsWXkxWlpHeDFXbGxFVFJEQUFSaUdBaWdCTWdtTkpJckdRaVZreFFJ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 2,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
       "id": "2d21e51ccfc5afe74862",
       "title": "Tor Pulls Ilona Andrews Cover Over Generative AI Use",
       "link": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101841-tor-pulls-ilona-andrews-cover-over-generative-ai-use.html",
@@ -3757,46 +3671,46 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
       "notes": "",
       "matched_searches": [
         {
-          "country": "United States",
-          "iso2": "US",
-          "iso3": "USA",
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
           "language": "en",
-          "rank": 29,
+          "rank": 27,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
     },
     {
-      "id": "623d48e7b0c19f1cc3d0",
-      "title": "Before healthcare fully embraces generative AI, we need better evidence and regulation",
-      "link": "https://www.lse.ac.uk/research/research-for-the-world/health/healthcare-generative-ai-regulation",
-      "publisher": "The London School of Economics and Political Science",
-      "iso_date": "2026-11-24T13:50:51Z",
-      "displayed_date": "11/24/2026, 01:50 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNHhhVVphVEZrd2JVNTBhekU0VFJDdEF4akxCU2dLTWdtTk1ZcW1HbWs5eXdF",
+      "id": "666de2778b5ad798ad9d",
+      "title": "« Les employés de bureau en première ligne » : l’IA générative menace principalement les métiers occupés par des femmes",
+      "link": "https://www.leparisien.fr/high-tech/les-employes-de-bureau-en-premiere-ligne-lia-generative-menace-principalement-les-metiers-occupes-par-des-femmes-24-11-2026-LQK3WIEU75DANN2EB5MXFEDVXI.php",
+      "publisher": "Le Parisien",
+      "iso_date": "2026-11-24T16:05:50Z",
+      "displayed_date": "11/24/2026, 04:05 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVlXalYzV0ZkWVlrZGxWbEZmVFJDMUF4aTlCU2dLTWdZQmdJTHRPQU0",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
       "notes": "",
       "matched_searches": [
         {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 5,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+          "country": "France",
+          "iso2": "FR",
+          "iso3": "FRA",
+          "language": "fr",
+          "rank": 19,
+          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -3811,7 +3725,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3822,7 +3736,7 @@
           "iso2": "CA",
           "iso3": "CAN",
           "language": "fr",
-          "rank": 17,
+          "rank": 18,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"politique de l’IA\" OR \"réglementation de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -3838,7 +3752,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3850,6 +3764,14 @@
           "iso3": "USA",
           "language": "en",
           "rank": 27,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 21,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -3865,7 +3787,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3882,95 +3804,6 @@
       ]
     },
     {
-      "id": "f9bd5a600f054af440bf",
-      "title": "Intelligence artificielle en santé. Futur de nos cerveaux : perdons-nous l’esprit ?",
-      "link": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit",
-      "publisher": "Université de Montpellier",
-      "iso_date": "2026-11-24T08:00:00Z",
-      "displayed_date": "11/24/2026, 08:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iJ0NnNUlSR3BTWmtaaGRuZ3lXbVJxVFJDVEJSalNBeWdLTWdNTkloSQ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 13,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "c4a483bbdfaef3c404e1",
-      "title": "Artificial Intelligence Can Support Peace Efforts, but Humans Must Retain Control over Use of Force, Secretary-General Tells Security Council",
-      "link": "https://press.un.org/en/2026/sgsm23390.doc.htm",
-      "publisher": "UN Meetings Coverage and Press Releases",
-      "iso_date": "2026-11-24T05:00:00Z",
-      "displayed_date": "11/24/2026, 05:00 AM, +0000 UTC",
-      "thumbnail": null,
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "United Kingdom",
-          "iso2": "GB",
-          "iso3": "GBR",
-          "language": "en",
-          "rank": 9,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        },
-        {
-          "country": "Canada",
-          "iso2": "CA",
-          "iso3": "CAN",
-          "language": "en",
-          "rank": 8,
-          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "443ea5f10a3147f99ef1",
-      "title": "Intelligence artificielle et emploi : le grand flou",
-      "link": "https://www.syndicalismehebdo.fr/article/intelligence-artificielle-et-emploi-le-grand-flou",
-      "publisher": "Syndicalisme Hebdo",
-      "iso_date": "2026-11-24T04:00:00Z",
-      "displayed_date": "11/24/2026, 04:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNU9TblJTTjJWM01rdzNObTVmVFJDOUF4aXlCU2dLTWdhUk00d3huUWs",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 8,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
-        }
-      ]
-    },
-    {
       "id": "b55dd707d6d2b638cca1",
       "title": "Intelligence artificielle : ces employés qui entraînent les robots à faire leur travail",
       "link": "https://www.jobillico.com/blog/intelligence-artificielle-ces-employes-qui-entrainent-les-robots-a-faire-leur-travail",
@@ -3981,7 +3814,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -3998,6 +3831,33 @@
       ]
     },
     {
+      "id": "8cdbbd4d8ef21e911677",
+      "title": "美国六成AI风投资金涌入旧金山，但崩盘忧虑日益加深",
+      "link": "https://www.bbc.com/zhongwen/articles/cmlyj36xxek1o/simp",
+      "publisher": "BBC",
+      "iso_date": "2026-11-24T00:34:36Z",
+      "displayed_date": "11/24/2026, 12:34 AM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iJ0NnNVdOVkJFVlhScE56UjBkWFp2VFJDZkF4ampCU2dLTWdNOVFBdw",
+      "result_type": null,
+      "story_token": null,
+      "snippet": null,
+      "collected_at": "2026-11-30T05:28:03.599483Z",
+      "review_status": "unreviewed",
+      "ai_relevance": null,
+      "event_country": null,
+      "notes": "",
+      "matched_searches": [
+        {
+          "country": "China",
+          "iso2": "CN",
+          "iso3": "CHN",
+          "language": "zh-cn",
+          "rank": 30,
+          "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
+        }
+      ]
+    },
+    {
       "id": "4dee87dea2ddaca8646d",
       "title": "Intelligence artificielle : le Conseil d’État et la Chancellerie invités à rapprocher leurs outils",
       "link": "https://acteurspublics.fr/articles/intelligence-artificielle-le-conseil-detat-et-la-chancellerie-invites-a-rapprocher-leurs-outils",
@@ -4008,7 +3868,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4019,7 +3879,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 4,
+          "rank": 1,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -4035,7 +3895,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4062,7 +3922,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4074,6 +3934,22 @@
           "iso3": "USA",
           "language": "en",
           "rank": 4,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 8,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 10,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -4089,7 +3965,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4101,6 +3977,14 @@
           "iso3": "USA",
           "language": "en",
           "rank": 1,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 8,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -4116,7 +4000,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4127,7 +4011,7 @@
           "iso2": "US",
           "iso3": "USA",
           "language": "en",
-          "rank": 22,
+          "rank": 21,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -4143,7 +4027,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4155,6 +4039,22 @@
           "iso3": "USA",
           "language": "en",
           "rank": 13,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 12,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 4,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -4170,7 +4070,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4181,23 +4081,23 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 7,
+          "rank": 4,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
     {
-      "id": "f32b19899ddd8e237c01",
-      "title": "Des centaines de scientifiques appellent au boycott de l’IA générative dans les thèses",
-      "link": "https://lareleveetlapeste.fr/des-centaines-de-scientifiques-appellent-au-boycott-de-lia-generative-dans-les-theses",
-      "publisher": "La Relève et La Peste",
-      "iso_date": "2026-11-23T16:07:49Z",
-      "displayed_date": "11/23/2026, 04:07 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNVVlVXhyZVZWamJXVk9lVlpGVFJDUUF4ai1CU2dLTWdZQllZUnRSUU0",
+      "id": "98a54c0a9126fdccfd4d",
+      "title": "Google transforme sa page d’accueil et fait toujours plus de place à l’intelligence artificielle",
+      "link": "https://siecledigital.fr/2026/11/23/google-transforme-sa-page-daccueil-et-fait-toujours-plus-de-place-a-lintelligence-artificielle",
+      "publisher": "Siècle Digital",
+      "iso_date": "2026-11-23T15:57:36Z",
+      "displayed_date": "11/23/2026, 03:57 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNW1PVk10V1hFNVYxWnVjelZ0VFJEZUFoallCQ2dLTWdZUkVJeFJOUVE",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4208,23 +4108,23 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 21,
+          "rank": 23,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
     {
-      "id": "ef07e381c46e8a7c20d1",
-      "title": "Intelligence artificielle : une grande consultation citoyenne pour « assurer l’avenir de la création humaine",
-      "link": "https://www.livreshebdo.fr/article/intelligence-artificielle-une-grande-consultation-citoyenne-pour-assurer-lavenir-de-la",
-      "publisher": "Livres Hebdo",
-      "iso_date": "2026-11-23T15:46:00Z",
-      "displayed_date": "11/23/2026, 03:46 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXdMVkZhZDBWM2FWaGpZWFYzVFJDcUFSal9BU2dLTWdZQlVZNnVMUVk",
+      "id": "6733d0dea3b3db1edf00",
+      "title": "Ubisoft lance Motherbrain, une filiale consacrée à l’IA générative",
+      "link": "https://www.24heures.ca/2026/11/23/ubisoft-lance-motherbrain-une-filiale-consacree-a-lia-generative",
+      "publisher": "24 heures",
+      "iso_date": "2026-11-23T15:05:55Z",
+      "displayed_date": "11/23/2026, 03:05 PM, +0000 UTC",
+      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNDJTM1ZNTVVodmJGTlNUbEpUVFJDZkF4ampCU2dLTWdZbGhZaXR0UU0",
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4235,7 +4135,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 1,
+          "rank": 8,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
@@ -4251,7 +4151,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4278,7 +4178,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4289,62 +4189,24 @@
           "iso2": "US",
           "iso3": "USA",
           "language": "en",
-          "rank": 23,
+          "rank": 24,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "d718d9d56243957f21ca",
-      "title": "Artificial intelligence in social work: legal risks and responsible use",
-      "link": "https://www.communitycare.co.uk/events/artificial-intelligence-in-social-work-legal-risks-and-responsible-use",
-      "publisher": "www.communitycare.co.uk",
-      "iso_date": "2026-11-23T14:01:31Z",
-      "displayed_date": "11/23/2026, 02:01 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNXZSVXBFV0dGaWRFUmZTa3hCVFJDb0FSaXJBaWdCTWdZQkFwQUdKUWM",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
+        },
         {
           "country": "United Kingdom",
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 6,
+          "rank": 11,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "2d518f27a5181ba0baeb",
-      "title": "Intelligence artificielle dans la construction : les coûts augmentent déjà",
-      "link": "https://www.lemoniteur.fr/numerique/intelligence-artificielle-dans-la-construction-le-prix-du-token-est-deja-en-train-daugmenter.3SDW37NVYNCMPDTP47QGUA6CEE.html",
-      "publisher": "Le Moniteur",
-      "iso_date": "2026-11-23T14:00:00Z",
-      "displayed_date": "11/23/2026, 02:00 PM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iK0NnNW1RWGxuWW5OZk5taHFZVlZ5VFJERUF4aW1CU2dLTWdZQjRZQUNUUUk",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
+        },
         {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 3,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 22,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
     },
@@ -4359,7 +4221,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4371,6 +4233,14 @@
           "iso3": "USA",
           "language": "en",
           "rank": 2,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 20,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -4386,7 +4256,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4413,7 +4283,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4426,60 +4296,14 @@
           "language": "en",
           "rank": 5,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "22f4644f8f67181b4eef",
-      "title": "Generative AI – IP cases and policy tracker",
-      "link": "https://www.mishcon.com/generative-ai-intellectual-property-cases-and-policy-tracker",
-      "publisher": "Mishcon de Reya LLP",
-      "iso_date": "2026-11-23T08:00:00Z",
-      "displayed_date": "11/23/2026, 08:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iKkNnNDNhbTlKTnpKR2RuazFTazVMVFJCM0dLZ0RLQUV5QmdsQWlveXRCQQ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
+        },
         {
           "country": "United Kingdom",
           "iso2": "GB",
           "iso3": "GBR",
           "language": "en",
-          "rank": 3,
+          "rank": 17,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
-        }
-      ]
-    },
-    {
-      "id": "2f85556706638c61519e",
-      "title": "Décryptage des 7 catégories d’intelligence artificielle",
-      "link": "https://gamingcampus.fr/boite-a-outils/7-categories-intelligence-artificielle.html",
-      "publisher": "Gaming Campus",
-      "iso_date": "2026-11-23T08:00:00Z",
-      "displayed_date": "11/23/2026, 08:00 AM, +0000 UTC",
-      "thumbnail": "https://news.google.com/api/attachments/CC8iL0NnNUhVWE41TkV3M1VrVm5Na2RPVFJDREF4aVpCaWdLTWdrQk1ZVEYxV0lzS0FJ",
-      "result_type": null,
-      "story_token": null,
-      "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
-      "review_status": "unreviewed",
-      "ai_relevance": null,
-      "event_country": null,
-      "notes": "",
-      "matched_searches": [
-        {
-          "country": "France",
-          "iso2": "FR",
-          "iso3": "FRA",
-          "language": "fr",
-          "rank": 23,
-          "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
     },
@@ -4494,7 +4318,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4505,7 +4329,7 @@
           "iso2": "CN",
           "iso3": "CHN",
           "language": "zh-cn",
-          "rank": 28,
+          "rank": 27,
           "query": "(人工智能 OR 生成式人工智能 OR 大模型 OR 人工智能监管 OR 人工智能政策) when:8d"
         }
       ]
@@ -4521,7 +4345,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4533,6 +4357,22 @@
           "iso3": "USA",
           "language": "en",
           "rank": 16,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "United Kingdom",
+          "iso2": "GB",
+          "iso3": "GBR",
+          "language": "en",
+          "rank": 30,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 21,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -4548,7 +4388,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4559,7 +4399,15 @@
           "iso2": "US",
           "iso3": "USA",
           "language": "en",
-          "rank": 25,
+          "rank": 26,
+          "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
+        },
+        {
+          "country": "Canada",
+          "iso2": "CA",
+          "iso3": "CAN",
+          "language": "en",
+          "rank": 7,
           "query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI policy\" OR \"AI regulation\" OR \"AI model\") when:8d"
         }
       ]
@@ -4575,7 +4423,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4602,7 +4450,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4629,7 +4477,7 @@
       "result_type": null,
       "story_token": null,
       "snippet": null,
-      "collected_at": "2026-11-30T03:40:17.479672Z",
+      "collected_at": "2026-11-30T05:28:03.599483Z",
       "review_status": "unreviewed",
       "ai_relevance": null,
       "event_country": null,
@@ -4640,7 +4488,7 @@
           "iso2": "FR",
           "iso3": "FRA",
           "language": "fr",
-          "rank": 12,
+          "rank": 6,
           "query": "(\"intelligence artificielle\" OR \"IA générative\" OR \"réglementation de l’IA\" OR \"politique de l’IA\" OR \"modèle d’IA\") when:8d"
         }
       ]
