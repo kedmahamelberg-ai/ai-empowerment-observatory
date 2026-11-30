@@ -28,6 +28,11 @@ class SyndicatedScope(unittest.TestCase):
         result=assess_body({'body_text':listing,'content_basis':'full_source'})
         self.assertIn('past_event_listing_not_reporting',result['flags'])
 
+    def test_chinese_read_more_teaser_is_not_full_article(self):
+        teaser='View Larger Image\n联合国大学澳门人工智能大会探讨教育。\n阅读全文\nDpi Web-Chinese'
+        result=assess_body({'body_text':teaser,'content_basis':'full_source'})
+        self.assertIn('article_teaser_only',result['flags'])
+
     def test_html_scope_is_checked_before_extraction_can_strip_scope_labels(self):
         missing = [name for name in ('bs4', 'trafilatura', 'tldextract', 'pypdf')
                    if importlib.util.find_spec(name) is None]
