@@ -7,8 +7,8 @@
   "period_end": "2026-09-30",
   "observed_week_start": "2026-08-31",
   "observed_week_end": "2026-09-27",
-  "generated_at": "2026-11-23T02:19:09.839571Z",
-  "revision": 13,
+  "generated_at": "2026-11-30T05:23:23.657204Z",
+  "revision": 14,
   "weekly_release_ids": [
     "2026-W36",
     "2026-W37",
@@ -16,10 +16,10 @@
     "2026-W39"
   ],
   "weekly_revisions": {
-    "2026-W36": 12,
-    "2026-W37": 11,
-    "2026-W38": 10,
-    "2026-W39": 9
+    "2026-W36": 13,
+    "2026-W37": 12,
+    "2026-W38": 11,
+    "2026-W39": 10
   },
   "reality": {
     "distinct_event_records": 538,
@@ -73,16 +73,16 @@
   },
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
-    "considered_through": "2026-11-23T01:22:13.46889+00:00",
+    "considered_through": "2026-11-30T04:11:44.109349+00:00",
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-23T01:41:38.566996+00:00",
+    "current_through": "2026-11-30T04:34:29.047097+00:00",
     "weekly_revisions_included": {
-      "2026-W36": 12,
-      "2026-W37": 11,
-      "2026-W38": 10,
-      "2026-W39": 9
+      "2026-W36": 13,
+      "2026-W37": 12,
+      "2026-W38": 11,
+      "2026-W39": 10
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
@@ -218,8 +218,19 @@
         "2026-W38": 10,
         "2026-W39": 9
       }
+    },
+    {
+      "revision": 14,
+      "changed_at": "2026-11-30T05:23:23.657204Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W36": 13,
+        "2026-W37": 12,
+        "2026-W38": 11,
+        "2026-W39": 10
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/monthly/archive/2026-09/revision-12.json",
-  "content_sha256": "5b3795ba7df1b42978bd29eb832e317356b6eff982c52675cb73702f3c159448"
+  "previous_revision_path": "/data/releases/monthly/archive/2026-09/revision-13.json",
+  "content_sha256": "ee10fe47f6b0144cc20387f5cbacf7eb401fb180dba5ddff968cebd53632bee4"
 }

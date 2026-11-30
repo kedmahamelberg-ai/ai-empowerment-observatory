@@ -7,8 +7,8 @@
   "period_end": "2026-09-30",
   "observed_week_start": "2026-08-10",
   "observed_week_end": "2026-09-27",
-  "generated_at": "2026-11-23T02:19:09.849633Z",
-  "revision": 17,
+  "generated_at": "2026-11-30T05:23:23.664540Z",
+  "revision": 18,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
@@ -19,13 +19,13 @@
     "2026-W39"
   ],
   "weekly_revisions": {
-    "2026-W33": 17,
-    "2026-W34": 15,
-    "2026-W35": 16,
-    "2026-W36": 12,
-    "2026-W37": 11,
-    "2026-W38": 10,
-    "2026-W39": 9
+    "2026-W33": 18,
+    "2026-W34": 16,
+    "2026-W35": 17,
+    "2026-W36": 13,
+    "2026-W37": 12,
+    "2026-W38": 11,
+    "2026-W39": 10
   },
   "reality": {
     "distinct_event_records": 883,
@@ -79,19 +79,19 @@
   },
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
-    "considered_through": "2026-11-23T01:22:13.46889+00:00",
+    "considered_through": "2026-11-30T04:11:44.109349+00:00",
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-23T01:41:38.566996+00:00",
+    "current_through": "2026-11-30T04:34:29.047097+00:00",
     "weekly_revisions_included": {
-      "2026-W33": 17,
-      "2026-W34": 15,
-      "2026-W35": 16,
-      "2026-W36": 12,
-      "2026-W37": 11,
-      "2026-W38": 10,
-      "2026-W39": 9
+      "2026-W33": 18,
+      "2026-W34": 16,
+      "2026-W35": 17,
+      "2026-W36": 13,
+      "2026-W37": 12,
+      "2026-W38": 11,
+      "2026-W39": 10
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
@@ -304,8 +304,22 @@
         "2026-W38": 10,
         "2026-W39": 9
       }
+    },
+    {
+      "revision": 18,
+      "changed_at": "2026-11-30T05:23:23.664540Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 18,
+        "2026-W34": 16,
+        "2026-W35": 17,
+        "2026-W36": 13,
+        "2026-W37": 12,
+        "2026-W38": 11,
+        "2026-W39": 10
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/quarterly/archive/2026-Q3/revision-16.json",
-  "content_sha256": "4594874ffe3bbd77fa36c964a149a2f6eee2f1eda2d385dab21c98d9f3f2250a"
+  "previous_revision_path": "/data/releases/quarterly/archive/2026-Q3/revision-17.json",
+  "content_sha256": "82cfa34ba2a708da46ead34dc5610dd7a824485a9ef319a826984357abe426a5"
 }
