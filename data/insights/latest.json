@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "public_insights_v4_release_bound",
-    "generated_at": "2026-11-30T22:55:44.022048Z",
+    "generated_at": "2026-11-30T23:51:42.068555Z",
     "release_id": "2026-W48",
     "release_revision": 2,
     "classification_run_id": "687b85c2-5f93-4790-ab8b-357b06ec7d5a",
@@ -9,8 +9,8 @@
     "observation_start": "2026-11-23",
     "observation_end": "2026-11-29",
     "source_of_truth": "/data/analysis/current.json",
-    "coverage_units": 77,
-    "event_units": 76,
+    "coverage_units": 78,
+    "event_units": 77,
     "extra_coverage": 5,
     "first_time_event_records": 133,
     "follow_on_event_records": 0,
@@ -22,12 +22,12 @@
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
-    "total": 76,
-    "evidence_complete": 76,
+    "total": 77,
+    "evidence_complete": 77,
     "human": {
       "gain": 43,
       "loss": 8,
-      "mixed": 13,
+      "mixed": 14,
       "none": 12,
       "unresolved": 0
     },
@@ -35,24 +35,24 @@
       "gain": 52,
       "loss": 6,
       "mixed": 12,
-      "none": 6,
+      "none": 7,
       "unresolved": 0
     }
   },
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "4d52e0d56a188fc1712c169c57ef0055ff4f469db50568517a9f7702e992901b",
+    "content_sha256": "7d65b3d244c83c34d89fe52e22e1fddc70dbf1d6596ed4923716ab1c76d358ed",
     "counts": {
       "collected_developments": 148,
       "collected_sources": 153,
-      "eligible_developments": 76,
-      "eligible_sources": 77,
-      "excluded_developments": 72,
-      "excluded_sources": 76
+      "eligible_developments": 77,
+      "eligible_sources": 78,
+      "excluded_developments": 71,
+      "excluded_sources": 75
     },
     "denominator": {
       "unit": "distinct_development",
-      "value": 76
+      "value": 77
     }
   },
   "collection_inventory": {
