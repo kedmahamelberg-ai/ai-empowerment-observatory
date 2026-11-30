@@ -34,6 +34,8 @@ def assess_body(row: dict[str, Any], *, language: str = "") -> dict[str, Any]:
         flags.append("syndicated_summary_only")
     if re.search(r"cet [eé]v[eéè]nement est pass[eé]", body, re.I):
         flags.append("past_event_listing_not_reporting")
+    if len(body) < 1000 and '阅读全文' in body and ('View Larger Image' in body or 'Dpi Web-Chinese' in body):
+        flags.append("article_teaser_only")
     if body and row.get("text_sha256") and actual_hash != row["text_sha256"]:
         flags.append("body_hash_mismatch")
     if row.get("paywall_detected") is True or str(row.get("paywall_detected")).lower() == "true":
