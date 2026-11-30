@@ -7,7 +7,7 @@
   "period_end": "2026-11-29",
   "generated_at": "2026-11-30T05:23:05.526449Z",
   "codebook_version": "aieo_news_symbiosis_v0.1",
-  "source_release_sha256": "ba1bcfc0b17a492b2a1bd2ffdd7a831d89a16a85c9e9f8960103ddde7b8056c7",
+  "source_release_sha256": "a273950f3dad6df3922ee0e62cee0972451360f76346658b16d7d40921fb5adb",
   "public_status": "current_evidence_reading",
   "scope_note": "Readings of what sources report, claim or anticipate about people and AI. These are not measures of verified real-world impact.",
   "review": {
@@ -16085,5 +16085,12 @@
     "incomplete_written_sources": 62,
     "legacy_configuration_note": "Legacy single-label fields are retained for compatibility; independent axis categories are authoritative under the current policy."
   },
-  "content_sha256": "d2003727d1130fd208d36aa91c0373e887aeb88bfb78390c9b9d5bc8428be6dc"
+  "content_sha256": "c0bb8c801bbca41addcac9062a470be13287f5398b3251f81bc6818744c309d4",
+  "source_revision_rebind": {
+    "policy": "unchanged_reading_inputs_v1",
+    "previous_source_release_sha256": "ba1bcfc0b17a492b2a1bd2ffdd7a831d89a16a85c9e9f8960103ddde7b8056c7",
+    "source_release_sha256": "a273950f3dad6df3922ee0e62cee0972451360f76346658b16d7d40921fb5adb",
+    "reading_inputs_sha256": "0e212858f99c9102ccc31a8bd5c31c604493b21303bf381015f96556a22f4058",
+    "reason": "History metadata changed; source inputs and existing readings are unchanged."
+  }
 }
