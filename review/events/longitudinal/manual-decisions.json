@@ -12,7 +12,7 @@
       "event_b_id": "876698e8-a001-4a36-aab0-285d3eff79ba",
       "relationship": "same_event",
       "canonical_event_id": "876698e8-a001-4a36-aab0-285d3eff79ba",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Both records report the same concrete milestone: Google Gemini crossing one billion users. Different publishers and later publication do not create a new development.",
       "evidence_urls": [
         "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/intelligence-artificielle-l-assistant-gemini-de-google-franchit-a-son-tour-le-milliard-d-utilisateurs-30225866.php",
@@ -26,7 +26,7 @@
       "event_b_id": "a4c54097-862e-49ab-a0c7-4cdc9738e7ca",
       "relationship": "same_event",
       "canonical_event_id": "a4c54097-862e-49ab-a0c7-4cdc9738e7ca",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Both records concern the same Stripe–OpenRouter acquisition agreement. The later confirmation and updated valuation are disclosure stages of one transaction, not a second acquisition.",
       "evidence_urls": [
         "https://siliconangle.com/2026/08/16/stripe-reportedly-finalizes-deal-to-buy-ai-model-router-openrouter-for-more-than-7b/",
@@ -40,7 +40,7 @@
       "event_b_id": "8d82ce09-4c0e-4b86-8cf5-386f71d71b26",
       "relationship": "same_event",
       "canonical_event_id": "8d82ce09-4c0e-4b86-8cf5-386f71d71b26",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Both records report the same Stanford/Arc Institute study in which AI-designed genomes produced viable bacteriophages. “Designed viruses” and “created viable viruses” are descriptions of one research result.",
       "evidence_urls": [
         "https://www.bbc.com/news/articles/c5y3j3ngevmo",
@@ -54,7 +54,7 @@
       "event_b_id": "4e1c3e29-20b6-41e0-a7ac-a5f65cad0822",
       "relationship": "same_event",
       "canonical_event_id": "4e1c3e29-20b6-41e0-a7ac-a5f65cad0822",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Both records report OpenAI pausing Astra work because of critical cybersecurity capability concerns. The later article adds detail but does not report a new company action.",
       "evidence_urls": [
         "https://www.theguardian.com/technology/2026/aug/08/openai-astra-security-concerns",
@@ -68,7 +68,7 @@
       "event_b_id": "385639fc-de7a-4287-8078-57df6354f72a",
       "relationship": "same_event",
       "canonical_event_id": "385639fc-de7a-4287-8078-57df6354f72a",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Both records report the same Twitch policy enabling streamer content to train Amazon generative AI. Backlash in the later headline is coverage framing, not a new real-world occurrence.",
       "evidence_urls": [
         "https://www.ouest-france.fr/high-tech/intelligence-artificielle/twitch-va-utiliser-le-contenu-diffuse-par-les-streameurs-pour-entrainer-lia-generative-damazon-23a452c0-9718-11f1-9ee8-a50506a5291a",
@@ -82,7 +82,7 @@
       "event_b_id": "385639fc-de7a-4287-8078-57df6354f72a",
       "relationship": "same_event",
       "canonical_event_id": "385639fc-de7a-4287-8078-57df6354f72a",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The BBC video and the earlier article report the same Twitch/Amazon training-policy occurrence. A new format or publisher adds coverage volume, not a new event.",
       "evidence_urls": [
         "https://www.ouest-france.fr/high-tech/intelligence-artificielle/twitch-va-utiliser-le-contenu-diffuse-par-les-streameurs-pour-entrainer-lia-generative-damazon-23a452c0-9718-11f1-9ee8-a50506a5291a",
@@ -96,7 +96,7 @@
       "event_b_id": "c57a3b10-cb27-4937-bded-939883794306",
       "relationship": "same_event",
       "canonical_event_id": "c57a3b10-cb27-4937-bded-939883794306",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Both records describe OpenAI’s 18 August launch of ChatGPT for Teens and its stronger restrictions and safeguards. The next-day article is repeated reporting of the same launch.",
       "evidence_urls": [
         "https://openai.com/index/chatgpt-for-teens/",
@@ -111,7 +111,7 @@
       "event_b_id": "545f355d-b12b-450e-92f8-fb3a43a042ff",
       "relationship": "same_topic_only",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "A television/program episode and a separate governance commentary share a subject but do not constitute a causal sequence of real-world actions. They remain separate topic-related records.",
       "evidence_urls": [
         "https://cifu.fudan.edu.cn/05/dc/c412a787932/page.htm",
@@ -125,7 +125,7 @@
       "event_b_id": "eafe403b-0802-4026-be4b-df9a20470615",
       "relationship": "same_topic_only",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Parts II and III are consecutive installments of an editorial series, not separately datable real-world developments. They may be related content, but should not create a real-world story-family progression.",
       "evidence_urls": [
         "https://mronline.org/2026/08/10/artificial-intelligence-the-hype-the-dangers-and-the-resistance-part-ii",
@@ -139,7 +139,7 @@
       "event_b_id": "c0e3b7b9-fc53-41a1-9483-b4df73b08893",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The artifact contains no shared concrete occurrence. One source reports Academician Wang Jian saying AI should be cheap as paper; the other is a separate Tillamook County commentary. The model reason incorrectly attributes Wang Jian to both records.",
       "evidence_urls": [
         "https://news.sciencenet.cn/htmlnews/2026/8/569423.shtm",
@@ -153,7 +153,7 @@
       "event_b_id": "feb17dd1-41ee-4293-8960-0de0181cab68",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The records are separate essays from Creative Commons and the Chinese Social Sciences Network. A shared date and generic language about AI, knowledge and value do not establish one real-world occurrence.",
       "evidence_urls": [
         "https://creativecommons.org/2026/08/19/open-heritage-in-the-age-of-artificial-intelligence",
@@ -167,7 +167,7 @@
       "event_b_id": "b84a96e6-1caa-4e02-b919-4ba0c3059693",
       "relationship": "same_event",
       "canonical_event_id": "b84a96e6-1caa-4e02-b919-4ba0c3059693",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "All four articles report the same FDA request for public input on regulatory considerations for generative-AI-enabled medical devices. Later publication adds coverage, not a new agency action.",
       "evidence_urls": [
         "https://www.todaysmedicaldevelopments.com/news/fda-seeks-public-feedback-regulating-generative-ai-medical-devices",
@@ -183,7 +183,7 @@
       "event_b_id": "810cc9bc-0c85-4a97-a777-8c2626db33f9",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Doctolib data-use concerns and security flaws at OpenAI/Anthropic involve different organisations and occurrences.",
       "evidence_urls": [
         "https://www.humanite.fr/societe/cyberattaque/intelligence-artificielle-ces-zones-dombre-de-lutilisation-des-donnees-par-doctolib",
@@ -197,7 +197,7 @@
       "event_b_id": "c80218c8-b64e-4760-a82a-68e6f5d591a0",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "A Google AI leadership reorganisation and Doctolib data-use concerns are different occurrences.",
       "evidence_urls": [
         "https://www.lefigaro.fr/secteur/high-tech/chez-google-le-grand-menage-a-la-tete-de-l-intelligence-artificielle-20260806",
@@ -211,7 +211,7 @@
       "event_b_id": "c0e3b7b9-fc53-41a1-9483-b4df73b08893",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "These are separate commentaries from different publishers. Similar ethical language and a shared date do not identify one concrete event.",
       "evidence_urls": [
         "https://news.sciencenet.cn/sbhtmlnews/2026/8/390797.shtm",
@@ -225,7 +225,7 @@
       "event_b_id": "c0e3b7b9-fc53-41a1-9483-b4df73b08893",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The WSJ opinion on anthropomorphising AI and the Tillamook commentary are separate editorial publications, not one occurrence.",
       "evidence_urls": [
         "https://www.wsj.com/opinion/don-t-anthropomorphize-artificial-intelligence-ad9ad358",
@@ -239,7 +239,7 @@
       "event_b_id": "7a9e7e0f-a780-4966-89dc-1362ffad7f11",
       "relationship": "same_event",
       "canonical_event_id": "7a9e7e0f-a780-4966-89dc-1362ffad7f11",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The records report Meta’s same 10 August open/semi-open local AI-model launch and Zuckerberg’s open-weight framing. Different headlines emphasise different features of one announcement.",
       "evidence_urls": [
         "https://www.boursorama.com/bourse/actualites-amp/meta-lance-un-nouveau-modele-d-ia-tandis-que-zuckerberg-prone-une-approche-open-weight-f4642596f9e7f952aef6267d20bebcee",
@@ -255,7 +255,7 @@
       "event_b_id": "87321012-058b-4dc5-ac33-5e85941411f8",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "An investment-strategy article and a separate article about AI financial troubles are not the same occurrence.",
       "evidence_urls": [
         "https://www.ai-cio.com/news/artificial-intelligence-moving-up-the-investment-value-chain",
@@ -269,7 +269,7 @@
       "event_b_id": "3262a06f-5d4b-4330-baf5-783518198298",
       "relationship": "same_event",
       "canonical_event_id": "385639fc-de7a-4287-8078-57df6354f72a",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "Both records describe the same 13 August Twitch/Amazon training-policy disclosure; the opt-out mechanism is a detail of that policy, not a separate event.",
       "evidence_urls": [
         "https://www.ouest-france.fr/high-tech/intelligence-artificielle/twitch-va-utiliser-le-contenu-diffuse-par-les-streameurs-pour-entrainer-lia-generative-damazon-23a452c0-9718-11f1-9ee8-a50506a5291a",
@@ -283,7 +283,7 @@
       "event_b_id": "b029ce08-70f0-493c-bcc8-c79063f21b84",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The Heilongjiang education research centre and the Xiong’an training base are different initiatives in different locations.",
       "evidence_urls": [
         "https://news.eol.cn/yaowen/202608/t20260814_2765256.shtml",
@@ -298,7 +298,7 @@
       "event_b_id": "3d679626-d028-4a28-bf04-d9d0e120ca6e",
       "relationship": "keep_separate",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The records review different works and do not report one shared real-world event.",
       "evidence_urls": [
         "https://www.counterfire.org/article/the-reverse-centaurs-guide-to-life-after-ai-how-to-think-about-artificial-intelligence-before-its-too-late-book-review",
@@ -312,7 +312,7 @@
       "event_b_id": "71a35eba-befc-4511-b281-3dec1350cbe8",
       "relationship": "same_event",
       "canonical_event_id": "71a35eba-befc-4511-b281-3dec1350cbe8",
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "All three articles report the same 23 August Alibaba $10 billion Hong Kong fundraising/share-placement plan for AI spending.",
       "evidence_urls": [
         "https://www.sudouest.fr/economie/intelligence-artificielle-alibaba-prevoit-une-levee-de-fonds-de-10-milliards-de-dollars-pour-financer-son-plan-mondial-pour-l-ia-30341575.php",
@@ -327,11 +327,26 @@
       "event_b_id": "385639fc-de7a-4287-8078-57df6354f72a",
       "relationship": "follow_on_development",
       "canonical_event_id": null,
-      "confidence": 1.0,
+      "confidence": 1,
       "reason": "The 21 August lawsuit is a new, separately datable legal action by streamers in response to the earlier Twitch/Amazon training policy. It belongs to the same continuing story but remains a distinct event.",
       "evidence_urls": [
         "https://www.courthousenews.com/online-streamers-sue-twitch-amazon-over-generative-ai-training",
         "https://www.ouest-france.fr/high-tech/intelligence-artificielle/twitch-va-utiliser-le-contenu-diffuse-par-les-streameurs-pour-entrainer-lia-generative-damazon-23a452c0-9718-11f1-9ee8-a50506a5291a"
+      ]
+    },
+    {
+      "decision_id": "w48-2026-11-28-maui-legislative-ai-briefing",
+      "status": "accepted",
+      "event_a_id": "a6736a78-fa3c-48a7-9d43-de9ed1f43fe2",
+      "event_b_id": "f5e91a5f-ca3d-421b-a417-9f43004e2804",
+      "relationship": "same_event",
+      "canonical_event_id": "f5e91a5f-ca3d-421b-a417-9f43004e2804",
+      "confidence": 1,
+      "reason": "The two LSBR career-advice digest URLs and Maui Now report the same 28 November legislative briefing. Their shared news-discovery thumbnail, matching date and identical full event slug confirm duplicate coverage; Maui Now provides the full original report.",
+      "evidence_urls": [
+        "https://mauinow.com/2026/11/28/legislative-briefing-focuses-on-responsible-ai-policy-cybersecurity-and-its-role-in-government",
+        "https://www.lsbr.uk/news/legislative-briefing-focuses-on-responsible-ai-policy-cybersecurity-and-its-role-in-government",
+        "https://www.lsbr.uk/news/legislative-briefing-focuses-on-responsible-ai-policy-cybersecurity-and-its-role-in-government-2"
       ]
     }
   ]
