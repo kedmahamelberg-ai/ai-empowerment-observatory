@@ -40,6 +40,9 @@ def publication_source_views(release, relationship, manifest=None):
                        "url": review["source_url"], "published_date": review["published_date"],
                        "source_language": review["source_language"]}
         source.update(replacement)
+        event.update(event_title=review["headline"], event_summary=review["source_note"])
+        row["event_title"] = review["headline"]
+        row["reasoning"] = review["source_note"]
         for article in (release.get("units") or {}).get("coverage_articles", []):
             if article.get("article_id") == aid:
                 article.update(replacement, headline_original=review["headline"], headline_english=review["headline"])
