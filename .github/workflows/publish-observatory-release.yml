@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
     paths:
+      - '.github/workflows/publish-observatory-release.yml'
       - 'ads.txt'
       - 'analytics.js'
       - 'assets/fonts/**'
@@ -14,6 +15,8 @@ on:
       - 'config/search-identity.json'
       - 'scripts/search_metadata.py'
       - 'scripts/build_public_site.py'
+      - 'scripts/complete_content.py'
+      - 'scripts/source_evidence_quality.py'
       - 'scripts/public_directional_release.py'
       - 'index.html'
       - 'site.js'
