@@ -1,17 +1,17 @@
 {
   "meta": {
-    "stage": "7C.6_validated_whole_sources",
+    "stage": "7C.5a_full_body_required",
     "provisional": true,
     "classification_run_id": "687b85c2-5f93-4790-ab8b-357b06ec7d5a",
     "run_key": "dual_lens_20261130T043531Z",
-    "collection_run_key": "run_20261130T034017Z",
-    "codebook": "observatory_dual_lens_v1.1",
+    "confidence_calibrated": false,
+    "residual_normalized_count": 72,
+    "confidence_note": "Model self-confidence is excluded from index weighting and quality-review selection.",
     "method": {
       "coverage_lens": "one weight per observed AI-relevant article",
       "event_lens": "one weight per unique active AI event",
       "empowerment_index": "mean deterministic unit score x 100",
       "directional_amplification_gap": "Coverage Empowerment Index - Event Empowerment Index",
-      "country_rule": "primary event country only in pilot country aggregation; global/multi-country metadata is retained separately",
       "country_signal_min_n": 3
     }
   },
@@ -22,16 +22,16 @@
       "country_iso3": null,
       "unit_count_total": 164,
       "unit_count_ai_relevant": 164,
-      "unit_count_scored": 88,
-      "review_required_count": 80,
-      "empowerment_index": 32.5758,
-      "mean_confidence": 0.3598,
+      "unit_count_scored": 91,
+      "review_required_count": 73,
+      "empowerment_index": 31.5018,
+      "mean_confidence": null,
       "status_distribution": {
         "expanding": 0.2744,
         "contracting": 0.0244,
         "mixed": 0.1098,
-        "non_empowerment": 0.128,
-        "unclear": 0.4634
+        "non_empowerment": 0.1463,
+        "unclear": 0.4451
       },
       "narrative_distribution": {
         "opportunity": 0.2805,
@@ -60,16 +60,16 @@
       "country_iso3": null,
       "unit_count_total": 159,
       "unit_count_ai_relevant": 159,
-      "unit_count_scored": 86,
-      "review_required_count": 78,
-      "empowerment_index": 31.3954,
-      "mean_confidence": 0.3619,
+      "unit_count_scored": 155,
+      "review_required_count": 4,
+      "empowerment_index": 17.4194,
+      "mean_confidence": null,
       "status_distribution": {
         "expanding": 0.2642,
         "contracting": 0.0252,
         "mixed": 0.1195,
-        "non_empowerment": 0.1321,
-        "unclear": 0.4591
+        "non_empowerment": 0.566,
+        "unclear": 0.0252
       },
       "narrative_distribution": {
         "opportunity": 0.2767,
@@ -95,9 +95,9 @@
     "amplification": {
       "scope": "global",
       "country_iso3": null,
-      "coverage_index": 32.5758,
-      "event_index": 31.3954,
-      "directional_amplification_gap": 1.1804,
+      "coverage_index": 31.5018,
+      "event_index": 17.4194,
+      "directional_amplification_gap": 14.0824,
       "coverage_unit_count": 164,
       "event_unit_count": 159,
       "coverage_event_ratio": 1.0314,
@@ -130,7 +130,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 33.3333,
-        "mean_confidence": 0.6,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -168,7 +168,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 33.3333,
-        "mean_confidence": 0.6,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -234,7 +234,7 @@
         "unit_count_scored": 8,
         "review_required_count": 0,
         "empowerment_index": 25.0,
-        "mean_confidence": 0.6625,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.375,
           "contracting": 0.0,
@@ -272,7 +272,7 @@
         "unit_count_scored": 8,
         "review_required_count": 0,
         "empowerment_index": 25.0,
-        "mean_confidence": 0.6625,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.375,
           "contracting": 0.0,
@@ -338,7 +338,7 @@
         "unit_count_scored": 16,
         "review_required_count": 1,
         "empowerment_index": 56.25,
-        "mean_confidence": 0.6618,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.7647,
           "contracting": 0.0588,
@@ -376,7 +376,7 @@
         "unit_count_scored": 16,
         "review_required_count": 1,
         "empowerment_index": 56.25,
-        "mean_confidence": 0.6618,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.7647,
           "contracting": 0.0588,
@@ -442,7 +442,7 @@
         "unit_count_scored": 8,
         "review_required_count": 0,
         "empowerment_index": 20.8333,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.375,
           "contracting": 0.125,
@@ -480,7 +480,7 @@
         "unit_count_scored": 8,
         "review_required_count": 0,
         "empowerment_index": 20.8333,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.375,
           "contracting": 0.125,
@@ -546,7 +546,7 @@
         "unit_count_scored": 2,
         "review_required_count": 0,
         "empowerment_index": 50.0,
-        "mean_confidence": 0.625,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -584,7 +584,7 @@
         "unit_count_scored": 2,
         "review_required_count": 0,
         "empowerment_index": 50.0,
-        "mean_confidence": 0.625,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -650,7 +650,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.75,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -688,7 +688,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.75,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -754,7 +754,7 @@
         "unit_count_scored": 2,
         "review_required_count": 0,
         "empowerment_index": 33.3334,
-        "mean_confidence": 0.575,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.5,
           "contracting": 0.0,
@@ -792,7 +792,7 @@
         "unit_count_scored": 2,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -855,16 +855,16 @@
         "country_iso3": "USA",
         "unit_count_total": 16,
         "unit_count_ai_relevant": 16,
-        "unit_count_scored": 14,
-        "review_required_count": 4,
-        "empowerment_index": 26.1905,
-        "mean_confidence": 0.6687,
+        "unit_count_scored": 16,
+        "review_required_count": 0,
+        "empowerment_index": 22.9167,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.375,
           "contracting": 0.125,
           "mixed": 0.25,
-          "non_empowerment": 0.125,
-          "unclear": 0.125
+          "non_empowerment": 0.25,
+          "unclear": 0.0
         },
         "narrative_distribution": {
           "opportunity": 0.375,
@@ -893,16 +893,16 @@
         "country_iso3": "USA",
         "unit_count_total": 16,
         "unit_count_ai_relevant": 16,
-        "unit_count_scored": 14,
-        "review_required_count": 4,
-        "empowerment_index": 26.1905,
-        "mean_confidence": 0.6687,
+        "unit_count_scored": 16,
+        "review_required_count": 0,
+        "empowerment_index": 22.9167,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.375,
           "contracting": 0.125,
           "mixed": 0.25,
-          "non_empowerment": 0.125,
-          "unclear": 0.125
+          "non_empowerment": 0.25,
+          "unclear": 0.0
         },
         "narrative_distribution": {
           "opportunity": 0.375,
@@ -928,8 +928,8 @@
       "amplification": {
         "scope": "country",
         "country_iso3": "USA",
-        "coverage_index": 26.1905,
-        "event_index": 26.1905,
+        "coverage_index": 22.9167,
+        "event_index": 22.9167,
         "directional_amplification_gap": 0.0,
         "coverage_unit_count": 16,
         "event_unit_count": 16,
