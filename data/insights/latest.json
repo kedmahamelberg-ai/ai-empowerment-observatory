@@ -1,16 +1,16 @@
 {
   "meta": {
     "version": "public_insights_v4_release_bound",
-    "generated_at": "2026-11-30T05:24:41.695269Z",
+    "generated_at": "2026-11-30T22:49:51.440213Z",
     "release_id": "2026-W48",
-    "release_revision": 1,
+    "release_revision": 2,
     "classification_run_id": "687b85c2-5f93-4790-ab8b-357b06ec7d5a",
     "collection_run_id": "cb9fcf96-c14b-45e5-9ee3-c0f6d4a8c320",
     "observation_start": "2026-11-23",
     "observation_end": "2026-11-29",
     "source_of_truth": "/data/analysis/current.json",
-    "coverage_units": 85,
-    "event_units": 83,
+    "coverage_units": 71,
+    "event_units": 70,
     "extra_coverage": 5,
     "first_time_event_records": 133,
     "follow_on_event_records": 0,
@@ -22,37 +22,37 @@
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
-    "total": 83,
-    "evidence_complete": 83,
+    "total": 70,
+    "evidence_complete": 70,
     "human": {
-      "gain": 49,
+      "gain": 38,
       "loss": 8,
-      "mixed": 14,
+      "mixed": 12,
       "none": 12,
       "unresolved": 0
     },
     "ai": {
-      "gain": 56,
+      "gain": 47,
       "loss": 6,
-      "mixed": 14,
-      "none": 7,
+      "mixed": 11,
+      "none": 6,
       "unresolved": 0
     }
   },
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "e4572101d1647afe826dadf68c35c236a567ef35a73225ccbdfca0bb0b95dd4c",
+    "content_sha256": "b127b86adba924e9d1e21a99a234ead35f70e2b6f0181dc4b77e4c7ca0404cd8",
     "counts": {
       "collected_developments": 148,
       "collected_sources": 153,
-      "eligible_developments": 83,
-      "eligible_sources": 85,
-      "excluded_developments": 65,
-      "excluded_sources": 68
+      "eligible_developments": 70,
+      "eligible_sources": 71,
+      "excluded_developments": 78,
+      "excluded_sources": 82
     },
     "denominator": {
       "unit": "distinct_development",
-      "value": 83
+      "value": 70
     }
   },
   "collection_inventory": {
@@ -1203,5 +1203,5 @@
       }
     }
   },
-  "source_relationship_sha256": "d2003727d1130fd208d36aa91c0373e887aeb88bfb78390c9b9d5bc8428be6dc"
+  "source_relationship_sha256": "ddae6bcca0da773aea3d55f305e4944cee97dc4da84aa4e0a6f3cdc1d3b47f7f"
 }
