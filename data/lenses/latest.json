@@ -1,17 +1,17 @@
 {
   "meta": {
-    "stage": "7C.6_validated_whole_sources",
+    "stage": "7C.5a_full_body_required",
     "provisional": true,
     "classification_run_id": "5fdfb03a-660f-4ddd-b3fa-feb73f811e87",
     "run_key": "dual_lens_20261130T061222Z",
-    "collection_run_key": "run_20261130T052803Z",
-    "codebook": "observatory_dual_lens_v1.1",
+    "confidence_calibrated": false,
+    "residual_normalized_count": 65,
+    "confidence_note": "Model self-confidence is excluded from index weighting and quality-review selection.",
     "method": {
       "coverage_lens": "one weight per observed AI-relevant article",
       "event_lens": "one weight per unique active AI event",
       "empowerment_index": "mean deterministic unit score x 100",
       "directional_amplification_gap": "Coverage Empowerment Index - Event Empowerment Index",
-      "country_rule": "primary event country only in pilot country aggregation; global/multi-country metadata is retained separately",
       "country_signal_min_n": 3
     }
   },
@@ -22,16 +22,16 @@
       "country_iso3": null,
       "unit_count_total": 156,
       "unit_count_ai_relevant": 156,
-      "unit_count_scored": 83,
-      "review_required_count": 79,
-      "empowerment_index": 25.7028,
-      "mean_confidence": 0.3497,
+      "unit_count_scored": 84,
+      "review_required_count": 72,
+      "empowerment_index": 25.3968,
+      "mean_confidence": null,
       "status_distribution": {
         "expanding": 0.2051,
         "contracting": 0.0192,
         "mixed": 0.1795,
-        "non_empowerment": 0.1282,
-        "unclear": 0.4679
+        "non_empowerment": 0.1346,
+        "unclear": 0.4615
       },
       "narrative_distribution": {
         "opportunity": 0.2756,
@@ -60,16 +60,16 @@
       "country_iso3": null,
       "unit_count_total": 152,
       "unit_count_ai_relevant": 152,
-      "unit_count_scored": 82,
-      "review_required_count": 76,
-      "empowerment_index": 26.0163,
-      "mean_confidence": 0.3559,
+      "unit_count_scored": 146,
+      "review_required_count": 6,
+      "empowerment_index": 14.6119,
+      "mean_confidence": null,
       "status_distribution": {
         "expanding": 0.2105,
         "contracting": 0.0197,
         "mixed": 0.1776,
-        "non_empowerment": 0.1316,
-        "unclear": 0.4605
+        "non_empowerment": 0.5526,
+        "unclear": 0.0395
       },
       "narrative_distribution": {
         "opportunity": 0.2763,
@@ -95,9 +95,9 @@
     "amplification": {
       "scope": "global",
       "country_iso3": null,
-      "coverage_index": 25.7028,
-      "event_index": 26.0163,
-      "directional_amplification_gap": -0.3135,
+      "coverage_index": 25.3968,
+      "event_index": 14.6119,
+      "directional_amplification_gap": 10.7849,
       "coverage_unit_count": 156,
       "event_unit_count": 152,
       "coverage_event_ratio": 1.0263,
@@ -130,7 +130,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -168,7 +168,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -232,9 +232,9 @@
         "unit_count_total": 9,
         "unit_count_ai_relevant": 9,
         "unit_count_scored": 9,
-        "review_required_count": 1,
+        "review_required_count": 0,
         "empowerment_index": 29.6296,
-        "mean_confidence": 0.6444,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.4444,
           "contracting": 0.0,
@@ -270,9 +270,9 @@
         "unit_count_total": 9,
         "unit_count_ai_relevant": 9,
         "unit_count_scored": 9,
-        "review_required_count": 1,
+        "review_required_count": 0,
         "empowerment_index": 29.6296,
-        "mean_confidence": 0.6444,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.4444,
           "contracting": 0.0,
@@ -336,9 +336,9 @@
         "unit_count_total": 17,
         "unit_count_ai_relevant": 17,
         "unit_count_scored": 16,
-        "review_required_count": 4,
+        "review_required_count": 1,
         "empowerment_index": 47.9167,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.5882,
           "contracting": 0.0,
@@ -374,9 +374,9 @@
         "unit_count_total": 17,
         "unit_count_ai_relevant": 17,
         "unit_count_scored": 16,
-        "review_required_count": 4,
+        "review_required_count": 1,
         "empowerment_index": 47.9167,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.5882,
           "contracting": 0.0,
@@ -442,7 +442,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -480,7 +480,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -546,7 +546,7 @@
         "unit_count_scored": 0,
         "review_required_count": 1,
         "empowerment_index": null,
-        "mean_confidence": 0.75,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -584,7 +584,7 @@
         "unit_count_scored": 0,
         "review_required_count": 1,
         "empowerment_index": null,
-        "mean_confidence": 0.75,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -650,7 +650,7 @@
         "unit_count_scored": 7,
         "review_required_count": 1,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.5938,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -688,7 +688,7 @@
         "unit_count_scored": 7,
         "review_required_count": 1,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.5938,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -754,7 +754,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.6,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -858,7 +858,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.6,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -896,7 +896,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.6,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -962,7 +962,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1000,7 +1000,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.65,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1066,7 +1066,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.5,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1104,7 +1104,7 @@
         "unit_count_scored": 2,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.625,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1170,7 +1170,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 100.0,
-        "mean_confidence": 0.55,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1208,7 +1208,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 100.0,
-        "mean_confidence": 0.55,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1272,9 +1272,9 @@
         "unit_count_total": 15,
         "unit_count_ai_relevant": 15,
         "unit_count_scored": 15,
-        "review_required_count": 1,
+        "review_required_count": 0,
         "empowerment_index": 11.1111,
-        "mean_confidence": 0.66,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.3333,
           "contracting": 0.2,
@@ -1310,9 +1310,9 @@
         "unit_count_total": 14,
         "unit_count_ai_relevant": 14,
         "unit_count_scored": 14,
-        "review_required_count": 1,
+        "review_required_count": 0,
         "empowerment_index": 11.9048,
-        "mean_confidence": 0.6643,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.3571,
           "contracting": 0.2143,
