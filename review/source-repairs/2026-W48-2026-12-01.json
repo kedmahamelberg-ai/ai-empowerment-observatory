@@ -1,0 +1,110 @@
+{
+  "schema_version": "aieo_source_repair_audit_v1",
+  "reviewed_at": "2026-12-01",
+  "release_id": "2026-W48",
+  "audit_complete": false,
+  "review_origin": "source_reviewed_agent",
+  "scope": "The eleven source-only W48 records; this is not certification of every previously published article.",
+  "findings": [
+    {
+      "event_id": "a6736a78-fa3c-48a7-9d43-de9ed1f43fe2",
+      "fault": "event_identity",
+      "field": "canonical_event_id",
+      "source": "https://mauinow.com/2026/11/28/legislative-briefing-focuses-on-responsible-ai-policy-cybersecurity-and-its-role-in-government",
+      "evidence": "Same title, date, event slug and discovery thumbnail; two LSBR digest links duplicate the Maui Now original.",
+      "status": "merged_and_verified",
+      "canonical_event_id": "f5e91a5f-ca3d-421b-a417-9f43004e2804"
+    },
+    {
+      "event_id": "c9133e7a-e9ea-4e30-bbc5-5b6af5d1a664",
+      "fault": "source_extraction",
+      "field": "stored evidence_text",
+      "source": "https://www.pharmacypracticenews.com/Policy/Article/11-26/503B-FDA-Inspection-Surge-Driven-by-Artificial-Intelligence/82086",
+      "evidence": "LSBR digest asserts 503000 inspections, apparently misreading the legal designation 503B. Exact original located but serves an access challenge; its body has not been verified.",
+      "status": "original_link_repaired_publication_withheld"
+    },
+    {
+      "event_id": "18572a7c-7237-4b46-92a7-49ab18f4214c",
+      "fault": "source_extraction",
+      "field": "full_source readiness",
+      "source": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html",
+      "evidence": "LSBR is a career digest; linked original returns HTTP 429 and saved original evidence is headline-only.",
+      "status": "withheld_pending_original_access"
+    },
+    {
+      "event_id": "0aec79b8-fbba-44c8-ba2c-d20803ec1534",
+      "fault": "source_identity",
+      "field": "articles.canonical_url and current body snapshot",
+      "source": "https://bioengineer.org/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies/",
+      "evidence": "Exact linked publisher's complete report was read and stored, replacing the digest while preserving article ID e7275ca5a8129cb306334bcb071ca960. The old digest-bound public reading cannot certify the replacement.",
+      "status": "original_recovered_fresh_source_bound_reading_still_required"
+    },
+    {
+      "event_id": "60d8b559-3b82-428b-93f2-8567b4bbac35",
+      "fault": "source_chronology",
+      "field": "published_at used for weekly selection",
+      "source": "https://www.concordia.ca/research/learning-performance/projects/theme-1-1.html",
+      "evidence": "Undated ongoing-project page; November discovery date does not establish a new November report.",
+      "status": "chronology_hold_applied"
+    },
+    {
+      "event_id": "f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
+      "fault": "source_chronology",
+      "field": "published_at used for weekly selection",
+      "source": "https://www.dfmc.com.cn/dfmc/kjcx/tyzn/tjdmx/index.html",
+      "evidence": "Undated product page; the separately verified filing announcement is dated 19 March 2026.",
+      "status": "chronology_hold_applied"
+    },
+    {
+      "event_id": "1000c6be-1e4b-487d-a990-7d87fe76533c",
+      "fault": "source_chronology",
+      "field": "published_at used for weekly selection",
+      "source": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit",
+      "evidence": "Archived May 6 event listing; a November sidebar date is not its event or article date.",
+      "status": "chronology_hold_applied"
+    },
+    {
+      "event_id": "9cc0725b-d2d3-4231-ade5-460c12ca6ba1",
+      "fault": "editorial",
+      "field": "what_happened and support quotes",
+      "source": "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_11126737.html",
+      "evidence": "91 organizations recruited online and onsite, with 80 at the venue; AI job shares refer to onsite roles. Original seed's headline-support quote was below the validator's minimum length.",
+      "status": "corrected_and_independently_accepted"
+    },
+    {
+      "event_id": "bf731693-765d-4ecd-88ff-2893a5f1438a",
+      "fault": "editorial",
+      "field": "headline and AI box",
+      "source": "https://www.reforme.net/oeil-reforme/comment-vivre-avec-lintelligence-artificielle-loeil-de-reforme-du-26-novembre-2026",
+      "evidence": "Source identifies Pluen as an engineer, not a nationality; its claim that AI does better at certain problems is not evidence of improvement over time.",
+      "status": "corrected_and_independently_accepted"
+    },
+    {
+      "event_id": "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
+      "fault": "editorial_and_publication_hold",
+      "field": "headline, locked first-article handling, content-clearing correction",
+      "source": "https://dioceseparis.fr/conference-leon-et-l-intelligence.html",
+      "evidence": "Le Christ Vert and Father Etienne Grenet organize the December 10 event; the church is the venue. Complete invitation supports an upcoming-event article, not an outcome report. Exact seed now passes review; stale clearing hold removed.",
+      "status": "independently_accepted_final_live_verification_pending"
+    },
+    {
+      "event_id": "71984378-87e3-40c1-be53-6e1644db37d8",
+      "fault": "editorial",
+      "field": "deck, human/AI boxes, body",
+      "source": "https://news.un.org/zh/story/2026/11/1143270",
+      "evidence": "The university president refers to people generally, not only students; access concerns AI education; planned publication contains research findings and policy recommendations; advice to countries is not an AI outcome.",
+      "status": "corrected_and_independently_accepted_final_live_verification_pending"
+    }
+  ],
+  "prevention_prs": [
+    28,
+    29,
+    30,
+    31
+  ],
+  "notes": [
+    "No human-reviewed flag was added by this source audit.",
+    "Digest snapshots were retained but made non-current.",
+    "Six other already-completed stories associated with digest discovery URLs require separate item-by-item provenance review; this audit does not certify them."
+  ]
+}
