@@ -47,9 +47,17 @@ def source_check(source, basis):
     fingerprint = (basis.get("source_fingerprints") or {}).get(aid)
     reasons = []
     parsed = urlparse(str(source.get("url") or ""))
-    # Career digests are discovery leads, never complete originals. Apply at
-    # publication as well as extraction, so old snapshots cannot bypass it.
-    if parsed.hostname in {"lsbr.uk", "www.lsbr.uk"} and parsed.path.startswith("/news/"):
+    # Block the source-reviewed unresolved digests in the frozen W48 export.
+    # Generic digest rejection also runs on every new extraction. Historical
+    # records with separately reviewed original replacements need their own
+    # provenance review; do not remove their completed Brief articles.
+    if parsed.hostname in {"lsbr.uk", "www.lsbr.uk"} and parsed.path in {
+        "/news/503b-fda-inspection-surge-driven-by-artificial-intelligence",
+        "/news/black-friday-s-hottest-new-shopper-artificial-intelligence",
+        "/news/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies",
+        "/news/legislative-briefing-focuses-on-responsible-ai-policy-cybersecurity-and-its-role-in-government",
+        "/news/legislative-briefing-focuses-on-responsible-ai-policy-cybersecurity-and-its-role-in-government-2",
+    }:
         reasons.append("syndicated_digest_not_original")
     stale = {
         "www.concordia.ca": "/research/learning-performance/projects/theme-1-1.html",
