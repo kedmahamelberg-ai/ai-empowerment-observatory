@@ -792,12 +792,22 @@ def restate_one(
     )
 
     if not dry_run:
+        from rebind_relationship_revision import plan_rebind
+        # Metadata-only restatements keep their validated reading in the same
+        # commit. Changed sources or membership still require classification.
+        try:
+            relationship_writes = plan_rebind(ROOT, original, updated)
+        except ValueError as exc:
+            relationship_writes = []
+            print('Relationship revision requires a fresh publication: ' + str(exc))
         if not archive.exists():
             write_json(archive, original)
         write_json(path, updated)
         current = load_json(CURRENT_RELEASE)
         if isinstance(current, dict) and current.get("release_id") == original.get("release_id"):
             write_json(CURRENT_RELEASE, updated)
+        for relationship_path, payload in relationship_writes:
+            write_json(relationship_path, payload)
         record_release_revision(
             client,
             release_id=str(original["release_id"]),
