@@ -17,6 +17,7 @@ import json
 import hashlib
 from pathlib import Path
 from complete_content import build_cohort, brief_export, export_audit_csv
+from publication_source_reviews import publication_source_views
 from public_directional_release import export_public_csv
 from search_metadata import add_metadata
 
@@ -200,6 +201,8 @@ def main() -> None:
     release = json.loads((SITE / "data/releases/current.json").read_text(encoding="utf-8"))
     relationship_path = SITE / "data/symbiosis/current.json"
     relationship = json.loads(relationship_path.read_text(encoding="utf-8"))
+    release, relationship = publication_source_views(release, relationship)
+    (SITE / "data/releases/current.json").write_text(json.dumps(release, ensure_ascii=False) + "\n", encoding="utf-8")
     cohort = build_cohort(release, relationship)
     export = brief_export(release, relationship, cohort)
     relationship["complete_content"] = cohort
