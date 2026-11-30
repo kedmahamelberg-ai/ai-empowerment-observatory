@@ -32,6 +32,8 @@ def assess_body(row: dict[str, Any], *, language: str = "") -> dict[str, Any]:
         flags.append("body_missing")
     if syndicated_summary_only(body):
         flags.append("syndicated_summary_only")
+    if re.search(r"cet [eé]v[eéè]nement est pass[eé]", body, re.I):
+        flags.append("past_event_listing_not_reporting")
     if body and row.get("text_sha256") and actual_hash != row["text_sha256"]:
         flags.append("body_hash_mismatch")
     if row.get("paywall_detected") is True or str(row.get("paywall_detected")).lower() == "true":

@@ -23,6 +23,11 @@ class SyndicatedScope(unittest.TestCase):
         text = 'Original reporting: a detailed account of a public meeting and the proposals discussed by its participants. ' * 3
         self.assertTrue(assess_body({'body_text': text, 'content_basis': 'full_source'})['usable_complete_body'])
 
+    def test_expired_event_listing_is_not_current_reporting(self):
+        listing='Cet évènement est passé ! Rencontre citoyenne sur l’intelligence artificielle. ' * 3
+        result=assess_body({'body_text':listing,'content_basis':'full_source'})
+        self.assertIn('past_event_listing_not_reporting',result['flags'])
+
     def test_html_scope_is_checked_before_extraction_can_strip_scope_labels(self):
         missing = [name for name in ('bs4', 'trafilatura', 'tldextract', 'pypdf')
                    if importlib.util.find_spec(name) is None]
