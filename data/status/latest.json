@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T05:24:44.956668Z",
+  "generated_at": "2026-11-30T22:49:54.862433Z",
   "system_status": "operational",
   "release_id": "2026-W48",
-  "release_revision": 1,
+  "release_revision": 2,
   "period_start": "2026-11-23",
   "period_end": "2026-11-29",
   "release_status": "provisional_automated",
@@ -12,16 +12,16 @@
   "source_of_truth": "/data/releases/current.json",
   "latest": {
     "release_id": "2026-W48",
-    "coverage_units": 85,
-    "event_units": 83,
-    "complete_content_cohort_sha256": "e4572101d1647afe826dadf68c35c236a567ef35a73225ccbdfca0bb0b95dd4c",
+    "coverage_units": 71,
+    "event_units": 70,
+    "complete_content_cohort_sha256": "b127b86adba924e9d1e21a99a234ead35f70e2b6f0181dc4b77e4c7ca0404cd8",
     "collection_inventory": {
       "collected_developments": 148,
       "collected_sources": 153,
-      "eligible_developments": 83,
-      "eligible_sources": 85,
-      "excluded_developments": 65,
-      "excluded_sources": 68
+      "eligible_developments": 70,
+      "eligible_sources": 71,
+      "excluded_developments": 78,
+      "excluded_sources": 82
     },
     "review_queue_count": 72,
     "relationship_status": "current_evidence_reading"
