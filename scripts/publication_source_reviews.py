@@ -2,7 +2,7 @@
 from copy import deepcopy
 import json
 from pathlib import Path
-from independent_axes import validate_axes
+from independent_axes import validate_axes, summarize_axes, signals_from_axes, PATTERNS
 
 PATH = Path(__file__).resolve().parents[1] / "validation/source-identity-reviews.json"
 
@@ -10,12 +10,15 @@ def publication_source_views(release, relationship, manifest=None):
     if manifest is None:
         manifest = json.loads(PATH.read_text()) if PATH.exists() else {}
     if manifest.get("release_id") != release.get("release_id"):
-        return release, relationship
+        if changed:
+        relationship["directional_summary"] = summarize_axes(relationship["evidence"])
+    return release, relationship
     if manifest.get("schema_version") != "aieo_source_identity_reviews_v1":
         raise ValueError("Unknown source identity review schema")
     release, relationship = deepcopy(release), deepcopy(relationship)
     events = {str(r.get("effective_event_id") or r.get("event_id")): r for r in release.get("evidence", [])}
     readings = {str(r.get("event_id")): r for r in relationship.get("evidence", [])}
+    changed = False
     for review in manifest.get("records", []):
         eid, aid = review["event_id"], review["article_id"]
         if eid not in events or eid not in readings:
@@ -53,6 +56,13 @@ def publication_source_views(release, relationship, manifest=None):
                 "usable_complete_body": True, "flags": [], "body_sha256": review["body_sha256"],
                 "characters": review["characters"], "source_language": review["source_language"],
                 "scope": "written_page", "automated_check_is_not_completeness_certification": True}}}
+        row["public_takeaway"] = review["source_note"]
+        row["evidence_summary"] = review["source_note"]
+        row["public_signals"] = signals_from_axes(row["axes"], distribution=row.get("distribution_signal", "not_shown"))
+        row["relationship_patterns"] = {key: False for key in PATTERNS}
+        row["relationship_evidence"] = {}
+        row["relationship_pattern_status"] = "assessed"
+        changed = True
         row["correction_provenance"] = {"review_origin": review["review_origin"],
             "previous_url": review["previous_url"], "body_sha256": review["body_sha256"]}
     return release, relationship
