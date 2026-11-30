@@ -10,9 +10,7 @@ def publication_source_views(release, relationship, manifest=None):
     if manifest is None:
         manifest = json.loads(PATH.read_text()) if PATH.exists() else {}
     if manifest.get("release_id") != release.get("release_id"):
-        if changed:
-        relationship["directional_summary"] = summarize_axes(relationship["evidence"])
-    return release, relationship
+        return release, relationship
     if manifest.get("schema_version") != "aieo_source_identity_reviews_v1":
         raise ValueError("Unknown source identity review schema")
     release, relationship = deepcopy(release), deepcopy(relationship)
@@ -65,4 +63,6 @@ def publication_source_views(release, relationship, manifest=None):
         changed = True
         row["correction_provenance"] = {"review_origin": review["review_origin"],
             "previous_url": review["previous_url"], "body_sha256": review["body_sha256"]}
+    if changed:
+        relationship["directional_summary"] = summarize_axes(relationship["evidence"])
     return release, relationship
