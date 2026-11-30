@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
     paths:
+      - '.github/workflows/publish-observatory-release.yml'
       - 'ads.txt'
       - 'analytics.js'
       - 'assets/fonts/**'
