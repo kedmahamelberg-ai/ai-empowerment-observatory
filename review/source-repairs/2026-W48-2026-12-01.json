@@ -1,10 +1,10 @@
 {
   "schema_version": "aieo_source_repair_audit_v1",
-  "reviewed_at": "2026-12-01",
+  "reviewed_at": "2026-12-01 00:43:53 UTC",
   "release_id": "2026-W48",
   "audit_complete": false,
   "review_origin": "source_reviewed_agent",
-  "scope": "The eleven source-only W48 records; this is not certification of every previously published article.",
+  "scope": "The eleven requested W48 source-only records and five additional digest-based records; not certification of every previously published article.",
   "findings": [
     {
       "event_id": "a6736a78-fa3c-48a7-9d43-de9ed1f43fe2",
@@ -37,7 +37,11 @@
       "field": "articles.canonical_url and current body snapshot",
       "source": "https://bioengineer.org/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies/",
       "evidence": "Exact linked publisher's complete report was read and stored, replacing the digest while preserving article ID e7275ca5a8129cb306334bcb071ca960. The old digest-bound public reading cannot certify the replacement.",
-      "status": "original_recovered_fresh_source_bound_reading_still_required"
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
     },
     {
       "event_id": "60d8b559-3b82-428b-93f2-8567b4bbac35",
@@ -69,7 +73,11 @@
       "field": "what_happened and support quotes",
       "source": "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_11126737.html",
       "evidence": "91 organizations recruited online and onsite, with 80 at the venue; AI job shares refer to onsite roles. Original seed's headline-support quote was below the validator's minimum length.",
-      "status": "corrected_and_independently_accepted"
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
     },
     {
       "event_id": "bf731693-765d-4ecd-88ff-2893a5f1438a",
@@ -77,7 +85,11 @@
       "field": "headline and AI box",
       "source": "https://www.reforme.net/oeil-reforme/comment-vivre-avec-lintelligence-artificielle-loeil-de-reforme-du-26-novembre-2026",
       "evidence": "Source identifies Pluen as an engineer, not a nationality; its claim that AI does better at certain problems is not evidence of improvement over time.",
-      "status": "corrected_and_independently_accepted"
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
     },
     {
       "event_id": "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
@@ -85,7 +97,11 @@
       "field": "headline, locked first-article handling, content-clearing correction",
       "source": "https://dioceseparis.fr/conference-leon-et-l-intelligence.html",
       "evidence": "Le Christ Vert and Father Etienne Grenet organize the December 10 event; the church is the venue. Complete invitation supports an upcoming-event article, not an outcome report. Exact seed now passes review; stale clearing hold removed.",
-      "status": "independently_accepted_final_live_verification_pending"
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
     },
     {
       "event_id": "71984378-87e3-40c1-be53-6e1644db37d8",
@@ -93,18 +109,133 @@
       "field": "deck, human/AI boxes, body",
       "source": "https://news.un.org/zh/story/2026/11/1143270",
       "evidence": "The university president refers to people generally, not only students; access concerns AI education; planned publication contains research findings and policy recommendations; advice to countries is not an AI outcome.",
-      "status": "corrected_and_independently_accepted_final_live_verification_pending"
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
+    },
+    {
+      "event_id": "b2297c59-ae73-4d04-9100-a70bebed3772",
+      "fault": "source_identity_and_editorial",
+      "field": "sources, full-source evidence, independent axes and article fields",
+      "source": "https://al-fanarmedia.org/2026/11/how-artificial-intelligence-is-reshaping-university-assessment/",
+      "evidence": "The selected LSBR page was a career digest. Complete credited original reviewed; exact private source body bound to the retained event/article IDs.",
+      "body_sha256": "ff1ea73676b515b7ae253fb6780351fad7318fe72bd2187ce9a37b61834c402e",
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
+    },
+    {
+      "event_id": "cec0322a-9428-4b63-bf92-90897c8cb3af",
+      "fault": "source_identity_and_editorial",
+      "field": "sources, full-source evidence, independent axes and article fields",
+      "source": "https://www.deseret.com/opinion/2026/11/28/hope-in-artificial-intelligence/",
+      "evidence": "The selected LSBR page was a career digest. Complete credited original reviewed; exact private source body bound to the retained event/article IDs.",
+      "body_sha256": "749d33ad9c1c1817c36184eb14adf0b072a05cecae8ac30b47ffe0cd7b6b9e40",
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
+    },
+    {
+      "event_id": "e9d65f80-9613-47c8-b86f-499f88ced1cf",
+      "fault": "source_identity_and_editorial",
+      "field": "sources, full-source evidence, independent axes and article fields",
+      "source": "https://bioengineer.org/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis/",
+      "evidence": "The selected LSBR page was a career digest. Complete credited original reviewed; exact private source body bound to the retained event/article IDs.",
+      "body_sha256": "2640ba02a2637d857b5569fd51da11f32ee6c56b625a7cc6e0f469204ad0b1fb",
+      "status": "complete_article_verified_saved_and_live",
+      "live_verification": {
+        "publication_run_id": 46545720217,
+        "body_and_original_source_links": true
+      }
+    },
+    {
+      "event_id": "7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
+      "fault": "source_access",
+      "field": "source identity and unsupported full-article presentation",
+      "source": "https://bitcoinfoundation.org/news/ai/afl-cio-calls-for-worker-protections-as-retail-ai-shapes-hiring-and-scheduling/",
+      "evidence": "The selected LSBR page is a career digest. Its credited Bitcoin Foundation original returns HTTP403. Indexed partial text is not a complete source reading.",
+      "status": "original_link_repaired_complete_article_withheld"
+    },
+    {
+      "event_id": "bd2416c5-dbbb-4584-b9a7-9562319792fd",
+      "fault": "source_access",
+      "field": "source identity and unsupported full-article presentation",
+      "source": "https://www.wmur.com/article/nh-business-segment-11292026/74556677",
+      "evidence": "The selected LSBR page is a career digest. The WMUR source has only a brief written introduction and an embedded video; direct retrieval returns HTTP451. The official YouTube description is not a complete transcript.",
+      "status": "original_link_repaired_complete_article_withheld"
     }
   ],
   "prevention_prs": [
     28,
     29,
     30,
-    31
+    31,
+    "https://github.com/kedmahamelberg-ai/ai-empowerment-observatory/pull/33",
+    "https://github.com/kedmahamelberg-ai/ai-empowerment-observatory/pull/34",
+    "https://github.com/kedmahamelberg-ai/aieo-brief/pull/277",
+    "https://github.com/kedmahamelberg-ai/aieo-brief/pull/278",
+    "https://github.com/kedmahamelberg-ai/aieo-brief/pull/279",
+    "https://github.com/kedmahamelberg-ai/aieo-brief/pull/280"
   ],
   "notes": [
     "No human-reviewed flag was added by this source audit.",
     "Digest snapshots were retained but made non-current.",
-    "Six other already-completed stories associated with digest discovery URLs require separate item-by-item provenance review; this audit does not certify them."
-  ]
+    "Five additional digest-based articles were inspected. Three complete originals were recovered; two remain inaccessible. The prior Pasadena Now source-reviewed correction was preserved.",
+    "The full item-by-item source audit of the entire selected batch remains incomplete."
+  ],
+  "root_corrections": [
+    {
+      "fault": "publication_identity",
+      "evidence": "Including private draft_seed in the public source fingerprint invalidated unchanged accepted articles after an unrelated export update.",
+      "status": "fixed_and_regression_tested",
+      "saved_proofs_corrected": 14
+    },
+    {
+      "fault": "stable_routes",
+      "evidence": "Filtering source-held current-edition items also removed their saved public routes. Keep withdrawn source-linked records, clear unsupported prose, and restore the eight known addresses.",
+      "status": "verified_live_with_all_eight_addresses"
+    },
+    {
+      "fault": "automatic_verification_cancellation",
+      "evidence": "A skip-only workflow_run cancelled the deployment-triggered comparison. Preserve active comparisons and automatically exercise the verifier after its own main-branch workflow changes.",
+      "status": "fixed_and_actual_live_comparison_passed",
+      "pr": "https://github.com/kedmahamelberg-ai/aieo-brief/pull/280"
+    }
+  ],
+  "requested_eleven_disposition_recorded": true,
+  "disposition_cursor": [
+    "a6736a78-fa3c-48a7-9d43-de9ed1f43fe2",
+    "c9133e7a-e9ea-4e30-bbc5-5b6af5d1a664",
+    "18572a7c-7237-4b46-92a7-49ab18f4214c",
+    "0aec79b8-fbba-44c8-ba2c-d20803ec1534",
+    "60d8b559-3b82-428b-93f2-8567b4bbac35",
+    "f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
+    "1000c6be-1e4b-487d-a990-7d87fe76533c",
+    "9cc0725b-d2d3-4231-ade5-460c12ca6ba1",
+    "bf731693-765d-4ecd-88ff-2893a5f1438a",
+    "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
+    "71984378-87e3-40c1-be53-6e1644db37d8",
+    "b2297c59-ae73-4d04-9100-a70bebed3772",
+    "cec0322a-9428-4b63-bf92-90897c8cb3af",
+    "e9d65f80-9613-47c8-b86f-499f88ced1cf",
+    "7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
+    "bd2416c5-dbbb-4584-b9a7-9562319792fd"
+  ],
+  "publication_verification": {
+    "release_id": "2026-W48",
+    "eligible_articles": 75,
+    "articles_with_bodies": 75,
+    "canonical_maui_event": "f5e91a5f-ca3d-421b-a417-9f43004e2804",
+    "duplicate_alias_excluded": true,
+    "preserved_withdrawn_routes": 8,
+    "publication_run_id": 46545720217,
+    "actual_automatic_coverage_run_id": 46547414135,
+    "actual_compare_step": "success"
+  }
 }
