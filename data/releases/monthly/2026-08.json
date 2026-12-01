@@ -7,17 +7,17 @@
   "period_end": "2026-08-31",
   "observed_week_start": "2026-08-10",
   "observed_week_end": "2026-08-30",
-  "generated_at": "2026-11-30T05:23:23.654985Z",
-  "revision": 17,
+  "generated_at": "2026-12-01T22:01:57.024364Z",
+  "revision": 18,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
     "2026-W35"
   ],
   "weekly_revisions": {
-    "2026-W33": 18,
-    "2026-W34": 16,
-    "2026-W35": 17
+    "2026-W33": 19,
+    "2026-W34": 17,
+    "2026-W35": 18
   },
   "reality": {
     "distinct_event_records": 346,
@@ -69,15 +69,15 @@
   },
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
-    "considered_through": "2026-11-30T04:11:44.109349+00:00",
+    "considered_through": "2026-11-30T05:53:00.175748+00:00",
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-30T04:34:29.047097+00:00",
+    "current_through": "2026-11-30T06:11:13.339831+00:00",
     "weekly_revisions_included": {
-      "2026-W33": 18,
-      "2026-W34": 16,
-      "2026-W35": 17
+      "2026-W33": 19,
+      "2026-W34": 17,
+      "2026-W35": 18
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
@@ -244,8 +244,18 @@
         "2026-W34": 16,
         "2026-W35": 17
       }
+    },
+    {
+      "revision": 18,
+      "changed_at": "2026-12-01T22:01:57.024364Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 19,
+        "2026-W34": 17,
+        "2026-W35": 18
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/monthly/archive/2026-08/revision-16.json",
-  "content_sha256": "49f4bf66ec02b65e85cf87f86ffb159092625ddb65af8078830e083f4283cc14"
+  "previous_revision_path": "/data/releases/monthly/archive/2026-08/revision-17.json",
+  "content_sha256": "4c622300927317d9a07588ff9dd2132bdef085219d44e770619c83555dca0966"
 }

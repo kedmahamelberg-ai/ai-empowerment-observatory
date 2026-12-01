@@ -2,13 +2,13 @@
   "schema_version": "aieo_period_summary_v1.1",
   "period_id": "2026-11",
   "period_type": "monthly",
-  "status": "accumulating",
+  "status": "complete",
   "period_start": "2026-11-01",
   "period_end": "2026-11-30",
   "observed_week_start": "2026-10-26",
   "observed_week_end": "2026-11-29",
-  "generated_at": "2026-11-30T05:23:23.661897Z",
-  "revision": 6,
+  "generated_at": "2026-12-01T22:01:57.035026Z",
+  "revision": 7,
   "weekly_release_ids": [
     "2026-W44",
     "2026-W45",
@@ -17,11 +17,11 @@
     "2026-W48"
   ],
   "weekly_revisions": {
-    "2026-W44": 5,
-    "2026-W45": 4,
-    "2026-W46": 3,
-    "2026-W47": 2,
-    "2026-W48": 1
+    "2026-W44": 6,
+    "2026-W45": 5,
+    "2026-W46": 4,
+    "2026-W47": 3,
+    "2026-W48": 2
   },
   "reality": {
     "distinct_event_records": 666,
@@ -75,23 +75,23 @@
   },
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
-    "considered_through": "2026-11-30T04:11:44.109349+00:00",
+    "considered_through": "2026-11-30T05:53:00.175748+00:00",
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-30T04:34:29.047097+00:00",
+    "current_through": "2026-11-30T06:11:13.339831+00:00",
     "weekly_revisions_included": {
-      "2026-W44": 5,
-      "2026-W45": 4,
-      "2026-W46": 3,
-      "2026-W47": 2,
-      "2026-W48": 1
+      "2026-W44": 6,
+      "2026-W45": 5,
+      "2026-W46": 4,
+      "2026-W47": 3,
+      "2026-W48": 2
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
   "story": "AIEO observed 691 newly published AI-news articles. They represented 647 new developments and 19 appearances of developments already in memory.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
-  "revision_reason": "A newly completed weekly release was added to this period.",
+  "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
   "revision_history": [
     {
       "revision": 2,
@@ -142,8 +142,20 @@
         "2026-W47": 2,
         "2026-W48": 1
       }
+    },
+    {
+      "revision": 7,
+      "changed_at": "2026-12-01T22:01:57.035026Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W44": 6,
+        "2026-W45": 5,
+        "2026-W46": 4,
+        "2026-W47": 3,
+        "2026-W48": 2
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/monthly/archive/2026-11/revision-5.json",
-  "content_sha256": "48f980d5455a8fe81c88b216602b9ba294ab153c68b6acce89480db7f5051801"
+  "previous_revision_path": "/data/releases/monthly/archive/2026-11/revision-6.json",
+  "content_sha256": "0c8a10a5b1cb41311e2e7fe3fec6a44d154c4fa218bd5b109987b711998ec235"
 }

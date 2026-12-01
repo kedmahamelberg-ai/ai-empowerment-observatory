@@ -1,0 +1,402 @@
+{
+  "schema_version": "aieo_period_summary_v1.1",
+  "period_id": "2026",
+  "period_type": "annual",
+  "status": "accumulating",
+  "period_start": "2026-01-01",
+  "period_end": "2026-12-31",
+  "observed_week_start": "2026-08-10",
+  "observed_week_end": "2026-11-29",
+  "generated_at": "2026-11-30T05:23:23.652344Z",
+  "revision": 18,
+  "weekly_release_ids": [
+    "2026-W33",
+    "2026-W34",
+    "2026-W35",
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48"
+  ],
+  "weekly_revisions": {
+    "2026-W33": 18,
+    "2026-W34": 16,
+    "2026-W35": 17,
+    "2026-W36": 13,
+    "2026-W37": 12,
+    "2026-W38": 11,
+    "2026-W39": 10,
+    "2026-W40": 10,
+    "2026-W41": 8,
+    "2026-W42": 7,
+    "2026-W43": 6,
+    "2026-W44": 5,
+    "2026-W45": 4,
+    "2026-W46": 3,
+    "2026-W47": 2,
+    "2026-W48": 1
+  },
+  "reality": {
+    "distinct_event_records": 2110,
+    "new_developments": 2057,
+    "first_time_event_records": 2056,
+    "follow_on_developments": 1,
+    "active_story_families": 1
+  },
+  "attention": {
+    "published_coverage_articles": 2212,
+    "coverage_episode_count": 2233,
+    "recurring_event_appearances": 26,
+    "resurfaced_event_appearances": 0,
+    "same_event_new_coverage_articles": 2,
+    "rediscovered_article_records": 503,
+    "unique_publications": 1016,
+    "unique_domains": 962
+  },
+  "replication_delay": {
+    "observed_recurrence_count": 2,
+    "median_days": 6.92,
+    "p75_days": 6.92,
+    "p90_days": 6.92
+  },
+  "article_rediscovery_delay": {
+    "observed_rediscovery_count": 353,
+    "median_days": 0.0,
+    "p75_days": 0.0,
+    "p90_days": 7.0
+  },
+  "distributions": {
+    "topics": {
+      "other": 1055,
+      "government_regulation": 314,
+      "education_research": 179,
+      "infrastructure_investment": 175,
+      "creativity_ip": 94,
+      "healthcare": 79,
+      "work_employment": 74,
+      "privacy_security": 61,
+      "business_productivity": 51,
+      "consumer_services": 28
+    },
+    "empowerment_status": {
+      "non_empowerment": 1294,
+      "expanding": 404,
+      "mixed": 199,
+      "unclear": 175,
+      "contracting": 38
+    }
+  },
+  "historical_pool": {
+    "starts_at": "2026-08-05T09:11:42.719519+00:00",
+    "considered_through": "2026-11-30T04:11:44.109349+00:00",
+    "scope": "All prior event records available to the included reconciliations."
+  },
+  "reconciliation": {
+    "current_through": "2026-11-30T04:34:29.047097+00:00",
+    "weekly_revisions_included": {
+      "2026-W33": 18,
+      "2026-W34": 16,
+      "2026-W35": 17,
+      "2026-W36": 13,
+      "2026-W37": 12,
+      "2026-W38": 11,
+      "2026-W39": 10,
+      "2026-W40": 10,
+      "2026-W41": 8,
+      "2026-W42": 7,
+      "2026-W43": 6,
+      "2026-W44": 5,
+      "2026-W45": 4,
+      "2026-W46": 3,
+      "2026-W47": 2,
+      "2026-W48": 1
+    },
+    "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
+  },
+  "story": "AIEO observed 2212 newly published AI-news articles. They represented 2057 new developments and 26 appearances of developments already in memory.",
+  "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
+  "revision_reason": "A newly completed weekly release was added to this period.",
+  "revision_history": [
+    {
+      "revision": 2,
+      "changed_at": "2026-08-31T18:01:48.021387Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 4,
+        "2026-W34": 2,
+        "2026-W35": 1
+      }
+    },
+    {
+      "revision": 3,
+      "changed_at": "2026-08-31T19:26:28.552298Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 5,
+        "2026-W34": 3,
+        "2026-W35": 2
+      }
+    },
+    {
+      "revision": 4,
+      "changed_at": "2026-09-05T11:21:24.796058Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 5,
+        "2026-W34": 3,
+        "2026-W35": 4
+      }
+    },
+    {
+      "revision": 5,
+      "changed_at": "2026-09-08T03:30:03.994902Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 6,
+        "2026-W34": 4,
+        "2026-W35": 5,
+        "2026-W36": 1
+      }
+    },
+    {
+      "revision": 6,
+      "changed_at": "2026-09-14T11:23:33.674083Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 7,
+        "2026-W34": 5,
+        "2026-W35": 6,
+        "2026-W36": 2,
+        "2026-W37": 1
+      }
+    },
+    {
+      "revision": 7,
+      "changed_at": "2026-09-21T07:30:26.339534Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 8,
+        "2026-W34": 6,
+        "2026-W35": 7,
+        "2026-W36": 3,
+        "2026-W37": 2,
+        "2026-W38": 1
+      }
+    },
+    {
+      "revision": 8,
+      "changed_at": "2026-09-28T07:39:13.442131Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 9,
+        "2026-W34": 7,
+        "2026-W35": 8,
+        "2026-W36": 4,
+        "2026-W37": 3,
+        "2026-W38": 2,
+        "2026-W39": 1
+      }
+    },
+    {
+      "revision": 9,
+      "changed_at": "2026-10-05T12:35:31.520614Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 10,
+        "2026-W34": 8,
+        "2026-W35": 9,
+        "2026-W36": 5,
+        "2026-W37": 4,
+        "2026-W38": 3,
+        "2026-W39": 2,
+        "2026-W40": 1
+      }
+    },
+    {
+      "revision": 10,
+      "changed_at": "2026-10-12T03:07:10.007250Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 11,
+        "2026-W34": 9,
+        "2026-W35": 10,
+        "2026-W36": 6,
+        "2026-W37": 5,
+        "2026-W38": 4,
+        "2026-W39": 3,
+        "2026-W40": 3,
+        "2026-W41": 1
+      }
+    },
+    {
+      "revision": 11,
+      "changed_at": "2026-10-19T02:05:43.659460Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 12,
+        "2026-W34": 10,
+        "2026-W35": 11,
+        "2026-W36": 7,
+        "2026-W37": 6,
+        "2026-W38": 5,
+        "2026-W39": 4,
+        "2026-W40": 4,
+        "2026-W41": 2,
+        "2026-W42": 1
+      }
+    },
+    {
+      "revision": 12,
+      "changed_at": "2026-10-26T11:54:43.528937Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 13,
+        "2026-W34": 11,
+        "2026-W35": 12,
+        "2026-W36": 8,
+        "2026-W37": 7,
+        "2026-W38": 6,
+        "2026-W39": 5,
+        "2026-W40": 5,
+        "2026-W41": 3,
+        "2026-W42": 2,
+        "2026-W43": 1
+      }
+    },
+    {
+      "revision": 13,
+      "changed_at": "2026-11-02T02:51:28.392409Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 14,
+        "2026-W34": 12,
+        "2026-W35": 13,
+        "2026-W36": 9,
+        "2026-W37": 8,
+        "2026-W38": 7,
+        "2026-W39": 6,
+        "2026-W40": 6,
+        "2026-W41": 4,
+        "2026-W42": 3,
+        "2026-W43": 2,
+        "2026-W44": 1
+      }
+    },
+    {
+      "revision": 14,
+      "changed_at": "2026-11-03T11:26:42.814055Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 15,
+        "2026-W34": 13,
+        "2026-W35": 14,
+        "2026-W36": 10,
+        "2026-W37": 9,
+        "2026-W38": 8,
+        "2026-W39": 7,
+        "2026-W40": 7,
+        "2026-W41": 5,
+        "2026-W42": 4,
+        "2026-W43": 3,
+        "2026-W44": 2
+      }
+    },
+    {
+      "revision": 15,
+      "changed_at": "2026-11-09T04:38:04.687358Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 15,
+        "2026-W34": 13,
+        "2026-W35": 14,
+        "2026-W36": 10,
+        "2026-W37": 9,
+        "2026-W38": 8,
+        "2026-W39": 7,
+        "2026-W40": 7,
+        "2026-W41": 5,
+        "2026-W42": 4,
+        "2026-W43": 3,
+        "2026-W44": 2,
+        "2026-W45": 1
+      }
+    },
+    {
+      "revision": 16,
+      "changed_at": "2026-11-16T07:41:29.815374Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 16,
+        "2026-W34": 14,
+        "2026-W35": 15,
+        "2026-W36": 11,
+        "2026-W37": 10,
+        "2026-W38": 9,
+        "2026-W39": 8,
+        "2026-W40": 8,
+        "2026-W41": 6,
+        "2026-W42": 5,
+        "2026-W43": 4,
+        "2026-W44": 3,
+        "2026-W45": 2,
+        "2026-W46": 1
+      }
+    },
+    {
+      "revision": 17,
+      "changed_at": "2026-11-23T02:19:09.833193Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 17,
+        "2026-W34": 15,
+        "2026-W35": 16,
+        "2026-W36": 12,
+        "2026-W37": 11,
+        "2026-W38": 10,
+        "2026-W39": 9,
+        "2026-W40": 9,
+        "2026-W41": 7,
+        "2026-W42": 6,
+        "2026-W43": 5,
+        "2026-W44": 4,
+        "2026-W45": 3,
+        "2026-W46": 2,
+        "2026-W47": 1
+      }
+    },
+    {
+      "revision": 18,
+      "changed_at": "2026-11-30T05:23:23.652344Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 18,
+        "2026-W34": 16,
+        "2026-W35": 17,
+        "2026-W36": 13,
+        "2026-W37": 12,
+        "2026-W38": 11,
+        "2026-W39": 10,
+        "2026-W40": 10,
+        "2026-W41": 8,
+        "2026-W42": 7,
+        "2026-W43": 6,
+        "2026-W44": 5,
+        "2026-W45": 4,
+        "2026-W46": 3,
+        "2026-W47": 2,
+        "2026-W48": 1
+      }
+    }
+  ],
+  "previous_revision_path": "/data/releases/annual/archive/2026/revision-17.json",
+  "content_sha256": "36ce8b44d61f7dde7de4d91ca0f0ea7bd66857c7904b883e34d520764014eb7f"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "aieo_period_index_v1.1",
-  "generated_at": "2026-11-30T05:23:23.668045Z",
+  "generated_at": "2026-12-01T22:01:57.046323Z",
   "current": {
     "monthly": "2026-11",
     "quarterly": "2026-Q4",
@@ -15,10 +15,10 @@
       "period_end": "2026-12-31",
       "observed_week_start": "2026-08-10",
       "observed_week_end": "2026-11-29",
-      "generated_at": "2026-11-30T05:23:23.652344Z",
-      "revision": 18,
-      "revision_reason": "A newly completed weekly release was added to this period.",
-      "previous_revision_path": "/data/releases/annual/archive/2026/revision-17.json",
+      "generated_at": "2026-12-01T22:01:57.020687Z",
+      "revision": 19,
+      "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "previous_revision_path": "/data/releases/annual/archive/2026/revision-18.json",
       "path": "/data/releases/annual/2026.json",
       "articles": 2212,
       "distinct_event_records": 2110,
@@ -27,7 +27,7 @@
       "follow_on_developments": 1,
       "recurring_event_appearances": 26,
       "resurfaced_event_appearances": 0,
-      "content_sha256": "36ce8b44d61f7dde7de4d91ca0f0ea7bd66857c7904b883e34d520764014eb7f"
+      "content_sha256": "affde372bcbf212bb393fe6a7a4db7f42822fce6f508e21b4be1be65abf85a8d"
     },
     {
       "period_id": "2026-08",
@@ -37,10 +37,10 @@
       "period_end": "2026-08-31",
       "observed_week_start": "2026-08-10",
       "observed_week_end": "2026-08-30",
-      "generated_at": "2026-11-30T05:23:23.654985Z",
-      "revision": 17,
+      "generated_at": "2026-12-01T22:01:57.024364Z",
+      "revision": 18,
       "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
-      "previous_revision_path": "/data/releases/monthly/archive/2026-08/revision-16.json",
+      "previous_revision_path": "/data/releases/monthly/archive/2026-08/revision-17.json",
       "path": "/data/releases/monthly/2026-08.json",
       "articles": 362,
       "distinct_event_records": 346,
@@ -49,7 +49,7 @@
       "follow_on_developments": 1,
       "recurring_event_appearances": 0,
       "resurfaced_event_appearances": 0,
-      "content_sha256": "49f4bf66ec02b65e85cf87f86ffb159092625ddb65af8078830e083f4283cc14"
+      "content_sha256": "4c622300927317d9a07588ff9dd2132bdef085219d44e770619c83555dca0966"
     },
     {
       "period_id": "2026-09",
@@ -59,10 +59,10 @@
       "period_end": "2026-09-30",
       "observed_week_start": "2026-08-31",
       "observed_week_end": "2026-09-27",
-      "generated_at": "2026-11-30T05:23:23.657204Z",
-      "revision": 14,
+      "generated_at": "2026-12-01T22:01:57.027729Z",
+      "revision": 15,
       "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
-      "previous_revision_path": "/data/releases/monthly/archive/2026-09/revision-13.json",
+      "previous_revision_path": "/data/releases/monthly/archive/2026-09/revision-14.json",
       "path": "/data/releases/monthly/2026-09.json",
       "articles": 569,
       "distinct_event_records": 538,
@@ -71,7 +71,7 @@
       "follow_on_developments": 0,
       "recurring_event_appearances": 2,
       "resurfaced_event_appearances": 0,
-      "content_sha256": "ee10fe47f6b0144cc20387f5cbacf7eb401fb180dba5ddff968cebd53632bee4"
+      "content_sha256": "869cc73616c6b0260e6b094da56b6c0d40b5ac6e6f3f755fd4f37abfa045bd21"
     },
     {
       "period_id": "2026-10",
@@ -81,10 +81,10 @@
       "period_end": "2026-10-31",
       "observed_week_start": "2026-09-28",
       "observed_week_end": "2026-10-25",
-      "generated_at": "2026-11-30T05:23:23.659459Z",
-      "revision": 9,
+      "generated_at": "2026-12-01T22:01:57.031186Z",
+      "revision": 10,
       "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
-      "previous_revision_path": "/data/releases/monthly/archive/2026-10/revision-8.json",
+      "previous_revision_path": "/data/releases/monthly/archive/2026-10/revision-9.json",
       "path": "/data/releases/monthly/2026-10.json",
       "articles": 597,
       "distinct_event_records": 569,
@@ -93,20 +93,20 @@
       "follow_on_developments": 0,
       "recurring_event_appearances": 5,
       "resurfaced_event_appearances": 0,
-      "content_sha256": "b5fe8f197b7524cac7779d3ef7942e8202d85121669fc6a69267fcd596232d50"
+      "content_sha256": "a5258165ac39f04b92ceedb034e62ecd36fa33f1ecfe67ff4855ad0300fbe859"
     },
     {
       "period_id": "2026-11",
       "period_type": "monthly",
-      "status": "accumulating",
+      "status": "complete",
       "period_start": "2026-11-01",
       "period_end": "2026-11-30",
       "observed_week_start": "2026-10-26",
       "observed_week_end": "2026-11-29",
-      "generated_at": "2026-11-30T05:23:23.661897Z",
-      "revision": 6,
-      "revision_reason": "A newly completed weekly release was added to this period.",
-      "previous_revision_path": "/data/releases/monthly/archive/2026-11/revision-5.json",
+      "generated_at": "2026-12-01T22:01:57.035026Z",
+      "revision": 7,
+      "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "previous_revision_path": "/data/releases/monthly/archive/2026-11/revision-6.json",
       "path": "/data/releases/monthly/2026-11.json",
       "articles": 691,
       "distinct_event_records": 666,
@@ -115,7 +115,7 @@
       "follow_on_developments": 0,
       "recurring_event_appearances": 19,
       "resurfaced_event_appearances": 0,
-      "content_sha256": "48f980d5455a8fe81c88b216602b9ba294ab153c68b6acce89480db7f5051801"
+      "content_sha256": "0c8a10a5b1cb41311e2e7fe3fec6a44d154c4fa218bd5b109987b711998ec235"
     },
     {
       "period_id": "2026-Q3",
@@ -125,10 +125,10 @@
       "period_end": "2026-09-30",
       "observed_week_start": "2026-08-10",
       "observed_week_end": "2026-09-27",
-      "generated_at": "2026-11-30T05:23:23.664540Z",
-      "revision": 18,
+      "generated_at": "2026-12-01T22:01:57.039773Z",
+      "revision": 19,
       "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
-      "previous_revision_path": "/data/releases/quarterly/archive/2026-Q3/revision-17.json",
+      "previous_revision_path": "/data/releases/quarterly/archive/2026-Q3/revision-18.json",
       "path": "/data/releases/quarterly/2026-Q3.json",
       "articles": 930,
       "distinct_event_records": 883,
@@ -137,7 +137,7 @@
       "follow_on_developments": 1,
       "recurring_event_appearances": 2,
       "resurfaced_event_appearances": 0,
-      "content_sha256": "82cfa34ba2a708da46ead34dc5610dd7a824485a9ef319a826984357abe426a5"
+      "content_sha256": "62b759ea655aa3f3e274b3a82f9aa3810e2f93e0998248e32b9e2df0af3b6346"
     },
     {
       "period_id": "2026-Q4",
@@ -147,10 +147,10 @@
       "period_end": "2026-12-31",
       "observed_week_start": "2026-09-28",
       "observed_week_end": "2026-11-29",
-      "generated_at": "2026-11-30T05:23:23.668045Z",
-      "revision": 10,
-      "revision_reason": "A newly completed weekly release was added to this period.",
-      "previous_revision_path": "/data/releases/quarterly/archive/2026-Q4/revision-9.json",
+      "generated_at": "2026-12-01T22:01:57.046323Z",
+      "revision": 11,
+      "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "previous_revision_path": "/data/releases/quarterly/archive/2026-Q4/revision-10.json",
       "path": "/data/releases/quarterly/2026-Q4.json",
       "articles": 1284,
       "distinct_event_records": 1229,
@@ -159,7 +159,7 @@
       "follow_on_developments": 0,
       "recurring_event_appearances": 24,
       "resurfaced_event_appearances": 0,
-      "content_sha256": "d773fcdfb24eca6ce36a897e92e734d7a8bd8e9b17ff14478765233f23446a70"
+      "content_sha256": "853c1fbdbf823d06db7213d9e314c8bb710388a8a4e29ced8002c4e645ae3ea7"
     }
   ],
   "composition_rule": {
@@ -167,5 +167,5 @@
     "attention": "Retain article volume, event appearances, rediscoveries and resurfacing.",
     "baseline": "Overlapping launch baselines are excluded from standardized period totals."
   },
-  "content_sha256": "c68a97cce3e5cfc3dd586c3fc0c95d8ff21eec8552cc202934c78bbad73758df"
+  "content_sha256": "e518dcb8b316ac3c2923cc2767fd68796c041b6af09639e4a0e01e31c3ea868b"
 }

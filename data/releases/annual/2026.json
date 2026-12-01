@@ -7,8 +7,8 @@
   "period_end": "2026-12-31",
   "observed_week_start": "2026-08-10",
   "observed_week_end": "2026-11-29",
-  "generated_at": "2026-11-30T05:23:23.652344Z",
-  "revision": 18,
+  "generated_at": "2026-12-01T22:01:57.020687Z",
+  "revision": 19,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
@@ -28,22 +28,22 @@
     "2026-W48"
   ],
   "weekly_revisions": {
-    "2026-W33": 18,
-    "2026-W34": 16,
-    "2026-W35": 17,
-    "2026-W36": 13,
-    "2026-W37": 12,
-    "2026-W38": 11,
-    "2026-W39": 10,
-    "2026-W40": 10,
-    "2026-W41": 8,
-    "2026-W42": 7,
-    "2026-W43": 6,
-    "2026-W44": 5,
-    "2026-W45": 4,
-    "2026-W46": 3,
-    "2026-W47": 2,
-    "2026-W48": 1
+    "2026-W33": 19,
+    "2026-W34": 17,
+    "2026-W35": 18,
+    "2026-W36": 14,
+    "2026-W37": 13,
+    "2026-W38": 12,
+    "2026-W39": 11,
+    "2026-W40": 11,
+    "2026-W41": 9,
+    "2026-W42": 8,
+    "2026-W43": 7,
+    "2026-W44": 6,
+    "2026-W45": 5,
+    "2026-W46": 4,
+    "2026-W47": 3,
+    "2026-W48": 2
   },
   "reality": {
     "distinct_event_records": 2110,
@@ -97,34 +97,34 @@
   },
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
-    "considered_through": "2026-11-30T04:11:44.109349+00:00",
+    "considered_through": "2026-11-30T05:53:00.175748+00:00",
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-30T04:34:29.047097+00:00",
+    "current_through": "2026-11-30T06:11:13.339831+00:00",
     "weekly_revisions_included": {
-      "2026-W33": 18,
-      "2026-W34": 16,
-      "2026-W35": 17,
-      "2026-W36": 13,
-      "2026-W37": 12,
-      "2026-W38": 11,
-      "2026-W39": 10,
-      "2026-W40": 10,
-      "2026-W41": 8,
-      "2026-W42": 7,
-      "2026-W43": 6,
-      "2026-W44": 5,
-      "2026-W45": 4,
-      "2026-W46": 3,
-      "2026-W47": 2,
-      "2026-W48": 1
+      "2026-W33": 19,
+      "2026-W34": 17,
+      "2026-W35": 18,
+      "2026-W36": 14,
+      "2026-W37": 13,
+      "2026-W38": 12,
+      "2026-W39": 11,
+      "2026-W40": 11,
+      "2026-W41": 9,
+      "2026-W42": 8,
+      "2026-W43": 7,
+      "2026-W44": 6,
+      "2026-W45": 5,
+      "2026-W46": 4,
+      "2026-W47": 3,
+      "2026-W48": 2
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
   "story": "AIEO observed 2212 newly published AI-news articles. They represented 2057 new developments and 26 appearances of developments already in memory.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
-  "revision_reason": "A newly completed weekly release was added to this period.",
+  "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
   "revision_history": [
     {
       "revision": 2,
@@ -395,8 +395,31 @@
         "2026-W47": 2,
         "2026-W48": 1
       }
+    },
+    {
+      "revision": 19,
+      "changed_at": "2026-12-01T22:01:57.020687Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 19,
+        "2026-W34": 17,
+        "2026-W35": 18,
+        "2026-W36": 14,
+        "2026-W37": 13,
+        "2026-W38": 12,
+        "2026-W39": 11,
+        "2026-W40": 11,
+        "2026-W41": 9,
+        "2026-W42": 8,
+        "2026-W43": 7,
+        "2026-W44": 6,
+        "2026-W45": 5,
+        "2026-W46": 4,
+        "2026-W47": 3,
+        "2026-W48": 2
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/annual/archive/2026/revision-17.json",
-  "content_sha256": "36ce8b44d61f7dde7de4d91ca0f0ea7bd66857c7904b883e34d520764014eb7f"
+  "previous_revision_path": "/data/releases/annual/archive/2026/revision-18.json",
+  "content_sha256": "affde372bcbf212bb393fe6a7a4db7f42822fce6f508e21b4be1be65abf85a8d"
 }
