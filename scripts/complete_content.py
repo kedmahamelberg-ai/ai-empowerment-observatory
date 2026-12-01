@@ -54,6 +54,11 @@ def source_check(source, basis):
     # provenance review; do not remove their completed Brief articles.
     if parsed.hostname in {"lsbr.uk", "www.lsbr.uk"} and parsed.path in {
         "/news/503b-fda-inspection-surge-driven-by-artificial-intelligence",
+        "/news/how-artificial-intelligence-is-reshaping-university-assessment",
+        "/news/opinion-finding-hope-in-artificial-intelligence",
+        "/news/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis",
+        "/news/retail-artificial-intelligence-worker-protections",
+        "/news/nh-s-business-artificial-intelligence-changing-the-way-new-hampshire-businesses-operate-2",
         "/news/black-friday-s-hottest-new-shopper-artificial-intelligence",
         "/news/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies",
         "/news/legislative-briefing-focuses-on-responsible-ai-policy-cybersecurity-and-its-role-in-government",
