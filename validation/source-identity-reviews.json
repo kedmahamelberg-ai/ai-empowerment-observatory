@@ -35,6 +35,108 @@
         "evidence_complete": true,
         "unresolved_reason": ""
       }
+    },
+    {
+      "event_id": "b2297c59-ae73-4d04-9100-a70bebed3772",
+      "article_id": "535a7dae934b57c6a79276f75453f1ec",
+      "previous_url": "https://www.lsbr.uk/news/how-artificial-intelligence-is-reshaping-university-assessment",
+      "previous_body_sha256": "25b76900e330a34cc59616fbc802077ec8c12099e2710e76a8540a1811de574a",
+      "source_url": "https://al-fanarmedia.org/2026/11/how-artificial-intelligence-is-reshaping-university-assessment/",
+      "publisher": "Al-Fanar Media",
+      "headline": "How Artificial Intelligence Is Reshaping University Assessment",
+      "published_date": "",
+      "body_sha256": "ff1ea73676b515b7ae253fb6780351fad7318fe72bd2187ce9a37b61834c402e",
+      "characters": 6504,
+      "source_language": "en",
+      "review_origin": "source_reviewed_agent",
+      "source_reading_complete": true,
+      "source_note": "An opinion by Mahmoud Mousa proposes assessing reasoning, drafts and oral explanations. It stresses inclusive grading and critical checks of AI output.",
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "mixed",
+          "evidence": "Mousa argues for assessment that tests reasoning while guarding intellectual independence."
+        },
+        "ai": {
+          "direction": "none",
+          "evidence": "The column discusses existing generative tools."
+        },
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "evidence_complete": true,
+        "unresolved_reason": ""
+      }
+    },
+    {
+      "event_id": "cec0322a-9428-4b63-bf92-90897c8cb3af",
+      "article_id": "59aaae760976a63e245ad51e3a90bc3d",
+      "previous_url": "https://www.lsbr.uk/news/opinion-finding-hope-in-artificial-intelligence",
+      "previous_body_sha256": "75aaf4dc77f0ee29d8d16e2fb7ef8d98dfd41fed564df33a57d9f9ca6e1e9b87",
+      "source_url": "https://www.deseret.com/opinion/2026/11/28/hope-in-artificial-intelligence/",
+      "publisher": "Deseret News",
+      "headline": "Opinion: Harness AI for peace, not conflict",
+      "published_date": "2026-11-28",
+      "body_sha256": "87654d5d5736b3799dd6c94521d903ec5738be9a760aba241667f160e0ba57d7",
+      "characters": 4998,
+      "source_language": "en",
+      "review_origin": "source_reviewed_agent",
+      "source_reading_complete": true,
+      "source_note": "Rachel Miner argues that innovators and funders should direct AI toward peace and aid. She also warns that personal data can enable surveillance.",
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "mixed",
+          "evidence": "Miner advocates peace applications while warning about surveillance."
+        },
+        "ai": {
+          "direction": "none",
+          "evidence": "These are proposed uses, not a new technical result."
+        },
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "evidence_complete": true,
+        "unresolved_reason": ""
+      }
+    },
+    {
+      "event_id": "e9d65f80-9613-47c8-b86f-499f88ced1cf",
+      "article_id": "779e95384b793063575e0c5ed5c74b89",
+      "previous_url": "https://www.lsbr.uk/news/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis",
+      "previous_body_sha256": "e853c66c5e46c02938dbfc4473b88dc3246a8ef7f05f6e74f3c2cfe114b2b646",
+      "source_url": "https://bioengineer.org/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis/",
+      "publisher": "Bioengineer.org",
+      "headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent Accuracy in Microstructure Analysis",
+      "published_date": "2026-11-29",
+      "body_sha256": "2640ba02a2637d857b5569fd51da11f32ee6c56b625a7cc6e0f469204ad0b1fb",
+      "characters": 14606,
+      "source_language": "en",
+      "review_origin": "source_reviewed_agent",
+      "source_reading_complete": true,
+      "source_note": "Bioengineer.org reports a review of 93 studies on analysing materials images. Strong task-specific results coexist with limited datasets, uneven evaluation and a need for physical validation.",
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "gain",
+          "evidence": "The review describes tools that assist materials-image analysis, with expert checks."
+        },
+        "ai": {
+          "direction": "gain",
+          "evidence": "Some image segmentation and defect tasks exceed 90% accuracy; performance depends on data and evaluation."
+        },
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "evidence_complete": true,
+        "unresolved_reason": ""
+      }
     }
   ]
 }
