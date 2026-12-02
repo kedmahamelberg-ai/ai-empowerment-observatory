@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "test:public": "node --test tests/test_public_display.mjs"
+    "test:public": "node --test tests/test_public_display.mjs tests/google-consent.test.cjs"
   },
   "devDependencies": {
     "d3-geo": "3.1.1",

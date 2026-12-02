@@ -12,6 +12,48 @@
   const pagePath = location.pathname.replace(/\/index(?:\.html)?$/, "/");
   if (!pages.has(pagePath)) return;
 
+  // Google Analytics choice is independent of private reading or research consent.
+  const googleChoice = (() => {
+    const key = 'aieo-google-analytics-choice-v1';
+    let choice = null;
+    try { const saved = localStorage.getItem(key); if (saved === 'granted' || saved === 'denied') choice = saved; } catch (_) {}
+    let onChange = () => {};
+    function clearGoogleCookies() {
+      try {
+        const names = document.cookie.split(';').map(x => x.trim().split('=')[0]).filter(x => /^_ga(?:_|$)|^_gid$|^_gat/.test(x));
+        for (const name of names) {
+          document.cookie = name + '=;Max-Age=0;path=/;SameSite=Lax';
+          const parts = location.hostname.split('.');
+          while (parts.length > 1) { document.cookie = name + '=;Max-Age=0;path=/;domain=.' + parts.join('.') + ';SameSite=Lax'; parts.shift(); }
+        }
+      } catch (_) {}
+    }
+    function set(value) {
+      const previous = choice;
+      choice = value;
+      try { localStorage.setItem(key, value); } catch (_) {}
+      if (value === 'denied') clearGoogleCookies();
+      if (previous !== value) onChange(value);
+      panel.hidden = true;
+    }
+    const style = document.createElement('style');
+    style.textContent = '.aieo-ga-choice{position:fixed;z-index:99999;bottom:16px;left:16px;right:16px;max-width:680px;margin:auto;padding:16px 18px;background:#fff;color:#172b3b;border:1px solid #aebcc2;box-shadow:0 4px 20px #0002;font:15px/1.5 Arial,sans-serif}.aieo-ga-choice[hidden]{display:none}.aieo-ga-choice p{margin:0 0 12px;color:inherit}.aieo-ga-choice a{color:inherit;text-decoration:underline}.aieo-ga-choice__actions{display:flex;flex-wrap:wrap;gap:8px}.aieo-ga-choice button{padding:9px 14px;min-height:44px;background:white;color:#172b3b;border:1px solid #52646b;border-radius:4px;font:inherit;cursor:pointer}.aieo-ga-choice button:focus-visible,.aieo-ga-choice a:focus-visible{outline:3px solid #08796f;outline-offset:3px}.aieo-ga-settings{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}';
+    document.head.appendChild(style);
+    const panel = document.createElement('section');
+    panel.className = 'aieo-ga-choice';
+    panel.setAttribute('aria-label', 'Google Analytics choice');
+    panel.hidden = choice !== null;
+    panel.innerHTML = '<p>Would it be too much to ask to use Google Analytics cookies? They help us understand what readers find useful. Either way is fine. If not, Google receives cookieless signals only. You can change your choice anytime. <a href="/privacy/">Privacy notice</a></p><div class="aieo-ga-choice__actions"><button type="button" data-ga-choice="granted">Yes, allow</button><button type="button" data-ga-choice="denied">No, thanks</button></div>';
+    panel.addEventListener('click', event => { const button = event.target.closest('[data-ga-choice]'); if (button) set(button.dataset.gaChoice); });
+    document.body.appendChild(panel);
+    const settings = document.createElement('button');
+    settings.type = 'button'; settings.className = 'aieo-ga-settings'; settings.textContent = 'Google Analytics choice';
+    settings.addEventListener('click', () => { panel.hidden = false; panel.querySelector('button').focus(); });
+    (document.querySelector('footer nav') || document.querySelector('footer') || document.body).appendChild(settings);
+    return { isGranted: () => choice === 'granted', listen: fn => { onChange = fn; } };
+  })();
+
+
   const namedSources = new Map([
     ["google", "google"], ["google.com", "google"],
     ["chatgpt", "chatgpt"], ["chatgpt.com", "chatgpt"], ["chat.openai.com", "chatgpt"],
@@ -63,6 +105,7 @@
       ad_user_data: "denied",
       ad_personalization: "denied"
     });
+    if (googleChoice.isGranted()) window.gtag("consent", "update", { analytics_storage: "granted" });
     window.gtag("js", new Date());
     window.gtag("config", measurementId, {
       ...pageFields,
@@ -94,6 +137,12 @@
     }
     window.gtag("event", "page_view", pageFields);
   }
+
+  googleChoice.listen(value => {
+    if (!tagStarted) return;
+    window.gtag("consent", "update", { analytics_storage: value });
+    if (value === "granted") window.gtag("event", "page_view", pageFields);
+  });
 
   document.addEventListener("click", (event) => {
     const link = event.target.closest?.("a[href]");
