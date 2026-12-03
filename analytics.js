@@ -43,7 +43,7 @@
     panel.className = 'aieo-ga-choice';
     panel.setAttribute('aria-label', 'Google Analytics choice');
     panel.hidden = choice !== null;
-    panel.innerHTML = '<p>Would it be too much to ask to use Google Analytics cookies? They help us understand what readers find useful. Either way is fine. If not, Google receives cookieless signals only. You can change your choice anytime. <a href="/privacy/">Privacy notice</a></p><div class="aieo-ga-choice__actions"><button type="button" data-ga-choice="granted">Yes, allow</button><button type="button" data-ga-choice="denied">No, thanks</button></div>';
+    panel.innerHTML = '<p><strong>Another cookie request? We understand.</strong><br>Would it be too much to ask for your help improving this independent website? Analytics cookies show which pages readers find useful. Your choice is optional and you can change it anytime. Without them, Google receives cookieless signals only. <a href="/privacy/">Privacy notice</a></p><div class="aieo-ga-choice__actions"><button type="button" data-ga-choice="granted">Allow analytics cookies</button><button type="button" data-ga-choice="denied">Continue without cookies</button></div>';
     panel.addEventListener('click', event => { const button = event.target.closest('[data-ga-choice]'); if (button) set(button.dataset.gaChoice); });
     document.body.appendChild(panel);
     const settings = document.createElement('button');
