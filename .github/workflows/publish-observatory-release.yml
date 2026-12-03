@@ -9,6 +9,8 @@ on:
       - '.github/workflows/publish-observatory-release.yml'
       - 'ads.txt'
       - 'analytics.js'
+      - 'privacy/index.html'
+      - 'scripts/publish_consent_assets.py'
       - 'assets/fonts/**'
       - 'about/**'
       - 'contact/**'
@@ -34,6 +36,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -42,7 +45,43 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  publication-mode:
+    runs-on: ubuntu-latest
+    outputs:
+      consent_only: ${{ steps.mode.outputs.consent_only }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: mode
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: python scripts/publish_consent_assets.py --detect
+
+  consent-assets:
+    needs: publication-mode
+    if: needs.publication-mode.outputs.consent_only == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test consent and preservation of the deployed content
+        run: |
+          node --test tests/google-consent.test.cjs
+          python -m unittest discover -s tests -p test_consent_asset_publication.py
+      - name: Reuse the last deployed release and replace only consent assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/publish_consent_assets.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
   validate-and-build:
+    needs: publication-mode
+    if: needs.publication-mode.outputs.consent_only != 'true'
     outputs:
       brief_release_id: ${{ steps.brief-edition.outputs.release_id }}
       brief_export_sha256: ${{ steps.brief-edition.outputs.export_sha256 }}
@@ -161,7 +200,8 @@ jobs:
           path: _site
 
   deploy:
-    needs: validate-and-build
+    needs: [validate-and-build, consent-assets]
+    if: always() && (needs.validate-and-build.result == 'success' || needs.consent-assets.result == 'success')
     runs-on: ubuntu-latest
     permissions:
       pages: write
