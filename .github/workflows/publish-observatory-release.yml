@@ -11,6 +11,7 @@ on:
       - 'analytics.js'
       - 'privacy/index.html'
       - 'scripts/publish_consent_assets.py'
+      - 'config/consent-published-baseline.json'
       - 'assets/fonts/**'
       - 'about/**'
       - 'contact/**'
@@ -37,6 +38,7 @@ on:
 permissions:
   contents: write
   actions: read
+  deployments: read
   pages: write
   id-token: write
 
@@ -78,6 +80,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          retention-days: 30
 
   validate-and-build:
     needs: publication-mode
@@ -191,6 +194,8 @@ jobs:
           python scripts/normalize_public_release_copy.py --check
           python scripts/audit_public_signal_denominators.py
           python scripts/validate_public_site_artifact.py
+      - name: Record the validated public file manifest
+        run: python scripts/publish_consent_assets.py --record
       - name: Record the exact Brief export being deployed
         id: brief-edition
         run: python scripts/notify_brief_publication.py --record-artifact _site/data/brief/current.json
@@ -198,6 +203,7 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          retention-days: 30
 
   deploy:
     needs: [validate-and-build, consent-assets]
