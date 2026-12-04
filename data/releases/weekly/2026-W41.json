@@ -2,10 +2,10 @@
   "schema_version": "aieo_public_release_v3.0",
   "release_id": "2026-W41",
   "release_type": "weekly",
-  "revision": 9,
+  "revision": 10,
   "period_start": "2026-10-05",
   "period_end": "2026-10-11",
-  "generated_at": "2026-11-30T06:11:23.186329Z",
+  "generated_at": "2026-12-04T03:31:52.725367Z",
   "public_label": "Evidence-based pilot release",
   "lineage": {
     "collection_run_id": "5d42801b-b20e-45f9-b5f7-325be3a7618f",
@@ -38,18 +38,18 @@
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
     "considered_through": "2026-11-30T05:53:00.175748+00:00",
-    "registry_snapshot_id": "registry_8f58268b78896d3feaac",
+    "registry_snapshot_id": "registry_a872ebf645ba7efb2a1f",
     "all_prior_events_considered": true,
     "disclosure": "First-time means the canonical development was not present in an earlier standardized AIEO weekly release. Collection retries do not turn a current-week development into a recurring one."
   },
   "reconciliation": {
-    "run_id": "a0325125-21ad-4be9-ac73-9760827212f8",
-    "run_key": "reconcile_20261130T060928Z",
-    "mode": "weekly",
-    "completed_at": "2026-11-30T06:11:13.339831+00:00",
+    "run_id": "1dad3218-5139-402b-aca3-325874ae46a1",
+    "run_key": "reconcile_20261204T030843Z",
+    "mode": "monthly",
+    "completed_at": "2026-12-04T03:31:42.620837+00:00",
     "status": "success"
   },
-  "data_current_through": "2026-11-30T06:11:13.339831+00:00",
+  "data_current_through": "2026-12-04T03:31:42.620837+00:00",
   "counts": {
     "observed_article_records": 144,
     "ai_relevant_articles": 144,
@@ -67,7 +67,7 @@
     "extra_coverage_from_memberships": 10,
     "singleton_event_records": 128,
     "multi_source_event_records": 6,
-    "possible_duplicate_event_records": 0,
+    "possible_duplicate_event_records": 1,
     "unique_publications": 112,
     "unique_domains": 115
   },
@@ -336,9 +336,9 @@
       "review": 6
     },
     "precision_first": true,
-    "event_count_is_provisional": false,
+    "event_count_is_provisional": true,
     "conservative_distinct_event_range": {
-      "minimum": 134,
+      "minimum": 133,
       "maximum": 134
     }
   },
@@ -1427,12 +1427,12 @@
     "event_diagnostics": {
       "singleton_share": 0.955224,
       "multi_source_share": 0.044776,
-      "possible_duplicate_records": 0,
+      "possible_duplicate_records": 1,
       "same_event_recall_validated": false,
       "longitudinal_event_memory_active": true,
       "historical_pool_disclosed": true,
       "longitudinal_reconciliation_status": "success",
-      "registry_snapshot_id": "registry_8f58268b78896d3feaac"
+      "registry_snapshot_id": "registry_a872ebf645ba7efb2a1f"
     },
     "denominators": {
       "coverage_total": 144,
@@ -1475,8 +1475,8 @@
         }
       ],
       "cluster_confidence": null,
-      "possible_duplicate_record": false,
-      "possible_duplicate_reason": null,
+      "possible_duplicate_record": true,
+      "possible_duplicate_reason": "possible longitudinal follow-on development",
       "appearance_types": [
         "same_article_rediscovered"
       ],
@@ -25917,8 +25917,8 @@
           }
         ],
         "cluster_confidence": null,
-        "possible_duplicate_record": false,
-        "possible_duplicate_reason": null,
+        "possible_duplicate_record": true,
+        "possible_duplicate_reason": "possible longitudinal follow-on development",
         "appearance_types": [
           "same_article_rediscovered"
         ],
@@ -38539,8 +38539,8 @@
       }
     ]
   },
-  "content_sha256": "13de4f3ab9aae3839a0f6e31d10c67c55d10c0536da469c7beef264f4a227dfb",
-  "restated_at": "2026-11-30T06:11:23.186329Z",
+  "content_sha256": "42b3b6012f02e812aa39735d73a5de5ed978bbf333aa5c3c9971b5d5b0d2ef65",
+  "restated_at": "2026-12-04T03:31:52.725367Z",
   "revision_reason": "Longitudinal reconciliation changed new-versus-recurring assignments.",
   "revision_history": [
     {
@@ -39124,8 +39124,81 @@
         }
       },
       "reconciliation_run_id": "a0325125-21ad-4be9-ac73-9760827212f8"
+    },
+    {
+      "revision": 10,
+      "changed_at": "2026-12-04T03:31:52.725367Z",
+      "reason": "Longitudinal reconciliation changed new-versus-recurring assignments.",
+      "change_summary": {
+        "coverage_articles_reassigned": 0,
+        "event_records_before": 134,
+        "event_records_after": 134,
+        "event_record_change": 0,
+        "new_event_records_before": 133,
+        "new_event_records_after": 133,
+        "recurring_event_records_before": 1,
+        "recurring_event_records_after": 1,
+        "follow_on_event_records_after": 0,
+        "possible_historical_match_records_after": 0,
+        "merged_event_ids": [],
+        "effective_event_ids_added": [],
+        "follow_on_event_records_before": 0,
+        "possible_historical_match_records_before": 0,
+        "rediscovered_article_records_before": 5,
+        "rediscovered_article_records_after": 5,
+        "replication_lag_count_before": 0,
+        "replication_lag_count_after": 0,
+        "definitions_changed": false,
+        "reliability_denominators_changed": false,
+        "event_diagnostics_changed": true,
+        "reliability_denominators_before": {
+          "coverage_total": 144,
+          "coverage_ai_relevant": 144,
+          "coverage_scored": 82,
+          "coverage_excluded_unclear": 62,
+          "coverage_not_ai_relevant": 0,
+          "event_total": 134,
+          "event_ai_relevant": 134,
+          "event_scored": 132,
+          "event_excluded_unclear": 2,
+          "event_not_ai_relevant": 0
+        },
+        "reliability_denominators_after": {
+          "coverage_total": 144,
+          "coverage_ai_relevant": 144,
+          "coverage_scored": 82,
+          "coverage_excluded_unclear": 62,
+          "coverage_not_ai_relevant": 0,
+          "event_total": 134,
+          "event_ai_relevant": 134,
+          "event_scored": 132,
+          "event_excluded_unclear": 2,
+          "event_not_ai_relevant": 0
+        },
+        "event_diagnostics_before": {
+          "singleton_share": 0.955224,
+          "multi_source_share": 0.044776,
+          "possible_duplicate_records": 0,
+          "same_event_recall_validated": false,
+          "longitudinal_event_memory_active": true,
+          "historical_pool_disclosed": true,
+          "longitudinal_reconciliation_status": "success",
+          "registry_snapshot_id": "registry_8f58268b78896d3feaac"
+        },
+        "event_diagnostics_after": {
+          "singleton_share": 0.955224,
+          "multi_source_share": 0.044776,
+          "possible_duplicate_records": 1,
+          "same_event_recall_validated": false,
+          "longitudinal_event_memory_active": true,
+          "historical_pool_disclosed": true,
+          "longitudinal_reconciliation_status": "success",
+          "registry_snapshot_id": "registry_a872ebf645ba7efb2a1f"
+        }
+      },
+      "reconciliation_run_id": "1dad3218-5139-402b-aca3-325874ae46a1"
     }
   ],
-  "previous_revision_path": "/data/releases/weekly/archive/2026-W41/revision-8.json",
+  "previous_revision_path": "/data/releases/weekly/archive/2026-W41/revision-9.json",
   "restatement_version": "release_restatement_v1.3"
 }
