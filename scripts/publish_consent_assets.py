@@ -5,7 +5,7 @@ No article, classification or derived-data generation occurs on this path.
 import hashlib,json,os,pathlib,re,shutil,subprocess,tarfile,tempfile,urllib.request,urllib.error
 ASSETS=('analytics.js','privacy/index.html')
 WORKFLOW='.github/workflows/publish-observatory-release.yml'
-UI_PATHS=frozenset((*ASSETS,WORKFLOW,'scripts/publish_consent_assets.py','tests/test_consent_asset_publication.py','config/consent-published-baseline.json'))
+UI_PATHS=frozenset((*ASSETS,WORKFLOW,'scripts/publish_consent_assets.py','tests/test_consent_asset_publication.py','tests/google-consent.test.cjs','.github/workflows/repository-integrity.yml','ops/page-view-tracking.md','config/consent-published-baseline.json'))
 RECEIPT='deployment-manifest.json'
 PUBLIC='https://observatory.hamelberg-ai.com/'
 

@@ -13,6 +13,7 @@ class ConsentAssetPublicationTests(unittest.TestCase):
    self.assertEqual((site/'data/brief/current.json').read_text(),'{"id":"approved"}')
  def test_only_exact_consent_paths_take_the_static_path(self):
   self.assertTrue(m.only_consent_assets(['analytics.js','privacy/index.html']))
+  self.assertTrue(m.only_consent_assets(['analytics.js','tests/google-consent.test.cjs','scripts/publish_consent_assets.py','tests/test_consent_asset_publication.py','.github/workflows/repository-integrity.yml','ops/page-view-tracking.md']))
   self.assertFalse(m.only_consent_assets(['analytics.js','data/brief/current.json']))
   self.assertFalse(m.only_consent_assets([]))
  def test_incomplete_artifact_is_rejected(self):
