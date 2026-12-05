@@ -11,6 +11,7 @@ on:
       - "tests/**"
       - "requirements-relationship.txt"
       - "requirements-extraction.txt"
+      - "analytics.js"
       - "index.html"
       - "site.js"
       - "public-data.js"
@@ -35,6 +36,18 @@ permissions:
   contents: read
 
 jobs:
+  analytics:
+    name: Analytics consent and visit lifecycle
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: node --check analytics.js
+      - run: node --test tests/google-consent.test.cjs
+
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 10

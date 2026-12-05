@@ -11,6 +11,11 @@
   ]);
   const pagePath = location.pathname.replace(/\/index(?:\.html)?$/, "/");
   if (!pages.has(pagePath)) return;
+  // The tag also reads location.href on a cached Back/Forward return. Normalise
+  // the document alias before loading it, retaining filters and fragment links.
+  if (location.pathname !== pagePath) {
+    history.replaceState(history.state, "", pagePath + location.search + location.hash);
+  }
 
   // Google Analytics choice is independent of private reading or research consent.
   const googleChoice = (() => {
@@ -109,6 +114,9 @@
     window.gtag("js", new Date());
     window.gtag("config", measurementId, {
       ...pageFields,
+      // This script owns document and cached-return views. The stream's
+      // "Page changes based on browser history events" must remain off too:
+      // send_page_view:false alone does not disable that automatic trigger.
       send_page_view: false,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
@@ -141,7 +149,6 @@
   googleChoice.listen(value => {
     if (!tagStarted) return;
     window.gtag("consent", "update", { analytics_storage: value });
-    if (value === "granted") window.gtag("event", "page_view", pageFields);
   });
 
   document.addEventListener("click", (event) => {
