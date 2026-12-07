@@ -30,6 +30,7 @@ from language_routing import (
     translation_route,
 )
 from translation_policy import CURRENT_TRANSLATION_PROFILE
+from translation_numbers import missing_quantities, quantities
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW_PATH = ROOT / "review" / "translations" / "latest.json"
@@ -174,7 +175,8 @@ def text_hash(text):
 
 
 def nums(text):
-    return re.findall(r"\d+(?:[.,]\d+)?", text)
+    # The independent Chinese audit uses the same complete quantities as QC.
+    return sorted(quantities(text))
 
 
 def register_model(client, repo, revision, task, notes):
@@ -368,7 +370,7 @@ def primary_qc(source_lang, original, english):
         reasons.append("translation identical to non-English source")
     if contains_han(english):
         reasons.append("Han characters remain in English normalization")
-    missing = [n for n in nums(original) if n not in english]
+    missing = missing_quantities(original, english)
     if missing:
         reasons.append("numeric information not preserved: " + ", ".join(missing))
     return reasons
