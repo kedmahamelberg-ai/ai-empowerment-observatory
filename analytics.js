@@ -55,7 +55,7 @@
     settings.type = 'button'; settings.className = 'aieo-ga-settings'; settings.textContent = 'Google Analytics choice';
     settings.addEventListener('click', () => { panel.hidden = false; panel.querySelector('button').focus(); });
     (document.querySelector('footer nav') || document.querySelector('footer') || document.body).appendChild(settings);
-    return { isGranted: () => choice === 'granted', listen: fn => { onChange = fn; } };
+    return { isGranted: () => choice === 'granted', hasChoice: () => choice !== null, listen: fn => { onChange = fn; } };
   })();
 
 
@@ -74,6 +74,13 @@
   let recorded = false;
   let tagStarted = false;
   let restored = false;
+  let pageViewPending = false;
+
+  function flushPageView() {
+    if (!pageViewPending || !tagStarted) return;
+    pageViewPending = false;
+    window.gtag("event", "page_view", pageFields);
+  }
 
   function arrivalSource() {
     let host = "";
@@ -143,13 +150,16 @@
       startGoogleAnalytics();
       tagStarted = true;
     }
-    window.gtag("event", "page_view", pageFields);
+    pageViewPending = true;
+    if (googleChoice.hasChoice()) flushPageView();
   }
 
   googleChoice.listen(value => {
     if (!tagStarted) return;
     window.gtag("consent", "update", { analytics_storage: value });
+    flushPageView();
   });
+  window.addEventListener("pagehide", flushPageView);
 
   document.addEventListener("click", (event) => {
     const link = event.target.closest?.("a[href]");
@@ -176,3 +186,4 @@
   window.addEventListener("online", recordVisiblePage);
   recordVisiblePage();
 })();
+
