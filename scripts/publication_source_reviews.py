@@ -3,10 +3,12 @@ from copy import deepcopy
 import json
 from pathlib import Path
 from independent_axes import validate_axes, summarize_axes, signals_from_axes, PATTERNS
+from publication_date_reviews import publication_date_views
 
 PATH = Path(__file__).resolve().parents[1] / "validation/source-identity-reviews.json"
 
 def publication_source_views(release, relationship, manifest=None):
+    release, relationship = publication_date_views(release, relationship)
     if manifest is None:
         manifest = json.loads(PATH.read_text()) if PATH.exists() else {}
     if manifest.get("release_id") != release.get("release_id"):

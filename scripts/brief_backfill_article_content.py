@@ -41,6 +41,7 @@ TDM_TIMEOUT = (5, 10)
 ARTICLE_TIMEOUT = (10, 30)
 from source_evidence_quality import assess_body, syndicated_summary_only
 import article_recovery_support as recovery
+from publisher_publication import native_publication, store_publication
 from article_consent import needs_consent_browser
 MIN_WORDS = MIN_FULL_BODY_EVIDENCE_UNITS
 FETCH_RETRY_ATTEMPTS = 3
@@ -868,7 +869,8 @@ def extract_html_result(html, result, *, consent_checked=False):
     return {**result, "outcome": "stored", "paywall_detected": False,
         "body_text": picked["text"], "word_count": picked["word_count"],
         "extraction_method": picked["method"], "extraction_quality": picked["quality"],
-        "title_extracted": title}
+        "title_extracted": title,
+        "publisher_publication": native_publication(html, result.get("final_url", ""))}
 
 
 def extract_non_html(response, result, identity_url):
@@ -1033,6 +1035,7 @@ def insert_attempt(client, article_id, url, result, workflow_run_id):
             "word_count":result.get("word_count"),
             "extraction_method":result.get("extraction_method"),
             "extraction_quality":result.get("extraction_quality"),
+            "publisher_publication":result.get("publisher_publication"),
             "recovered_from_alternate":bool(result.get("recovered_from_alternate")),
             "request_attempts":result.get("request_attempts") or [],
             "redirect_chain":result.get("redirect_chain") or [],
@@ -1051,6 +1054,9 @@ def store_snapshot(client, row, url, result):
     if not quality["usable_complete_body"]:
         raise ValueError("Rejected source body: " + ", ".join(quality["flags"]))
     digest = sha256_text(text)
+    # Native metadata can be corrected even when the complete body is unchanged.
+    # Preserve the collected feed timestamp as provenance instead of replacing it.
+    store_publication(client, article_id, url, result, quality)
 
     previous = client.table("brief_article_content_snapshots").select("text_sha256").eq("article_id", article_id).eq("is_current", True).execute().data or []
     if any(item.get("text_sha256") == digest for item in previous):

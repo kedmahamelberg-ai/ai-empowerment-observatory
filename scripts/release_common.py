@@ -21,6 +21,7 @@ from pathlib import Path
 from typing import Any, Iterable, Iterator, Sequence
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
+from publisher_publication import publication_timestamp
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -156,7 +157,7 @@ def date_for_article(row: dict[str, Any]) -> date | None:
     if review.get("publication_date_status") == "unverified":
         return None
     return (
-        parse_date(row.get("published_at"))
+        parse_date(publication_timestamp(row))
         or parse_date(row.get("first_seen_at"))
         or parse_date(row.get("last_seen_at"))
     )
