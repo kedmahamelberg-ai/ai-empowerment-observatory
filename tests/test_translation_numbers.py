@@ -24,7 +24,7 @@ class TranslationNumbers(unittest.TestCase):
         self.assertEqual(missing_quantities('千余人参加', 'over 1,000 attended'), [])
         self.assertEqual(missing_quantities('近百家', 'nearly 100 companies'), [])
         self.assertEqual(missing_quantities('千余人参加', 'over 10,000 attended'), ['1000'])
-        for text in ('千余', '千万不能', '三千余人'):
+        for text in ('千余', '千万不能', '三千余人', '两千余人', '数千余人'):
             self.assertNotIn('1000', quantities(text))
 
     def test_model_label_does_not_authorize_parameter_expansion(self):
