@@ -149,6 +149,7 @@
   googleChoice.listen(value => {
     if (!tagStarted) return;
     window.gtag("consent", "update", { analytics_storage: value });
+    if (value === "granted" && recorded) window.gtag("event", "page_view", pageFields);
   });
 
   document.addEventListener("click", (event) => {
