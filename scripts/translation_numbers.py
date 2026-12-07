@@ -38,9 +38,9 @@ def quantities(text):
                   lambda m: scaled(m[1], CHINESE_MAGNITUDES[m[2]]), text)
     # Require a classifier and a bounded numeral, never interpret idioms such
     # as 千万不能 or turn 三千余人 into one thousand people.
-    text = re.sub(r'(?<![\d一二三四五六七八九十百千万亿])(?:超|逾|近|约)(千万|百万|十万|百|千|万|亿)(?=[个名人项家元])',
+    text = re.sub(r'(?<![\d零〇一二两三四五六七八九十百千万亿数几壹贰叁肆伍陆柒捌玖拾佰仟萬億])(?:超|逾|近|约)(千万|百万|十万|百|千|万|亿)(?=[个名人项家元])',
                   lambda m: str(CHINESE_MAGNITUDES[m[1]]), text)
-    text = re.sub(r'(?<![\d一二三四五六七八九十百千万亿])(千万|百万|十万|百|千|万|亿)余(?=[个名人项家元])',
+    text = re.sub(r'(?<![\d零〇一二两三四五六七八九十百千万亿数几壹贰叁肆伍陆柒捌玖拾佰仟萬億])(千万|百万|十万|百|千|万|亿)余(?=[个名人项家元])',
                   lambda m: str(CHINESE_MAGNITUDES[m[1]]), text)
     text = re.sub(r'(?<![\d.,])(\d+(?:[.,]\d+)?)\s+(?:per\s+cent|percent|pour\s+cent)\b',
                   lambda m: m[1]+'%', text, flags=re.I)
