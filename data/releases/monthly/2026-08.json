@@ -7,17 +7,17 @@
   "period_end": "2026-08-31",
   "observed_week_start": "2026-08-10",
   "observed_week_end": "2026-08-30",
-  "generated_at": "2026-12-01T22:01:57.024364Z",
-  "revision": 18,
+  "generated_at": "2026-12-07T01:02:40.034692Z",
+  "revision": 19,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
     "2026-W35"
   ],
   "weekly_revisions": {
-    "2026-W33": 19,
-    "2026-W34": 17,
-    "2026-W35": 18
+    "2026-W33": 20,
+    "2026-W34": 18,
+    "2026-W35": 19
   },
   "reality": {
     "distinct_event_records": 346,
@@ -73,11 +73,11 @@
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-30T06:11:13.339831+00:00",
+    "current_through": "2026-12-04T03:31:42.620837+00:00",
     "weekly_revisions_included": {
-      "2026-W33": 19,
-      "2026-W34": 17,
-      "2026-W35": 18
+      "2026-W33": 20,
+      "2026-W34": 18,
+      "2026-W35": 19
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
@@ -254,8 +254,18 @@
         "2026-W34": 17,
         "2026-W35": 18
       }
+    },
+    {
+      "revision": 19,
+      "changed_at": "2026-12-07T01:02:40.034692Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 20,
+        "2026-W34": 18,
+        "2026-W35": 19
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/monthly/archive/2026-08/revision-17.json",
-  "content_sha256": "4c622300927317d9a07588ff9dd2132bdef085219d44e770619c83555dca0966"
+  "previous_revision_path": "/data/releases/monthly/archive/2026-08/revision-18.json",
+  "content_sha256": "e7e8dd775ad9687046910fdc3d1d7a74b1fb6d3a7707a81272d8cf9389e9077b"
 }

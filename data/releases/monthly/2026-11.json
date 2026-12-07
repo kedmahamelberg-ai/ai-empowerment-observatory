@@ -7,8 +7,8 @@
   "period_end": "2026-11-30",
   "observed_week_start": "2026-10-26",
   "observed_week_end": "2026-11-29",
-  "generated_at": "2026-12-01T22:01:57.035026Z",
-  "revision": 7,
+  "generated_at": "2026-12-07T01:02:40.045655Z",
+  "revision": 8,
   "weekly_release_ids": [
     "2026-W44",
     "2026-W45",
@@ -17,11 +17,11 @@
     "2026-W48"
   ],
   "weekly_revisions": {
-    "2026-W44": 6,
-    "2026-W45": 5,
-    "2026-W46": 4,
-    "2026-W47": 3,
-    "2026-W48": 2
+    "2026-W44": 7,
+    "2026-W45": 6,
+    "2026-W46": 5,
+    "2026-W47": 4,
+    "2026-W48": 3
   },
   "reality": {
     "distinct_event_records": 666,
@@ -79,13 +79,13 @@
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-30T06:11:13.339831+00:00",
+    "current_through": "2026-12-04T03:31:42.620837+00:00",
     "weekly_revisions_included": {
-      "2026-W44": 6,
-      "2026-W45": 5,
-      "2026-W46": 4,
-      "2026-W47": 3,
-      "2026-W48": 2
+      "2026-W44": 7,
+      "2026-W45": 6,
+      "2026-W46": 5,
+      "2026-W47": 4,
+      "2026-W48": 3
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
@@ -154,8 +154,20 @@
         "2026-W47": 3,
         "2026-W48": 2
       }
+    },
+    {
+      "revision": 8,
+      "changed_at": "2026-12-07T01:02:40.045655Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W44": 7,
+        "2026-W45": 6,
+        "2026-W46": 5,
+        "2026-W47": 4,
+        "2026-W48": 3
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/monthly/archive/2026-11/revision-6.json",
-  "content_sha256": "0c8a10a5b1cb41311e2e7fe3fec6a44d154c4fa218bd5b109987b711998ec235"
+  "previous_revision_path": "/data/releases/monthly/archive/2026-11/revision-7.json",
+  "content_sha256": "01e71978b324ef54c48d9775556c031f1a8118519a6367bd24eef7267cc77be6"
 }

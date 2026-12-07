@@ -7,8 +7,8 @@
   "period_end": "2026-09-30",
   "observed_week_start": "2026-08-10",
   "observed_week_end": "2026-09-27",
-  "generated_at": "2026-12-01T22:01:57.039773Z",
-  "revision": 19,
+  "generated_at": "2026-12-07T01:02:40.051252Z",
+  "revision": 20,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
@@ -19,13 +19,13 @@
     "2026-W39"
   ],
   "weekly_revisions": {
-    "2026-W33": 19,
-    "2026-W34": 17,
-    "2026-W35": 18,
-    "2026-W36": 14,
-    "2026-W37": 13,
-    "2026-W38": 12,
-    "2026-W39": 11
+    "2026-W33": 20,
+    "2026-W34": 18,
+    "2026-W35": 19,
+    "2026-W36": 15,
+    "2026-W37": 14,
+    "2026-W38": 13,
+    "2026-W39": 12
   },
   "reality": {
     "distinct_event_records": 883,
@@ -83,15 +83,15 @@
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-30T06:11:13.339831+00:00",
+    "current_through": "2026-12-04T03:31:42.620837+00:00",
     "weekly_revisions_included": {
-      "2026-W33": 19,
-      "2026-W34": 17,
-      "2026-W35": 18,
-      "2026-W36": 14,
-      "2026-W37": 13,
-      "2026-W38": 12,
-      "2026-W39": 11
+      "2026-W33": 20,
+      "2026-W34": 18,
+      "2026-W35": 19,
+      "2026-W36": 15,
+      "2026-W37": 14,
+      "2026-W38": 13,
+      "2026-W39": 12
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
@@ -332,8 +332,22 @@
         "2026-W38": 12,
         "2026-W39": 11
       }
+    },
+    {
+      "revision": 20,
+      "changed_at": "2026-12-07T01:02:40.051252Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 20,
+        "2026-W34": 18,
+        "2026-W35": 19,
+        "2026-W36": 15,
+        "2026-W37": 14,
+        "2026-W38": 13,
+        "2026-W39": 12
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/quarterly/archive/2026-Q3/revision-18.json",
-  "content_sha256": "62b759ea655aa3f3e274b3a82f9aa3810e2f93e0998248e32b9e2df0af3b6346"
+  "previous_revision_path": "/data/releases/quarterly/archive/2026-Q3/revision-19.json",
+  "content_sha256": "ac9e06149fe28bfe0c25e652faa6e60de897bfa051fc9e63b336fff3c3f9727f"
 }

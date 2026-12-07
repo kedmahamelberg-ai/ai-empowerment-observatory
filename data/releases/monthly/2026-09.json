@@ -7,8 +7,8 @@
   "period_end": "2026-09-30",
   "observed_week_start": "2026-08-31",
   "observed_week_end": "2026-09-27",
-  "generated_at": "2026-12-01T22:01:57.027729Z",
-  "revision": 15,
+  "generated_at": "2026-12-07T01:02:40.037979Z",
+  "revision": 16,
   "weekly_release_ids": [
     "2026-W36",
     "2026-W37",
@@ -16,10 +16,10 @@
     "2026-W39"
   ],
   "weekly_revisions": {
-    "2026-W36": 14,
-    "2026-W37": 13,
-    "2026-W38": 12,
-    "2026-W39": 11
+    "2026-W36": 15,
+    "2026-W37": 14,
+    "2026-W38": 13,
+    "2026-W39": 12
   },
   "reality": {
     "distinct_event_records": 538,
@@ -77,12 +77,12 @@
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-11-30T06:11:13.339831+00:00",
+    "current_through": "2026-12-04T03:31:42.620837+00:00",
     "weekly_revisions_included": {
-      "2026-W36": 14,
-      "2026-W37": 13,
-      "2026-W38": 12,
-      "2026-W39": 11
+      "2026-W36": 15,
+      "2026-W37": 14,
+      "2026-W38": 13,
+      "2026-W39": 12
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
@@ -240,8 +240,19 @@
         "2026-W38": 12,
         "2026-W39": 11
       }
+    },
+    {
+      "revision": 16,
+      "changed_at": "2026-12-07T01:02:40.037979Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W36": 15,
+        "2026-W37": 14,
+        "2026-W38": 13,
+        "2026-W39": 12
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/monthly/archive/2026-09/revision-14.json",
-  "content_sha256": "869cc73616c6b0260e6b094da56b6c0d40b5ac6e6f3f755fd4f37abfa045bd21"
+  "previous_revision_path": "/data/releases/monthly/archive/2026-09/revision-15.json",
+  "content_sha256": "aee1283d2921824c1efe2c05ee5044e0021a9eb05eee6c1aab285dc81b8b45a5"
 }
