@@ -30,6 +30,7 @@ from language_routing import (
     translation_route,
 )
 from translation_policy import CURRENT_TRANSLATION_PROFILE
+from translation_numbers import missing_quantities
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW_PATH = ROOT / "review" / "translations" / "latest.json"
@@ -368,7 +369,7 @@ def primary_qc(source_lang, original, english):
         reasons.append("translation identical to non-English source")
     if contains_han(english):
         reasons.append("Han characters remain in English normalization")
-    missing = [n for n in nums(original) if n not in english]
+    missing = missing_quantities(original, english)
     if missing:
         reasons.append("numeric information not preserved: " + ", ".join(missing))
     return reasons
