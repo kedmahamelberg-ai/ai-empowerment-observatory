@@ -45,6 +45,7 @@ from release_common import (
     write_json,
 )
 from translation_policy import SUPPORTED_TRANSLATION_PROFILES, preferred_translation_rows
+from publisher_publication import publication_timestamp
 
 BASELINE_DIR = ROOT / "data" / "releases" / "baselines"
 RESURFACE_DAYS = 28.0
@@ -678,7 +679,7 @@ def build_release(
                     (occurrence_by_article.get(aid) or {}).get("days_since_previous_coverage")
                 ),
                 "published_date": article_date.isoformat() if article_date else None,
-                "published_at": article.get("published_at"),
+                "published_at": publication_timestamp(article),
                 "first_seen_at": article.get("first_seen_at"),
                 "last_seen_at": article.get("last_seen_at"),
                 "headline_original": normalize_name(article.get("headline")),
