@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  actions: read
+  deployments: read
   pages: write
   id-token: write
 
@@ -41,4 +43,5 @@ jobs:
     needs: refresh-review-progress
     uses: ./.github/workflows/publish-observatory-release.yml
     secrets: inherit
+
 
