@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-01T00:22:14.732234Z",
+  "generated_at": "2026-12-07T01:04:12.047328Z",
   "system_status": "operational",
-  "release_id": "2026-W48",
-  "release_revision": 2,
-  "period_start": "2026-11-23",
-  "period_end": "2026-11-29",
+  "release_id": "2026-W49",
+  "release_revision": 1,
+  "period_start": "2026-11-30",
+  "period_end": "2026-12-06",
   "release_status": "provisional_automated",
   "release_label": "Evidence-based pilot release",
   "human_audited": false,
   "structural_gate": "passed",
   "source_of_truth": "/data/releases/current.json",
   "latest": {
-    "release_id": "2026-W48",
-    "coverage_units": 76,
+    "release_id": "2026-W49",
+    "coverage_units": 77,
     "event_units": 75,
-    "complete_content_cohort_sha256": "9d64ace07b900cc9f5fdb374827b04043f1ea8a646a3e6c0200aee7615734331",
+    "complete_content_cohort_sha256": "24eb0da5cb11053a38c143b0cfe323c089ec3f9697ed5fec339c289c80c61f69",
     "collection_inventory": {
-      "collected_developments": 148,
-      "collected_sources": 153,
+      "collected_developments": 138,
+      "collected_sources": 143,
       "eligible_developments": 75,
-      "eligible_sources": 76,
-      "excluded_developments": 73,
-      "excluded_sources": 77
+      "eligible_sources": 77,
+      "excluded_developments": 63,
+      "excluded_sources": 66
     },
-    "review_queue_count": 72,
+    "review_queue_count": 75,
     "relationship_status": "current_evidence_reading"
   },
   "governance": {
