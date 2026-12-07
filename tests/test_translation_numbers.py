@@ -43,12 +43,17 @@ class TranslationNumbers(unittest.TestCase):
         tree = ast.parse((ROOT / 'scripts/translate_headlines.py').read_text())
         function = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == 'primary_qc')
         scope = {'missing_quantities': missing_quantities,
+                 'quantities': quantities,
                  'contains_han': lambda text: any('\u4e00' <= c <= '\u9fff' for c in text)}
         exec(compile(ast.Module(body=[function], type_ignores=[]), '<primary_qc>', 'exec'), scope)
         check = scope['primary_qc']
         self.assertEqual(check('zh', '增长5％', 'Growth of 5%'), [])
         self.assertIn('numeric information not preserved: 5%', check('zh', '增长5％', 'Growth of 50%'))
         self.assertIn('numeric information not preserved: 5', check('en', '5 firms', '50 firms'))
+        audit_function = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == 'nums')
+        exec(compile(ast.Module(body=[audit_function], type_ignores=[]), '<nums>', 'exec'), scope)
+        self.assertEqual(scope['nums']('5％ and 2万'), scope['nums']('20,000 and 5%'))
+        self.assertNotEqual(scope['nums']('5%'), scope['nums']('50%'))
 
 
 if __name__ == '__main__':

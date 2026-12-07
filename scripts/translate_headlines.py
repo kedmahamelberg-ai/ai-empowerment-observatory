@@ -30,7 +30,7 @@ from language_routing import (
     translation_route,
 )
 from translation_policy import CURRENT_TRANSLATION_PROFILE
-from translation_numbers import missing_quantities
+from translation_numbers import missing_quantities, quantities
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW_PATH = ROOT / "review" / "translations" / "latest.json"
@@ -175,7 +175,8 @@ def text_hash(text):
 
 
 def nums(text):
-    return re.findall(r"\d+(?:[.,]\d+)?", text)
+    # The independent Chinese audit uses the same complete quantities as QC.
+    return sorted(quantities(text))
 
 
 def register_model(client, repo, revision, task, notes):
