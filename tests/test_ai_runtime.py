@@ -41,7 +41,11 @@ class AIRuntime(unittest.TestCase):
             post.assert_not_called(); self.assertFalse(ai.ledger_path().exists())
 
     def test_official_parameters_provenance_and_no_private_ledger_content(self):
-        with patch.object(ai.requests,'post',return_value=self.response()) as post:
+        # Pin the retired Nano policy to its actual pre-cutover date. The live
+        # process must switch to Luna after 9 December, which is tested above.
+        nano = ai.resolve_policy(datetime(2026,12,9,22,59,59,tzinfo=timezone.utc))
+        with patch.object(ai,'selected_policy',return_value=nano), patch.object(
+                ai.requests,'post',return_value=self.response()) as post:
             result=ai.completion(self.messages,self.schema)
         payload=post.call_args.kwargs['json']
         self.assertFalse(payload['store']);self.assertEqual(payload['model'],'gpt-5-nano')
