@@ -50,7 +50,11 @@ class EventVerifierTests(unittest.TestCase):
 
     def test_cache_is_separated_by_model(self):
         with patch.object(ai_runtime, "completion", side_effect=self.scripted_reply) as request:
-            verifier.verify(self.article, self.evidence)
+            # Nano is retired after the December cutover, so use two approved
+            # Luna IDs to exercise the model-specific cache key at any date.
+            with patch.dict(os.environ, {"AIEO_AI_MODEL": "gpt-5.6-luna"}):
+                ai_runtime.selected_policy.cache_clear()
+                verifier.verify(self.article, self.evidence)
             with patch.dict(os.environ, {"AIEO_AI_MODEL": "gpt-6-luna"}):
                 ai_runtime.selected_policy.cache_clear()
                 verifier.verify(self.article, self.evidence)
