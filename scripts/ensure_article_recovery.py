@@ -86,7 +86,7 @@ def main() -> int:
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a") as out:
-            out.write(f"## Article recovery watchdog\\n\\n{result} for {current}.\\n")
+            out.write(f"## Article recovery watchdog\n\n{result} for {current}.\n")
     return 0
 
 
