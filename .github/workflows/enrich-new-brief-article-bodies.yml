@@ -18,6 +18,10 @@ on:
         required: false
         default: retryable
         type: string
+      article_id:
+        required: false
+        default: ""
+        type: string
   workflow_run:
     workflows:
       - Update AI News Collection
@@ -102,6 +106,7 @@ jobs:
           RECOVERY_SCOPE: ${{ inputs.scope || 'latest_collection' }}
           RECOVERY_RELEASE: ${{ inputs.release_id || '' }}
           RECOVERY_RETRY: ${{ inputs.retry_mode || 'retryable' }}
+          RECOVERY_ARTICLE_ID: ${{ inputs.article_id || '' }}
           RECOVERY_SESSION: ${{ github.run_id }}-${{ github.run_attempt }}
         run: |
           set -euo pipefail
@@ -109,6 +114,9 @@ jobs:
           args=(--limit 0 --scope "$RECOVERY_SCOPE" --retry-mode "$RECOVERY_RETRY"
             --max-runtime-minutes 40 --per-source-timeout-seconds 150
             --session-id "$RECOVERY_SESSION")
+          if [[ -n "$RECOVERY_ARTICLE_ID" ]]; then
+            args+=(--article-id "$RECOVERY_ARTICLE_ID")
+          fi
           if [[ "$RECOVERY_SCOPE" == release ]]; then
             test -n "$RECOVERY_RELEASE" || { echo 'release_id is required'; exit 1; }
             args+=(--release-id "$RECOVERY_RELEASE")
