@@ -9,24 +9,24 @@
   "observation_window": "30 November - 06 December 2026",
   "source_of_truth": "/data/analysis/current.json",
   "source_release_sha256": "370abf9989a0d47a132d89ed85633559203f4ee0735ab3fdc47b0992f6dcf623",
-  "source_relationship_sha256": "a96bca3b54f94e732dc235f60dee091dd8003ddd19f7066d0d2891e891277ad8",
+  "source_relationship_sha256": "9a0f5f2e5b563da85e43e3a20b633a111ababc6fd71ebe3857d51f6075381001",
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
     "total": 75,
     "evidence_complete": 75,
     "human": {
-      "gain": 46,
-      "loss": 9,
-      "mixed": 12,
-      "none": 8,
+      "gain": 34,
+      "loss": 17,
+      "mixed": 10,
+      "none": 14,
       "unresolved": 0
     },
     "ai": {
-      "gain": 54,
-      "loss": 8,
-      "mixed": 11,
-      "none": 2,
+      "gain": 47,
+      "loss": 9,
+      "mixed": 6,
+      "none": 13,
       "unresolved": 0
     }
   },
@@ -44,7 +44,7 @@
   "coverage_event_ratio": 1.0266666666666666,
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "24eb0da5cb11053a38c143b0cfe323c089ec3f9697ed5fec339c289c80c61f69",
+    "content_sha256": "edd97feb237c42e383747134844323275bb07b699452b61ae8cf8bb6f1f8a52a",
     "counts": {
       "collected_developments": 138,
       "collected_sources": 143,
@@ -60,6 +60,6 @@
   },
   "pages": 2,
   "schema_version": "aieo_public_brief_v2",
-  "pdf_sha256": "81b14b157405139dcbe01082e973e3833745222a896113e3d85686e90dac3d1a",
-  "generated_at": "2026-12-07T07:21:30.362452+00:00"
+  "pdf_sha256": "ef3e08e53ed40241f04c5dea2f80b2a8fc5e2be0feace06d49a6f55d3496409b",
+  "generated_at": "2026-12-11T11:44:39.550819+00:00"
 }
