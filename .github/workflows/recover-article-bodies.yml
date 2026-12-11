@@ -8,6 +8,12 @@ on:
         type: string
         default: ''
         required: false
+      retry_mode:
+        description: 'Retry eligible technical failures; all requires an explicit owner choice'
+        type: choice
+        options: [retryable, all]
+        default: retryable
+        required: false
   schedule:
     # Catch late-available bodies after Monday, then retry technical failures.
     - cron: '37 3 * * 2,3,5'
@@ -69,8 +75,8 @@ jobs:
     with:
       scope: release
       release_id: ${{ needs.plan.outputs.release_id }}
-      # Manual recovery rechecks all failures; scheduled follow-ups use cooldowns.
-      retry_mode: ${{ github.event_name == 'workflow_dispatch' && 'all' || 'retryable' }}
+      # Scheduled/watchdog runs retry only eligible failures; all is explicit.
+      retry_mode: ${{ inputs.retry_mode || 'retryable' }}
     secrets: inherit
 
   refresh_readings:
