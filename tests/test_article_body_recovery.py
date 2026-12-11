@@ -418,6 +418,14 @@ class PolicyDiscoveryTests(unittest.TestCase):
 
 
 class ResumeTests(unittest.TestCase):
+    def test_one_article_scope_requires_release_membership(self):
+        self.assertEqual(runner.narrow_article_scope({"a", "b"}, "a"), {"a"})
+        self.assertEqual(runner.narrow_article_scope({"a", "b"}, ""), {"a", "b"})
+        with self.assertRaises(SystemExit):
+            runner.narrow_article_scope({"a", "b"}, "c")
+        with self.assertRaises(SystemExit):
+            runner.narrow_article_scope(None, "a")
+
     def test_v7_policy_failures_are_retried_once_by_v8(self):
         now = datetime.now(timezone.utc)
         for outcome in ('tdm_unavailable', 'robots_unavailable'):
