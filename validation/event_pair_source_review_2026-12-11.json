@@ -1,0 +1,15 @@
+{
+  "schema_version": "event_pair_source_review_v1",
+  "reviewed_at": "2026-12-11",
+  "pair_id": "743fe37a57cd7bd1e31729765ea26dc7",
+  "old_label": "not_same_event",
+  "corrected_label": "same_event",
+  "source_a": "https://www.unite.ai/gemini-app-tops-1-billion-monthly-users-as-googles-fastest-growing-product/",
+  "source_b": "https://www.zonebourse.com/actualite-bourse/l-assistant-gemini-de-google-franchit-a-son-tour-le-milliard-d-utilisateurs-ce7859dbdc80f124",
+  "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/",
+  "shared_occurrence": "Google reported on 11 August 2026 that the Gemini app surpassed one billion monthly users and was its fastest-growing product. Both articles report that specific milestone and Pichai's announcement.",
+  "evidence_boundary": "Zonebourse's full page returned HTTP 403 to direct retrieval. Its search-indexed article text identifies Pichai's announcement on 11 August 2026. Unite.AI's complete English article and Google's original announcement independently identify the same date, actor, app, metric and milestone.",
+  "benchmark_run": 48510618438,
+  "benchmark_artifact": 16386230555,
+  "impact": "The failed 75-pair benchmark contains one reported false merge caused by this incorrect gold label. The three missed positive pairs remain separate model-quality findings. The zero-false-merge gate remains unchanged."
+}
