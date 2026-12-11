@@ -46,7 +46,7 @@ jobs:
         with:
           node-version: "22"
       - run: node --check analytics.js
-      - run: node --test tests/google-consent.test.cjs
+      - run: node --test tests/google-consent.test.cjs tests/landing-consent.test.cjs
 
   validate:
     runs-on: ubuntu-latest

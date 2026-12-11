@@ -19,6 +19,8 @@ test('one explicit page view and first-party counter per visible visit, without 
  const p=load('observatory');
  const config=p.calls().find(a=>a[0]==='config');
  assert.equal(config[2].send_page_view,false);
+ assert.equal(p.calls().filter(a=>a[0]==='event'&&a[1]==='page_view').length,0);
+ p.emit('pagehide');
  assert.equal(p.calls().filter(a=>a[0]==='event'&&a[1]==='page_view').length,1);
  assert.equal(p.counts.length,1);
  p.emit('visibilitychange');p.emit('online');p.emit('pageshow',{persisted:false});
@@ -51,3 +53,4 @@ test('a hidden or offline cached return waits for a visible online visit',()=>{
  p.ctx.navigator.onLine=true;p.emit('online');p.emit('visibilitychange');
  assert.equal(p.counts.length,2);
 });
+
