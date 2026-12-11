@@ -1,0 +1,37 @@
+name: Ensure Observatory Article Recovery
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ensure-article-recovery.yml'
+      - 'scripts/ensure_article_recovery.py'
+      - 'scripts/recovery_due_guard.py'
+  schedule:
+    # Independent opportunities if GitHub misses both recovery crons.
+    - cron: '07 11,12,13 * * 2,3,5'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: aieo-article-recovery-watchdog
+  cancel-in-progress: false
+
+jobs:
+  ensure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Dispatch only a missing, due recovery
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/ensure_article_recovery.py
