@@ -188,6 +188,20 @@ class AcquisitionTests(unittest.TestCase):
         self.assertNotEqual(held['outcome'], 'stored')
         self.assertNotIn('body_text', held)
 
+    def test_official_press_release_body_uses_named_text_field(self):
+        url = ('https://www.autoritedelaconcurrence.fr/en/press-release/'
+               'g7-french-presidency-hosts-competition-summit-regarding-key-inputs-artificial')
+        html = ('<html><title>G7 French Presidency hosts Competition Summit</title>'
+                '<div class="field--name-body">Short notice.</div>'
+                '<div class="field--name-field-texte">' + BODY + '</div></html>')
+        with patch.object(base.trafilatura, 'extract', return_value=''):
+            picked = base.choose_best_extraction(html, url)
+        self.assertIn('Paragraph 7', picked['text'])
+        self.assertEqual(picked['method'], 'semantic_html')
+        with patch.object(base.trafilatura, 'extract', return_value=''):
+            unrelated = base.choose_best_extraction(html, 'https://other.example.com/story')
+        self.assertEqual(unrelated['word_count'], 0)
+
     def test_feed_accepts_only_matching_full_content(self):
         xml = f'<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><item><link>{URL}</link><title>{TITLE}</title><description>summary only</description><content:encoded><![CDATA[<p>{BODY}</p>]]></content:encoded></item></channel></rss>'.encode()
         self.assertIn('Paragraph 7', publisher_content(xml, 'application/rss+xml', URL)['text'])

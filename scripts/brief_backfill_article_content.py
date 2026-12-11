@@ -612,7 +612,12 @@ def trim_page_chrome(text: str) -> str:
 def choose_best_extraction(html: str, url: str = ""):
     candidates = list(recovery.embedded_bodies(html, url))
     soup = BeautifulSoup(html, "html.parser")
-    for node in soup.select(recovery.ARTICLE_SELECTORS):
+    selectors = recovery.ARTICLE_SELECTORS
+    # The French competition authority puts the full communiqué in this named
+    # Drupal field while its short notice uses a different body field.
+    if urlsplit(url).hostname in {"autoritedelaconcurrence.fr", "www.autoritedelaconcurrence.fr"} and "/press-release/" in urlsplit(url).path:
+        selectors += ", .field--name-field-texte"
+    for node in soup.select(selectors):
         # Skip broad containers of unrelated article cards.
         if len(node.select("article")) <= 1:
             candidates.append(("semantic_html", recovery.html_text(str(node))))
