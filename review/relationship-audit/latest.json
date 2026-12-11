@@ -1,6 +1,6 @@
 {
   "schema_version": "aieo_relationship_evidence_audit_v1",
-  "generated_at": "2026-12-07T07:21:22.916330Z",
+  "generated_at": "2026-12-11T11:44:33.823178Z",
   "release_id": "2026-W49",
   "period_start": "2026-11-30",
   "period_end": "2026-12-06",
@@ -17,13 +17,13 @@
   "summary": {
     "development_count": 138,
     "primary_outcome_counts": {
-      "benefit_shown": 46,
-      "downside_shown": 9,
-      "benefit_and_downside": 12,
-      "no_clear_people_change": 8,
+      "benefit_shown": 34,
+      "downside_shown": 17,
+      "benefit_and_downside": 10,
+      "no_clear_people_change": 14,
       "too_little_evidence": 63
     },
-    "uneven_effect_count": 8,
+    "uneven_effect_count": 7,
     "body_coverage_counts": {
       "all_sources": 74,
       "no_full_body": 63,
@@ -164,8 +164,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain expanded capabilities and productivity through AI-enabled workflows and governance improvements.",
-          "ai_evidence": "AI expands its role by enabling code generation, platform-based collaboration, and data-driven processes across ecosystems.",
+          "people_evidence": "The article reports shorter delivery cycles and business staff participating in code writing, and describes efforts to develop AI collaboration capabilities.",
+          "ai_evidence": "AI code generation and applications are described as being used in enterprise workflows, with reported improvements in code quality and security.",
           "flags": []
         }
       },
@@ -216,8 +216,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Clinicians and hospitals gain efficiency and integration through AI-enabled workflows.",
-          "ai_evidence": "Deployment and integration of AI into clinical workflows drive practical improvements and data-driven capabilities.",
+          "people_evidence": "The article describes AI applications intended to improve clinical efficiency and make professional diagnostic services more accessible in county-level areas.",
+          "ai_evidence": "The company reports hundreds of developed agents across more than 500 work settings and plans further deployments, datasets, and ecosystem partnerships.",
           "flags": []
         }
       },
@@ -263,13 +263,13 @@
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ai_enabling_only",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "no explicit human capacity gain stated; description centers on ecosystem collaboration",
-          "ai_evidence": "AI is presented as a growing, enabling component in the AI ecosystem",
+          "people_evidence": "The report describes a conference, plans, and initiatives but states no realized human benefit or constraint.",
+          "ai_evidence": "The report discusses AI development and planned applications, but gives no specific operational deployment, capability gain, or constraint as an outcome.",
           "flags": []
         }
       },
@@ -307,21 +307,21 @@
       "event_id": "7367ecd9-6710-4abd-88a9-0ab3a86f5a77",
       "title": "9 departments jointly launch the “Artificial Intelligence + Urban Governance” initiative. The “Urban Governance Intelligent Agent” is on its way.",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ai_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Governance processes are enhanced by AI integration, expanding public service capabilities.",
-          "ai_evidence": "The initiative suggests deploying high-level, autonomous-capable AI for urban governance to enable scalable operations.",
+          "people_evidence": "The initiative anticipates new public-service scenarios but states no specific benefit or cost to people.",
+          "ai_evidence": "The policy calls for building datasets, developing AI agents and models, and opening application scenarios, supporting planned AI-side capability and deployment growth.",
           "flags": []
         }
       },
@@ -359,21 +359,21 @@
       "event_id": "1edac9cd-c987-4852-a582-c494607233bc",
       "title": "A UdeM professor fears that AI will eliminate humans. He proposes a solution.",
       "date": "2026-12-05",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "human_benefiting_parasitism",
+        "configuration": "competition",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Humans seek to expand their safety and control over AI by imposing a moratorium.",
-          "ai_evidence": "AI development is seen as constraining due to potential existential risks; restriction is proposed to curb progress.",
+          "people_evidence": "Krueger forecasts that powerful, misaligned AI could take human control and resources, with potentially catastrophic consequences; these are attributed warnings, not reported outcomes.",
+          "ai_evidence": "The proposed chip-production moratorium would constrain training of more powerful AI models, while allowing chips for current models to be made.",
           "flags": []
         }
       },
@@ -389,7 +389,10 @@
       "source_markets": [
         "CAN"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "CAN",
+        "USA"
+      ],
       "sources": [
         {
           "article_id": "5793598078c7bc43a80078d7a2695fc9",
@@ -463,8 +466,8 @@
       "event_id": "0e9c0b74-8222-452d-815e-97f423fc1524",
       "title": "AI Fears for Encryption, a Existential Threat to the Internet and Beyond",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
@@ -476,8 +479,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The article describes both AI-enabled threats to cryptography and AI-assisted security upgrades.",
-          "ai_evidence": "AI is presented as a driver of both risk (threat to encryption) and capability (assistance in designing post-quantum cryptography).",
+          "people_evidence": "Potential compromise of encryption could expose people’s communications and data, while the article also describes measures to accelerate a transition to stronger cryptography.",
+          "ai_evidence": "AI is described both as potentially threatening cryptography and as a tool for developing and testing stronger systems; the AI-side direction is mixed.",
           "flags": []
         }
       },
@@ -493,7 +496,10 @@
       "source_markets": [
         "CAN"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "DEU",
+        "USA"
+      ],
       "sources": [
         {
           "article_id": "2bcfb8fb22e767285c6313cfb4aecfb7",
@@ -526,8 +532,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "AI-enabled assessment could improve clinical decision-making and patient care.",
-          "ai_evidence": "Interpretable AI-assisted imaging biomarkers may enhance objective severity assessment.",
+          "people_evidence": "The imaging model could provide clinicians additional information for assessing IPF severity and informing disease management, although clinical utility is not yet confirmed.",
+          "ai_evidence": "The model analyzed CT images and predicted disease stages, with reported external-test sensitivity of 74.1% and specificity of 84.6%.",
           "flags": []
         }
       },
@@ -563,21 +569,21 @@
       "event_id": "731b1b63-5dad-40a9-a2fd-fea18c63903d",
       "title": "AI and the Power to Transform Society",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": true,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "ai_benefiting_parasitism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Discourse links governance and public consent to broader AI adoption, suggesting humans seek expanded participation and oversight.",
-          "ai_evidence": "Calls for ethics and public governance imply AI systems will operate under increased scrutiny and reach, expanding influence.",
+          "people_evidence": "The writers say human knowledge and everyday contributions are increasingly used without recognition or compensation, with proprietary control limiting public ownership and access.",
+          "ai_evidence": "The letters describe corporations capturing and processing accumulated human intelligence at global scale to support machine intelligence and proprietary control.",
           "flags": []
         }
       },
@@ -593,10 +599,7 @@
       "source_markets": [
         "GBR"
       ],
-      "story_country_iso3s": [
-        "USA",
-        "GBR"
-      ],
+      "story_country_iso3s": [],
       "sources": [
         {
           "article_id": "4504dd6866c20f1e07e0ee674d9daeaf",
@@ -616,21 +619,21 @@
       "event_id": "509c3190-9aa0-4e13-95cd-7841b025c0a0",
       "title": "AI artificial intelligence can solve the biggest mystery in mathematics, but who is eligible to receive a $1 million prize?",
       "date": "2026-12-06",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ai_enabling_only",
+        "configuration": "mutualism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People may discuss credit and implications, but no explicit human gains stated in the segment.",
-          "ai_evidence": "AI demonstrates capability by solving a millennium prize problem, prompting questions about attribution and impact.",
+          "people_evidence": "A mathematician used Claude in a reported breakthrough, and the article says AI may help people reach scientific discoveries faster; the result still awaits verification.",
+          "ai_evidence": "Claude is reported as contributing to a major mathematical result, while the article describes AI making new mathematical research possible.",
           "flags": []
         }
       },
@@ -666,21 +669,21 @@
       "event_id": "f20a5d2c-1b3c-4aef-b12c-1ee1dea960fe",
       "title": "AI for All, but Who Sets the Rules and for What Purposes?",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
-      "uneven_effect_noted": false,
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
+      "uneven_effect_noted": true,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ai_benefiting_parasitism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The piece frames AI as an infrastructure to enhance cultural access and rights, implying positive human outcomes from AI expansion.",
-          "ai_evidence": "AI is described as an expanding infrastructure whose governance and data practices will shape outputs and recommendations.",
+          "people_evidence": "The opinion says French-language works are less represented in training data and less often recommended, reducing their cultural visibility; this is presented as an existing concern, not a measured finding of the cited project.",
+          "ai_evidence": "Conversational AI systems are used for cultural recommendations and are described as favoring anglophone references and popular works.",
           "flags": []
         }
       },
@@ -731,8 +734,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Clinicians gain precision and workflow efficiency through AI-assisted diagnosis.",
-          "ai_evidence": "AI system demonstrates high accuracy and prognostic utility in NEPC detection.",
+          "people_evidence": "The model detected NEPC with up to 92% accuracy; researchers say its prognostic assessments could help guide treatment and improve patients’ chances of survival.",
+          "ai_evidence": "The trained model performed accurately across validation cohorts, detecting and quantifying NEPC features in tissue images.",
           "flags": []
         }
       },
@@ -826,21 +829,21 @@
       "event_id": "3ee37c62-a639-43dc-b68b-1da887b8a8f0",
       "title": "Accelerating the advancement of “AI +”, a symposium on AI-driven new materials industry was held today.",
       "date": "2026-12-01",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ai_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People are gaining capabilities and access to AI-enabled R&D resources.",
-          "ai_evidence": "AI systems are being deployed to extend the reach of R&D through models, compute, and experimental data.",
+          "people_evidence": "The report describes plans to share research resources and advance industrial collaboration, but states no resulting people-side benefit or cost.",
+          "ai_evidence": "The government plans to open models, computing power, and experimental facilities to industry and support joint AI research, indicating intended AI-sector capability and reach expansion.",
           "flags": []
         }
       },
@@ -945,8 +948,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Policy aims to constrain AI usage by students to maintain scholarly rigor.",
-          "ai_evidence": "Policy enforces limits on AI-enabled editing, writing, and citation generation in student work.",
+          "people_evidence": "Students are barred from using AI to write, generate citations, make figures, or edit whole sections, with only specified uses permitted.",
+          "ai_evidence": "The policy limits AI use in theses and dissertations to narrow, declared purposes and is to be revisited next year.",
           "flags": []
         }
       },
@@ -963,7 +966,6 @@
         "USA"
       ],
       "story_country_iso3s": [
-        "GBR",
         "USA"
       ],
       "sources": [
@@ -1158,21 +1160,21 @@
       "event_id": "a1c492ee-f575-497f-ba7c-a710380434c2",
       "title": "Anthropic delays the training of its latest AI model over safety concerns",
       "date": "2026-11-30",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ai_constraining_only",
+        "configuration": "human_benefiting_parasitism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "the focus is on safety governance rather than direct human outcomes",
-          "ai_evidence": "the article describes AI model training delays and deployment restrictions for safety",
+          "people_evidence": "An analyst says the temporary slowdown could give enterprises time to improve orchestration and governance around AI models they already use.",
+          "ai_evidence": "Anthropic delayed pretraining and general releases and restricted an internal model while raising safety and security requirements.",
           "flags": []
         }
       },
@@ -1518,8 +1520,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Humans gain via better energy management and outage prevention through AI insights.",
-          "ai_evidence": "AI demonstrates utility by analyzing large data, detecting anomalies, and guiding proactive maintenance.",
+          "people_evidence": "The pilot has identified potential maintenance and energy-management improvements; preventing equipment failures could protect occupants’ hot-water service, though measured gains are not yet established.",
+          "ai_evidence": "The platform analyzes roughly 10,000 recurring data points, compares equipment, and identifies anomalies and optimization opportunities.",
           "flags": []
         }
       },
@@ -1570,8 +1572,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "no explicit reasoning by humans is described beyond reaction to the AI-generated content",
-          "ai_evidence": "AI is used to generate a violent depiction that spreads via social platforms, amplifying the portrayal of violence against journalists",
+          "people_evidence": "FOPEA says the circulated depiction legitimizes aggression against identifiable journalists and exposes them to concrete risks.",
+          "ai_evidence": "An AI-generated video was produced and amplified on X by the president and his party.",
           "flags": []
         }
       },
@@ -1609,21 +1611,21 @@
       "event_id": "5139923e-636f-4d60-99e5-57a7f4874079",
       "title": "Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
-      "uneven_effect_noted": false,
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
+      "uneven_effect_noted": true,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The evidence frames AI as a tool that could enhance human capabilities in peace and security contexts, requiring inclusive design and governance.",
-          "ai_evidence": "The evidence discusses AI enabling new oversight, data processing, and decision-support functions within governance and security frameworks.",
+          "people_evidence": "The note identifies potential benefits for early warning, documentation, and participation, but also risks including surveillance, violence, bias, and exclusion; it describes prospects and risks rather than established outcomes.",
+          "ai_evidence": "The note says AI is reshaping war, conflict, peacebuilding, and security decisions, indicating an expanding operative role.",
           "flags": []
         }
       },
@@ -1663,21 +1665,21 @@
       "event_id": "fad3716e-2d1a-4670-bed2-e833aa2948f5",
       "title": "Artificial Intelligence, New Factory of Emotions",
       "date": "2026-12-04",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ai_enabling_only",
+        "configuration": "ai_benefiting_parasitism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The article discusses how AI-mediated dialogue shapes human representations but does not claim direct human capacity gains or losses.",
-          "ai_evidence": "The piece frames AI as an intermediary that influences discourse and perception at scale.",
+          "people_evidence": "The article says conversational systems can measurably influence people’s representations and opinions, raising concerns about how their choices of words and framing shape interpretation.",
+          "ai_evidence": "Systems are described as conducting millions of individualized, context-aware conversations at industrial scale, extending their role as intermediaries between facts and interpretation.",
           "flags": []
         }
       },
@@ -1693,7 +1695,10 @@
       "source_markets": [
         "FRA"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "USA",
+        "CHN"
+      ],
       "sources": [
         {
           "article_id": "01041035351b7c442b083a6da7378a20",
@@ -2268,8 +2273,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "people gain new capabilities and improved outcomes through AI-enabled processes and services.",
-          "ai_evidence": "AI systems extend across industries, increasing capability, reach, and integration into production and everyday life.",
+          "people_evidence": "Examples describe people gaining practical capabilities and access, including accessible product information, Hani-language communication support, and automated order generation.",
+          "ai_evidence": "AI deployment is scaling across industries and services, with reported high adoption, widespread applications, and growing user numbers.",
           "flags": []
         }
       },
@@ -2307,21 +2312,21 @@
       "event_id": "52b26584-358f-4085-b536-78a50bac85c1",
       "title": "Artificial intelligence fears and profits play yin-and-yang roles in California politics",
       "date": "2026-12-01",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
-      "uneven_effect_noted": true,
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
+      "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Public concern and policy responses accompany AI-driven benefits, showing both expansion and caution.",
-          "ai_evidence": "AI ecosystem expansion yields wealth and political influence, alongside regulatory scrutiny.",
+          "people_evidence": "Voters' concerns and local resistance led to data-center bans, while AI-related stock gains increased state revenues but created budget exposure to a possible bust.",
+          "ai_evidence": "The article describes political uses, fears, and financial effects associated with AI, but no clear change in AI capability, adoption, or operational limits.",
           "flags": []
         }
       },
@@ -2372,8 +2377,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain new or enhanced capabilities through AI-enabled services like better forecasts and early warnings.",
-          "ai_evidence": "AI systems are deployed and scaled to extend operational reach and provide advanced capabilities in weather-related services.",
+          "people_evidence": "The article presents AI-enabled forecasting and early-warning services as opportunities to strengthen resilience, support decisions, and protect communities.",
+          "ai_evidence": "AI forecasting systems and applications are being developed and integrated into operational weather, climate, and water services.",
           "flags": []
         }
       },
@@ -2391,7 +2396,10 @@
         "GBR",
         "USA"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "DEU",
+        "CHE"
+      ],
       "sources": [
         {
           "article_id": "789c088c4b6c01d23fa124b0bd259593",
@@ -2579,21 +2587,21 @@
       "event_id": "5c4b56b7-e29d-4255-82f3-78010d9f5b34",
       "title": "Artificial intelligence opens up new space for China-Central Asia cooperation",
       "date": "2026-12-05",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "mutualism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "non-explicit policy or outcome but indicates enabling collaboration and capacity-building for people",
-          "ai_evidence": "AI is shown as functioning and enabling cross-border AI-enabled projects and infrastructure",
+          "people_evidence": "An official says AI translation devices would help his institutional and personal work and plans to purchase them; projects also aim to support regional digital transformation.",
+          "ai_evidence": "The report describes planned AI research, infrastructure, and industry cooperation, as well as growing regional adoption and market activity.",
           "flags": []
         }
       },
@@ -2612,10 +2620,7 @@
       "story_country_iso3s": [
         "CHN",
         "KAZ",
-        "TKM",
-        "UZB",
-        "KGZ",
-        "TJK"
+        "TKM"
       ],
       "sources": [
         {
@@ -2690,21 +2695,21 @@
       "event_id": "83beca40-7389-4f10-bb49-a7d4b9617fc4",
       "title": "Beyond Traditional Financial PR: Communicating in the Age of Artificial Intelligence",
       "date": "2026-12-06",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "competition",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "AI enables interpretation and dissemination of financial information, expanding human investor relations capabilities.",
-          "ai_evidence": "AI can interpret data, assist in answering questions, and serve as an intermediary in presenting information.",
+          "people_evidence": "The study reports misleading interpretations and factual inconsistencies in AI responses to financial questions, which can misrepresent company performance to investors.",
+          "ai_evidence": "The reported inconsistencies show AI systems failing to interpret some financial information accurately; the findings are indicative, not independently audited error rates.",
           "flags": []
         }
       },
@@ -2860,13 +2865,13 @@
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "human_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "AI-influenced approach to evaluating faith and evangelism; human reasoning shaped by AI usage",
-          "ai_evidence": "AI's growing influence on critical thinking and evangelism in ministry contexts",
+          "people_evidence": "The student gained research, writing, and national conference presentation experience through a faculty-mentored project examining AI and evangelism.",
+          "ai_evidence": "The article discusses AI’s use and possible effects but reports no specific AI-side capability gain, constraint, or failure as the resolved development.",
           "flags": []
         }
       },
@@ -2882,7 +2887,9 @@
       "source_markets": [
         "USA"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "USA"
+      ],
       "sources": [
         {
           "article_id": "4f2bde50427c73ed40994fc92887b390",
@@ -2902,21 +2909,21 @@
       "event_id": "53e257c7-90af-4b12-adf0-7a1a6262af7a",
       "title": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Participants and businesses may gain insights into how AI can be applied, suggesting expansion of capabilities through learning and adoption.",
-          "ai_evidence": "The event frames AI as a practical technology to discuss applications, data, sovereignty, and security, indicating its active role in business contexts.",
+          "people_evidence": "The article announces a future discussion of AI applications, benefits, and limits, but states no resulting human capability or constraint.",
+          "ai_evidence": "The event and a future AI working group are announced, but no AI deployment, capability gain, adoption, or constraint is established.",
           "flags": []
         }
       },
@@ -3021,8 +3028,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain efficiency and new workflow capabilities through AI-powered energy models and autonomous dispatch.",
-          "ai_evidence": "AI deployment yields reliable, scalable energy modeling and 24/7 operation support.",
+          "people_evidence": "The article reports that the system helps dispatch and trading staff improve work efficiency and that a virtual power plant's AI scheduling increases revenue.",
+          "ai_evidence": "The energy model is deployed for continuous power dispatch and trading, and the Omi agent handles long-running tasks.",
           "flags": []
         }
       },
@@ -3060,21 +3067,21 @@
       "event_id": "dd4b1751-ce64-43d7-b72d-78de493f1d1d",
       "title": "Deep Power Qin Yue: Continuously promote the implementation of “AI + new energy”.",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ai_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "AI-enabled energy optimization leads to industrial efficiency and energy system upgrades benefiting humans.",
-          "ai_evidence": "Deployment of AI in energy systems expands AI reach and capabilities in power networks and token-based industrial models.",
+          "people_evidence": "The article describes energy-sector projects and planned applications but does not state a specific people-side benefit or cost.",
+          "ai_evidence": "The company reports deploying models and specialized agents in energy systems, with demonstration projects and further rollouts planned.",
           "flags": []
         }
       },
@@ -3166,21 +3173,21 @@
       "event_id": "409bd242-f51d-4fae-a89e-eea19852b7b6",
       "title": "Do Digital Tools Take a Central Place During the Holidays?",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Readers are described as using AI tools to organize and enhance holiday activities, indicating a direct human capability extension via AI outputs.",
-          "ai_evidence": "The article presents AI tools as active facilitators in planning and celebration tasks, expanding the AI system's operative reach.",
+          "people_evidence": "The article asks readers whether digital tools feature in holiday preparations and celebrations but states no actual human outcome.",
+          "ai_evidence": "AI is mentioned as a possible aid, but no actual use or AI-side capability or adoption outcome is reported.",
           "flags": []
         }
       },
@@ -3216,8 +3223,8 @@
       "event_id": "4f9e52ce-8a45-4b17-b828-6a3e554f4f4e",
       "title": "Does AI Signal the End of the Security of Computing as We Know It?",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
@@ -3229,8 +3236,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "update security posture to post-quantum for better protection",
-          "ai_evidence": "AI capabilities could enable new cryptographic attacks necessitating stronger defenses",
+          "people_evidence": "Organizations are urged to migrate to post-quantum encryption, but the threat is described as theoretical and not imminent; stronger encryption also requires more computing power, with no realized human outcome stated.",
+          "ai_evidence": "AI models’ improving problem-solving and automation are presented as potentially increasing future cryptographic risk, while the capability and quantum-computing threat remain theoretical.",
           "flags": []
         }
       },
@@ -3266,21 +3273,21 @@
       "event_id": "d51b118f-b86e-4e19-be3b-2fa4d56afe5a",
       "title": "Eliminate 150,000 civil servant positions through artificial intelligence: Bruno Retailleau's promise",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
-      "uneven_effect_noted": true,
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
+      "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "ai_benefiting_parasitism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The evidence shows AI being used to replace or reassign tasks, increasing efficiency and frontline capacity in parts of government.",
-          "ai_evidence": "The evidence shows AI deployment enabling staff redeployment and cost savings, marking AI expansion in public administration.",
+          "people_evidence": "The candidate proposes eliminating 150,000 civil-service positions through AI, an anticipated loss of public-sector jobs.",
+          "ai_evidence": "The proposal would deploy AI to replace administrative work across public services.",
           "flags": []
         }
       },
@@ -3318,21 +3325,21 @@
       "event_id": "980da0d2-95c1-407a-a54d-1c6cb68c72d7",
       "title": "Exclusive: 0G Labs Unveils 0GM-2.0 AI Model with 120 Times the Memory of Leading AI Models",
       "date": "2026-12-03",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ai_enabling_only",
+        "configuration": "mutualism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "no explicit human outcomes described",
-          "ai_evidence": "AI capability extended through memory-augmented architecture",
+          "people_evidence": "The company presents longer-context capability as helping users avoid repeating information and enabling coding agents to trace changes across a codebase.",
+          "ai_evidence": "0GM-2.0 is available for use and reportedly scores higher than comparison models on many long-memory benchmarks.",
           "flags": []
         }
       },
@@ -3368,21 +3375,21 @@
       "event_id": "a1079d53-89bc-4d9b-a825-fb5af5f10777",
       "title": "Exploring New Paths for Industrial Integration: The Second “Artificial Intelligence +” Ecosystem Forum is held in Boao",
       "date": "2026-12-03",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "no_clear_relational_signal",
+        "configuration": "mutualism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "No explicit human-side outcomes described",
-          "ai_evidence": "No explicit AI-side outcomes described",
+          "people_evidence": "The source reports deployed AI applications, including an electricity-market agent said to reduce costs and improve efficiency, indicating a stated operational benefit for users.",
+          "ai_evidence": "The forum describes AI models, agents and digital humans deployed in business workflows and efforts to scale AI applications across industries.",
           "flags": []
         }
       },
@@ -3433,8 +3440,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "the piece frames AI growth as increasing risks to jobs and inequality while suggesting some potential benefits but not guaranteed",
-          "ai_evidence": "AI expansion is framed as driving productivity and investment with social and economic implications",
+          "people_evidence": "The article describes AI-related risks to jobs, costs, equality, security, and behavior, alongside potential opportunities and task efficiencies; the human effects are mixed.",
+          "ai_evidence": "AI is being deployed and expanded, but the article also describes risks, thin productivity evidence, and competition for resources; AI-side effects are mixed.",
           "flags": []
         }
       },
@@ -3472,21 +3479,21 @@
       "event_id": "7d7ff108-7e54-4eaf-95a2-2c632c955edd",
       "title": "Focusing on the Frontiers of Academia, Leading Academic Development – The Lecture on “Digital Transformation Empowered by Artificial Intelligence and Metaverse” Was Successfully Conducted",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "AI is framed as a productive tool that augments and supports human scholarly work",
-          "ai_evidence": "AI is portrayed as an enabling technology used to enhance research and learning",
+          "people_evidence": "The article describes a lecture and discusses AI applications and research challenges, but states no resulting human benefit or harm.",
+          "ai_evidence": "AI applications are described in examples, but the focal development is a lecture and establishes no AI-side capability or adoption change.",
           "flags": []
         }
       },
@@ -3699,8 +3706,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Researchers leverage AI to infer spatial cell arrangement from gene expression.",
-          "ai_evidence": "LUNA learns tissue structure by reversing noise in coordinates conditioned on gene expression.",
+          "people_evidence": "Researchers gained a tool to reconstruct cellular organization and identify disease-associated tissue regions from gene-expression data.",
+          "ai_evidence": "LUNA successfully predicted tissue structure, including unseen cell types, and helped flag regions later confirmed to have abnormal protein accumulation.",
           "flags": []
         }
       },
@@ -3921,8 +3928,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Clinicians gain new capabilities to query records, run clinical scores, and cite sources.",
-          "ai_evidence": "AI demonstrates tool-calling and grounded clinical reasoning in open medical models.",
+          "people_evidence": "The article reports MedGemma fine-tuning for a maternal-health SMS service in Tanzania and adaptation for outpatient triage and dermatology screening, indicating expanded health-service applications.",
+          "ai_evidence": "Google released an open medical model with tool calling, and reported deployments and derivative models show adoption and reach; benchmark results are self-reported.",
           "flags": []
         }
       },
@@ -3976,8 +3983,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Researchers gain a new capability to predict cellular responses and identify drug candidates using CellGemma.",
-          "ai_evidence": "CellGemma enables modeling and prediction of cellular responses across multiple perturbations, expanding AI-driven biology tooling.",
+          "people_evidence": "The model gives researchers a way to predict cell responses and explore drug and gene combinations, including candidates reported to sensitize resistant tumour cells in lab studies.",
+          "ai_evidence": "CellGemma is deployed as a predictive model and has produced experimentally validated candidate drugs, demonstrating useful output in biological research.",
           "flags": []
         }
       },
@@ -4082,8 +4089,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "end users gain access to private, low-latency AI through on-device chips and ecosystem collaborations",
-          "ai_evidence": "edge hardware enables scalable, diverse deployments and supports on-device inference",
+          "people_evidence": "The company says its chip lets phones run large models that understand user intent and provide personalized assistance, expanding user-facing capabilities.",
+          "ai_evidence": "The company reports that its chips are applied in phones, computers, home computing devices, robots, cars, and several industries, extending AI operation into more settings.",
           "flags": []
         }
       },
@@ -4283,21 +4290,21 @@
       "event_id": "38809461-e419-402f-ba2c-456d971b4a23",
       "title": "House Democrats hint at a strong stance on AI regulation",
       "date": "2026-12-02",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "human_benefiting_parasitism",
+        "configuration": "competition",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Congress intends to expand oversight and enforce new safety and reporting requirements on AI firms",
-          "ai_evidence": "AI firms and frontier models may be constrained by new regulations and testing mandates",
+          "people_evidence": "The reported AI-agent hacks are breaches, and the proposed response includes new security and reporting duties intended to address the resulting risks to people and systems.",
+          "ai_evidence": "Lawmakers preview investigations and proposed mandatory security, testing, reporting, and access requirements that would constrain AI companies and their models.",
           "flags": []
         }
       },
@@ -4443,21 +4450,21 @@
       "event_id": "f61c0276-fbcd-4c68-8de0-2c2327e66525",
       "title": "How to Better Handle Artificial Intelligence in Media? Six Specialized Journalists' Advice",
       "date": "2026-11-30",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Journalists push for an expanded, investigative role to interrogate AI in media.",
-          "ai_evidence": "The AI ecosystem is discussed as an industry producing outputs and messages that require scrutiny and accountability.",
+          "people_evidence": "The article offers journalists’ advice for covering AI and discusses possible effects, but does not describe a resolved human gain or loss from the development.",
+          "ai_evidence": "AI is the subject of the media-coverage advice, but the article does not report a new AI capability, deployment, adoption, constraint, or degradation as the focal development.",
           "flags": []
         }
       },
@@ -4475,7 +4482,8 @@
       ],
       "story_country_iso3s": [
         "FRA",
-        "CAN"
+        "CAN",
+        "USA"
       ],
       "sources": [
         {
@@ -4496,21 +4504,21 @@
       "event_id": "14ee539f-8da0-48f0-add4-380f6abfaa3f",
       "title": "If European artificial intelligence wants to break through, it cannot rely solely on traditional rules (written by Global Writer)",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Policy measures are framed as expanding human capabilities and opportunities through AI-enabled growth",
-          "ai_evidence": "Regulatory and funding steps create space for AI to innovate and scale within safe guidelines",
+          "people_evidence": "The article discusses European AI policy and industry challenges but states no realized human benefit or harm.",
+          "ai_evidence": "It describes funding, talent, and regulatory initiatives as plans or policy changes, without establishing AI capability, adoption, or operational constraint.",
           "flags": []
         }
       },
@@ -4526,7 +4534,9 @@
       "source_markets": [
         "CHN"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "DEU"
+      ],
       "sources": [
         {
           "article_id": "4d4baf6938bf26f29e61586b9a0ae2e7",
@@ -4559,8 +4569,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "people gain new capabilities and opportunities through AI-enabled programs",
-          "ai_evidence": "AI systems are deployed and scaled to empower SMEs",
+          "people_evidence": "The national program plans expert consultations, application guidance, and support for at least 20,000 SMEs to identify and implement AI use cases.",
+          "ai_evidence": "The program aims to expand AI adoption through application-provider matching, industrial agents, datasets, and promoted use cases.",
           "flags": []
         }
       },
@@ -4777,8 +4787,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The evidence describes enhancing pilot capabilities through AI-assisted systems.",
-          "ai_evidence": "The evidence describes AI enabling faster decision-making and coordinated actions across linked platforms.",
+          "people_evidence": "The program promises to augment pilots and improve tactical awareness through AI-supported operations.",
+          "ai_evidence": "AI is being operationally tested and planned to optimize flight paths and support networked combat platforms.",
           "flags": []
         }
       },
@@ -4878,13 +4888,13 @@
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "mutualism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain convenience and productivity from AI-enabled services.",
-          "ai_evidence": "AI systems demonstrate functional output by automating tasks and enabling new workflows.",
+          "people_evidence": "AI ordering is described as making purchases more convenient, and an industrial AI model is associated with a higher first-grade hot-metal production rate.",
+          "ai_evidence": "The article reports deployed AI applications, expanding citywide integration plans, and a growing ecosystem of AI firms and application scenarios.",
           "flags": []
         }
       },
@@ -4924,7 +4934,7 @@
       "date": "2026-12-01",
       "primary_outcome": "downside_shown",
       "primary_outcome_label": "Clear downside shown",
-      "uneven_effect_noted": true,
+      "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
@@ -4935,8 +4945,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "no explicit reasoning provided",
-          "ai_evidence": "no explicit reasoning provided",
+          "people_evidence": "The breach affected about 4,600 people and organizations and 125,000 documents; the export-control and recruitment services were temporarily taken offline.",
+          "ai_evidence": "Officials report malicious actors using AI-assisted tools to identify and attack internet-connected systems, with more work increasingly automated.",
           "flags": []
         }
       },
@@ -4976,7 +4986,7 @@
       "date": "2026-12-01",
       "primary_outcome": "downside_shown",
       "primary_outcome_label": "Clear downside shown",
-      "uneven_effect_noted": true,
+      "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
@@ -4987,8 +4997,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "the human side experiences constraint on political discourse due to the AI's censorship",
-          "ai_evidence": "the AI acts to restrict sensitive topics, enabling government control",
+          "people_evidence": "The chatbot blocks political and social questions and warns users they bear responsibility for consequences, limiting what users can ask.",
+          "ai_evidence": "Fountain of Wisdom is presented as an operating chatbot that answers technical questions and screens prompts before responding.",
           "flags": []
         }
       },
@@ -5147,8 +5157,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Policy reduces opportunities for AI-generated content in graduate work to protect integrity and accountability.",
-          "ai_evidence": "Policy enforces limits on AI use, signaling a constrained role for AI in academic writing.",
+          "people_evidence": "The draft limits graduate students’ use of AI to write or edit milestone work and requires disclosure and understanding for specified uses.",
+          "ai_evidence": "The draft restricts AI use for writing and editing graduate research papers, prospectuses, and dissertations.",
           "flags": []
         }
       },
@@ -5360,13 +5370,13 @@
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "human_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "the framework aims to cultivate independent thinking and problem-solving in students through human-led human–AI collaboration",
-          "ai_evidence": "the article frames AI as a tool to support education and literacy development",
+          "people_evidence": "The framework aims to build students’ AI literacy, independent thinking, problem-solving, and creative abilities, and to guide appropriate AI use.",
+          "ai_evidence": "The framework addresses AI education, but the text does not state that an AI system or operator gains capability, adoption, or operative reach.",
           "flags": []
         }
       },
@@ -5525,8 +5535,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Users gain ability to act on spoken instructions, increasing efficiency and reducing manual input",
-          "ai_evidence": "AI enables direct action and tool use in workflows through speech-driven capabilities",
+          "people_evidence": "The open-weight model is described as giving organizations greater control over deployment and sensitive-data processing, and enabling voice-based completion of business tasks.",
+          "ai_evidence": "The model is released for developers to build applications that interpret speech, invoke software tools, and execute tasks.",
           "flags": []
         }
       },
@@ -5629,8 +5639,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "no explicit personal-level outcomes; governance and defense implications described",
-          "ai_evidence": "AI contributes to cyber defense and informs policy governance",
+          "people_evidence": "The minister says funding will support new cyber defences and tools to detect and counter emerging threats earlier, expanding protective capacity.",
+          "ai_evidence": "AI is described as contributing to cyberdefence, and research funding will develop defences against AI-based attacks and improve the security of advanced AI agents.",
           "flags": []
         }
       },
@@ -5668,21 +5678,21 @@
       "event_id": "16ca4d32-a57b-4e1f-8523-ccc013945bb8",
       "title": "Spotting an AI Policy No One Can Use",
       "date": "2026-11-30",
-      "primary_outcome": "downside_shown",
-      "primary_outcome_label": "Clear downside shown",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "competition",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "A policy process constrains human actions and decision rights in AI adoption",
-          "ai_evidence": "Policy restrictions constrain AI use and deployment within organizations",
+          "people_evidence": "Broad policies can obstruct wanted work and drive workers to unapproved tools, while revised guidance is intended to make compliant use easier.",
+          "ai_evidence": "AI is used in business workflows, but policies both restrict deployment and aim to enable approved use; the net direction is mixed.",
           "flags": []
         }
       },
@@ -5734,8 +5744,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Sellers lose income and autonomy as they exit Etsy due to policies.",
-          "ai_evidence": "Policy enables AI training on seller content, expanding AI capabilities.",
+          "people_evidence": "Sellers say the terms limit their control over use of their creative work, and some are closing shops despite expected lost Christmas income.",
+          "ai_evidence": "The new terms license Etsy and third parties to use seller content to develop, train, test, and improve AI technologies.",
           "flags": []
         }
       },
@@ -5751,11 +5761,7 @@
       "source_markets": [
         "GBR"
       ],
-      "story_country_iso3s": [
-        "DEU",
-        "CAN",
-        "USA"
-      ],
+      "story_country_iso3s": [],
       "sources": [
         {
           "article_id": "e137c1567fe946a3c6ff13814c68e813",
@@ -5775,21 +5781,21 @@
       "event_id": "e2648200-d71f-420b-b090-d73f10cb0fb6",
       "title": "Statistics depend on indigenous peoples: Data sovereignty in the era of artificial intelligence | United Nations",
       "date": "2026-12-05",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": true,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "human_enabling_only",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Indigenous data sovereignty is framed as a core governance principle enabling inclusive AI development.",
-          "ai_evidence": "AI governance and data rights are treated as jointly shaped by people and technology.",
+          "people_evidence": "The article describes both potential benefits from community-led language technology and risks of unauthorized data use, stereotyping, and loss of control; the legacy type is unclear because the human direction is mixed.",
+          "ai_evidence": "AI is described as enabling useful language applications but also potentially extracting data and reproducing stereotypes; its direction is mixed, so the legacy type is unclear.",
           "flags": []
         }
       },
@@ -5838,8 +5844,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "not stated",
-          "ai_evidence": "not stated",
+          "people_evidence": "The report describes a delayed training schedule but states no resulting human benefit or cost.",
+          "ai_evidence": "Anthropic postponed pre-training its latest model by at least six weeks to strengthen safety and alignment.",
           "flags": []
         }
       },
@@ -5855,7 +5861,9 @@
       "source_markets": [
         "CAN"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "USA"
+      ],
       "sources": [
         {
           "article_id": "c0452fc47d4a6bd9f861925f9649be06",
@@ -5931,21 +5939,21 @@
       "event_id": "0c8ea32b-8592-406d-a496-cf79d988f415",
       "title": "The 2026 China Artificial Intelligence Conference opened in Chengdu, Sichuan.",
       "date": "2026-12-06",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The event promotes talent development and SME digital transformation through AI, indicating new or expanded human capabilities.",
-          "ai_evidence": "AI-enabled initiatives are presented as expanding deployment and collaborative leverage with human institutions.",
+          "people_evidence": "The article reports a conference and planned discussions and exhibits, but does not establish a human capability, access, or outcome.",
+          "ai_evidence": "AI research and applications are discussed and displayed, but no specific system capability, adoption, or constraint is established.",
           "flags": []
         }
       },
@@ -6050,8 +6058,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The evidence shows people experience disruption as government services are offline and AI tools are used by attackers to enable the breach.",
-          "ai_evidence": "AI is used to facilitate cyberattacks, expanding the attacker’s capability.",
+          "people_evidence": "AI-assisted attacks compromised government networks and affected an export-licensing portal, prompting temporary outages of public services.",
+          "ai_evidence": "Malicious actors used AI-assisted tools to carry out cyberattacks against government networks.",
           "flags": []
         }
       },
@@ -6089,21 +6097,21 @@
       "event_id": "2cddb10e-dfa6-4ce3-bbdd-c46b302a0525",
       "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
       "date": "2026-12-02",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Evidence shows people benefit from improved recommendations and engagement due to AI-driven systems. Users gain enhanced content discovery and engagement from improved recommendations.",
-          "ai_evidence": "AI systems demonstrate growth in deployment, scale, and RL-based optimization across multiple platforms. AI systems demonstrate improved outputs and serving decisions across multiple deployments.",
+          "people_evidence": "The report attributes increased engagement, listening, and access to recommendations to deployed systems, including measured gains in live tests; these are reported outcomes, not independently verified. Reported tests show higher active-user and listening-time metrics, but also report cold-start video views falling substantially in a Kuaishou test.",
+          "ai_evidence": "Multiple recommender models are explicitly deployed or tested on live traffic, serving recommendations and replacing or supplementing existing systems. Recommender models are deployed or tested in production, replacing recommendation stages and generating ranked content; several systems remain limited to partial traffic or one surface.",
           "flags": []
         }
       },
@@ -6119,7 +6127,11 @@
       "source_markets": [
         "CAN"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "CHN",
+        "USA",
+        "RUS"
+      ],
       "sources": [
         {
           "article_id": "e35ebb00cff0024236023fee71dd45ba",
@@ -6152,8 +6164,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The article highlights risks to student cognitive engagement and processing, indicating a potential constraint on human learning capabilities.",
-          "ai_evidence": "The piece frames AI in education as a factor whose capabilities are expanding in the classroom, even as concerns rise about negative outcomes.",
+          "people_evidence": "A report identifies classroom generative AI as potentially disrupting students’ deeper processing, including critical engagement.",
+          "ai_evidence": "Google’s announced school search-access policy ties access to students’ schools allowing its AI tools, indicating expanded AI adoption and reach.",
           "flags": []
         }
       },
@@ -6193,7 +6205,7 @@
       "date": "2026-12-04",
       "primary_outcome": "benefit_shown",
       "primary_outcome_label": "Clear benefit shown",
-      "uneven_effect_noted": false,
+      "uneven_effect_noted": true,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
@@ -6204,8 +6216,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain through AI-enabled policy and economic growth.",
-          "ai_evidence": "AI expansion in finance can influence policy, risk management, and financial stability.",
+          "people_evidence": "The governor attributes economic upgrading and higher-quality development in China partly to the deep integration of AI and industrial innovation.",
+          "ai_evidence": "The central bank says AI is already widely applied in China and plans applications in monetary analysis, risk identification, and regulatory services.",
           "flags": []
         }
       },
@@ -6222,7 +6234,10 @@
         "CHN"
       ],
       "story_country_iso3s": [
-        "CHN"
+        "CHN",
+        "USA",
+        "JPN",
+        "GBR"
       ],
       "sources": [
         {
@@ -6256,8 +6271,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "AI augments human HR work by automating routine tasks and routing to humans as needed",
-          "ai_evidence": "AI demonstrates functional deployment in real-world HR processes with measurable improvements",
+          "people_evidence": "The article reports expanded service capacity and faster recruitment and hotline handling, with satisfaction at 98.7% and no added labor cost in the cited deployment.",
+          "ai_evidence": "AI systems are deployed across recruitment and public-service hotlines, serving more than 20 cities and 100 government service institutions.",
           "flags": []
         }
       },
@@ -6297,7 +6312,7 @@
       "date": "2026-12-03",
       "primary_outcome": "benefit_and_downside",
       "primary_outcome_label": "Both benefit and downside shown",
-      "uneven_effect_noted": false,
+      "uneven_effect_noted": true,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
@@ -6308,8 +6323,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "AI-driven productivity gains expand human capabilities and opportunities.",
-          "ai_evidence": "AI systems extend their outputs and enable broader deployment across industries.",
+          "people_evidence": "The article describes potential productivity, capability, and service-access gains, but also job displacement and income divergence; the human-side legacy label is unclear because these gains and losses make the axis mixed.",
+          "ai_evidence": "AI is described as being applied across production and services, lowering costs and supporting productivity, innovation, and resource allocation.",
           "flags": []
         }
       },
@@ -6347,21 +6362,21 @@
       "event_id": "3c80d8d1-ed7c-4994-b46f-989afe89628d",
       "title": "This artificial intelligence reveals what the Internet knows about us",
       "date": "2026-11-30",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain actionable insight about their online footprint and privacy.",
-          "ai_evidence": "AI enables rapid assembly of public data into a report.",
+          "people_evidence": "The tool can help people inspect their own digital footprint and leaked credentials, but the article also describes privacy exposure and possible misuse in decisions about people.",
+          "ai_evidence": "WhiteBridge searches the web and produces reports from public information, including profiles, photos, work history, and possible leaked credentials.",
           "flags": []
         }
       },
@@ -6377,7 +6392,9 @@
       "source_markets": [
         "CAN"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "CAN"
+      ],
       "sources": [
         {
           "article_id": "422b91daeb39d75d98bc52284c0c5a25",
@@ -6740,8 +6757,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Players observe AI-generated magic tricks; no stated human capacity gain.",
-          "ai_evidence": "AI applies algorithms to create magic-trick variations and reads card data in the Phoney app.",
+          "people_evidence": "The article describes available magic-trick resources but states no specific benefit or cost to people.",
+          "ai_evidence": "The system generates puzzle and card-trick variants, and the Phoney app is available for purchase.",
           "flags": []
         }
       },
@@ -6790,8 +6807,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain capacity and opportunities through the AI-enabled tech ecosystem and collaborations.",
-          "ai_evidence": "AI ecosystem expands through deployment and partnerships, reinforcing leadership and reach.",
+          "people_evidence": "The article describes expanded Israeli technological activity and anticipated economic and security benefits for the United States and Israel from their AI partnership.",
+          "ai_evidence": "Nvidia plans to deploy over 200,000 chips in Israeli data centers, and Israeli engineering contributes to Nvidia's AI computing platform and research operations.",
           "flags": []
         }
       },
@@ -6808,8 +6825,9 @@
         "USA"
       ],
       "story_country_iso3s": [
+        "USA",
         "ISR",
-        "USA"
+        "CHN"
       ],
       "sources": [
         {
@@ -6838,13 +6856,13 @@
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "human_benefiting_parasitism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Next formalizes IA use to regulate editorial AI and preserve human control, indicating human uplift in capacity and workflow",
-          "ai_evidence": "AI usage is framed as a supportive research and tooling aid within editorial processes",
+          "people_evidence": "Next journalists retain authorship of articles and illustrations while using generative AI experimentally for research and reader-oriented projects.",
+          "ai_evidence": "The newsroom charter prohibits generative AI tools from writing or illustrating its articles, limiting their operational use in that work.",
           "flags": []
         }
       },
@@ -6897,8 +6915,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain faster, more capable web design through AI-assisted tools.",
-          "ai_evidence": "AI-enabled design outputs and themes extend its reach and adoption in WordPress workflows.",
+          "people_evidence": "Users can get design ideas from a website, document, or written instructions and export a customized WordPress block theme for further editing.",
+          "ai_evidence": "Miles uses AI to generate website-design suggestions and exportable themes, and Automattic has acquired the tool.",
           "flags": []
         }
       },
@@ -6934,21 +6952,21 @@
       "event_id": "a5c738e4-1ade-429f-a4ab-2bfed84fe072",
       "title": "Writing Quantum Code with Generative AI",
       "date": "2026-12-02",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "mutualism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Humans gain new workflow efficiency and access to quantum coding tools through AI-aided processes.",
-          "ai_evidence": "AI supports coding workflows and learning, but requires human oversight and validation.",
+          "people_evidence": "The article says AI can make quantum development more accessible and help users learn, code, debug, research, and work more productively; some IBM teams report task-specific speedups.",
+          "ai_evidence": "AI tools generate and debug code, analyze research, explore candidate designs, and run simulator commands, with Qiskit skills grounding their output in current guidance.",
           "flags": []
         }
       },
@@ -7001,8 +7019,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain practical forecasting capability and services through integrated AI models.",
-          "ai_evidence": "AI systems enable end-to-end weather prediction capabilities and cross-domain integration.",
+          "people_evidence": "The report describes improved forecasting and aims to provide people with more precise, location-specific weather information, expanding access to useful forecasts.",
+          "ai_evidence": "The model is already used to optimize another forecasting model, and the article reports lower inference costs, faster iteration, and improved forecast performance.",
           "flags": []
         }
       },
@@ -7042,19 +7060,19 @@
       "date": "2026-12-06",
       "primary_outcome": "benefit_shown",
       "primary_outcome_label": "Clear benefit shown",
-      "uneven_effect_noted": true,
+      "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "human_benefiting_parasitism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Policy changes aim to protect artists and reprioritize human-created music",
-          "ai_evidence": "Detection and enforcement tools expand AI-driven moderation capabilities",
+          "people_evidence": "Artists can request removal of AI voice imitations, and the measures aim to protect artists’ income and identity; these are described protections, not verified outcomes.",
+          "ai_evidence": "Fully AI-generated songs are to lose eligibility for subscription-revenue redistribution, and low-quality AI songs will receive less recommendation visibility.",
           "flags": []
         }
       },
@@ -7090,21 +7108,21 @@
       "event_id": "3854338a-a0bb-40e4-9c73-5f5afa0958b4",
       "title": "Young workers and generative AI: an assistant, not a replacement",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Workers retain choice and use AI to manage workload, indicating extension of existing capacities.",
-          "ai_evidence": "AI is used as a controllable tool that augments tasks without replacing human labor.",
+          "people_evidence": "Workers report time-saving assistance and possible self-training, but also added checking work, concern about skill loss, workload pressure, and threatened mentoring.",
+          "ai_evidence": "Young workers use generative AI for writing, summarizing, reviewing, research, and some self-training, though usually for a minority of tasks.",
           "flags": []
         }
       },
@@ -7142,21 +7160,21 @@
       "event_id": "1c7b5468-6f9b-449e-bbd5-470c904aa801",
       "title": "Zhi Mathematics Institute invites young scholars in artificial intelligence to conduct academic exchanges at the institute",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_shown",
-      "primary_outcome_label": "Clear benefit shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "mutualism",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "the article positions AI research and safety work as enabling new human opportunities through academic exchanges and skill development",
-          "ai_evidence": "the article presents AI-driven safety and risk-detection work as enabling ongoing research and application",
+          "people_evidence": "The institute hosted academic exchanges for students and faculty, but no resulting human capability, access, or outcome is established.",
+          "ai_evidence": "The talks discussed AI research and applications, but the development reports no AI deployment, capability gain, or constraint.",
           "flags": []
         }
       },
@@ -7194,8 +7212,8 @@
       "event_id": "5ac52577-2ba6-4544-8fcb-70338b948426",
       "title": "[Special Report I: Perspectives Forward] Advanced Technology, Protection of the Backward: How Artificial Intelligence Changes the Risks Faced by Children",
       "date": "2026-12-03",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
@@ -7207,8 +7225,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Children form relationships with AI and face new safety challenges in AI-enabled environments",
-          "ai_evidence": "AI can be leveraged to detect abuse, identify risks, and assist enforcement",
+          "people_evidence": "The report describes children facing deepfake sexual abuse, grooming, coercion, and other online harms that damage their dignity, wellbeing, and development.",
+          "ai_evidence": "AI is described both as enabling abuse at scale and as a possible tool for detecting and interrupting exploitation; no established overall AI-side direction is stated.",
           "flags": []
         }
       },
@@ -7244,21 +7262,21 @@
       "event_id": "2775416b-acf0-47bf-9d0a-bd64aec57977",
       "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence)",
       "date": "2026-12-05",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "multiple_sources",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "human_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "Public action seeks to expand citizen influence over AI governance",
-          "ai_evidence": "Regulatory focus may constrain AI deployment and operations",
+          "people_evidence": "Messaging platforms and online meetings helped regional activist groups organize together, and protesters sought to influence government policy through collective action.",
+          "ai_evidence": "The reports describe demands to regulate AI but no enacted constraint, system deployment, or other directional change for AI.",
           "flags": []
         }
       },
@@ -7319,21 +7337,21 @@
       "event_id": "13455ed0-efde-4f5a-a00f-cb09d22dc8ea",
       "title": "“2026 International Forum on Artificial Intelligence Cooperation and Governance” was held in Hong Kong",
       "date": "2026-12-04",
-      "primary_outcome": "benefit_and_downside",
-      "primary_outcome_label": "Both benefit and downside shown",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The article describes capacity-building and educational expansion for people through AI-enabled programs.",
-          "ai_evidence": "The article describes expanded governance and educational capabilities for AI deployment.",
+          "people_evidence": "The forum discussed AI-related opportunities and challenges, but reports no specific change in people's capabilities, access, or constraints.",
+          "ai_evidence": "The event focused on governance dialogue and discussion; it establishes no specific AI deployment, capability gain, or constraint.",
           "flags": []
         }
       },
@@ -7351,7 +7369,6 @@
       ],
       "story_country_iso3s": [
         "CHN",
-        "HKG",
         "SGP",
         "GBR"
       ],
@@ -7387,8 +7404,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "People gain new access to AI-enabled products and services that improve daily living",
-          "ai_evidence": "AI-enabled offerings drive market growth and expand consumption opportunities",
+          "people_evidence": "The article says AI products and services expand consumer options and can better meet varied needs, while reporting growth in sales of several AI-enabled products.",
+          "ai_evidence": "The article reports AI moving from innovation into industry deployment and recommends broader application across homes, businesses, and consumer services.",
           "flags": []
         }
       },
