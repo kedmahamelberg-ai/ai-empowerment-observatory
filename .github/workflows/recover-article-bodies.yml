@@ -11,6 +11,9 @@ on:
   schedule:
     # Catch late-available bodies after Monday, then retry technical failures.
     - cron: '37 3 * * 2,3,5'
+    # A second opportunity when GitHub delays or drops the first schedule.
+    # The plan guard skips any second attempt in the same 16-hour window.
+    - cron: '17 10 * * 2,3,5'
 
 permissions:
   contents: write
@@ -30,6 +33,7 @@ jobs:
     timeout-minutes: 10
     outputs:
       release_id: ${{ steps.release.outputs.release_id }}
+      should_run: ${{ steps.due.outputs.should_run }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -37,6 +41,11 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Skip a duplicate scheduled recovery attempt
+        id: due
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/recovery_due_guard.py
       - name: Pin this repair to the published edition
         id: release
         env:
@@ -55,6 +64,7 @@ jobs:
 
   recover_bodies:
     needs: plan
+    if: needs.plan.outputs.should_run == 'true'
     uses: ./.github/workflows/enrich-new-brief-article-bodies.yml
     with:
       scope: release
