@@ -2,10 +2,10 @@
   "schema_version": "aieo_symbiosis_public_v2.0",
   "release_id": "2026-W49",
   "release_type": "weekly_relationship_lens",
-  "revision": 3,
+  "revision": 4,
   "period_start": "2026-11-30",
   "period_end": "2026-12-06",
-  "generated_at": "2026-12-11T11:44:33.649907Z",
+  "generated_at": "2026-12-11T12:03:49.733411Z",
   "codebook_version": "aieo_news_symbiosis_v0.1",
   "source_release_sha256": "370abf9989a0d47a132d89ed85633559203f4ee0735ab3fdc47b0992f6dcf623",
   "public_status": "current_evidence_reading",
@@ -68,15 +68,15 @@
       "human_constraining_only": 0,
       "ai_enabling_only": 4,
       "ai_constraining_only": 1,
-      "no_clear_relational_signal": 9,
+      "no_clear_relational_signal": 10,
       "ambiguous_relational_signal": 12,
-      "insufficient_evidence": 63
+      "insufficient_evidence": 62
     },
     "display_complete_configuration_count": 46,
     "display_partial_signal_count": 8,
-    "display_no_clear_relational_signal_count": 9,
+    "display_no_clear_relational_signal_count": 10,
     "display_ambiguous_relational_signal_count": 12,
-    "display_insufficient_evidence_count": 63,
+    "display_insufficient_evidence_count": 62,
     "display_core_four_distribution": {
       "mutualism": 0.608696,
       "ai_benefiting_parasitism": 0.217391,
@@ -85,30 +85,30 @@
     },
     "denominator_note": "The weekly display reports the source evidence available for the current release. A development is kept separate when the available source evidence is not enough to show a clear people outcome.",
     "human_direction_counts": {
-      "unclear": 63,
+      "unclear": 62,
       "enabling": 34,
-      "neutral": 14,
+      "neutral": 15,
       "constraining": 17,
       "mixed": 10
     },
     "ai_direction_counts": {
-      "unclear": 63,
+      "unclear": 62,
       "enabling": 47,
-      "neutral": 13,
+      "neutral": 14,
       "mixed": 6,
       "constraining": 9
     },
     "display_human_direction_counts": {
-      "unclear": 63,
+      "unclear": 62,
       "enabling": 34,
-      "neutral": 14,
+      "neutral": 15,
       "constraining": 17,
       "mixed": 10
     },
     "display_ai_direction_counts": {
-      "unclear": 63,
+      "unclear": 62,
       "enabling": 47,
-      "neutral": 13,
+      "neutral": 14,
       "mixed": 6,
       "constraining": 9
     }
@@ -140,12 +140,12 @@
     "explicit_multi_label_units": 138,
     "distribution_coded_units": 138,
     "body_coverage_counts": {
-      "complete_written_source": 75,
-      "incomplete_written_source": 63
+      "complete_written_source": 76,
+      "incomplete_written_source": 62
     },
     "not_clear_breakdown": {
-      "not_enough_evidence": 63,
-      "no_directional_people_change": 14
+      "not_enough_evidence": 62,
+      "no_directional_people_change": 15
     },
     "overlap_note": "A development may contain more than one signal, so these counts do not have to add up to the weekly total.",
     "relationship_patterns_assessed": 138
@@ -196,15 +196,15 @@
       "human_constraining_only": 0,
       "ai_enabling_only": 3,
       "ai_constraining_only": 1,
-      "no_clear_relational_signal": 5,
+      "no_clear_relational_signal": 6,
       "ambiguous_relational_signal": 20,
-      "insufficient_evidence": 66
+      "insufficient_evidence": 65
     },
     "display_complete_configuration_count": 44,
     "display_partial_signal_count": 8,
-    "display_no_clear_relational_signal_count": 5,
+    "display_no_clear_relational_signal_count": 6,
     "display_ambiguous_relational_signal_count": 20,
-    "display_insufficient_evidence_count": 66,
+    "display_insufficient_evidence_count": 65,
     "display_core_four_distribution": {
       "ai_benefiting_parasitism": 0.25,
       "competition": 0.045455,
@@ -10780,21 +10780,28 @@
     {
       "axes": {
         "ai": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "The summit discussed AI inputs and markets, but it did not report a concrete change in AI capability, adoption, reach, or limitation.",
+          "direction": "none"
         },
         "human": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "The article reports policy discussions about competition and access but states no resulting change in people's capabilities, access, or constraints.",
+          "direction": "none"
         },
         "evidence_scope": "written_source",
-        "evidence_types": [],
+        "evidence_types": [
+          "source_representation"
+        ],
         "policy_version": "source_representations_independent_axes_2026_09",
         "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": false,
-        "unresolved_reason": "complete_written_source_unavailable"
+        "evidence_complete": true,
+        "unresolved_reason": ""
       },
-      "relationship_evidence": {},
+      "relationship_evidence": {
+        "mutualism": "",
+        "competition": "",
+        "ai_benefiting_parasitism": "",
+        "human_benefiting_parasitism": ""
+      },
       "relationship_pattern_status": "assessed",
       "event_id": "a0eda6d9-fdc5-4128-82cb-492a2c74cc21",
       "event_title": "G7 French Presidency hosts Competition Summit regarding key inputs into Artificial Intelligence",
@@ -10812,47 +10819,57 @@
       ],
       "reviewed": false,
       "review_status": "pending",
-      "configuration": "insufficient_evidence",
-      "plain_label": "There is not enough source evidence to classify the relationship",
-      "human_experience_type": "unclear",
-      "ai_expressive_role": "unclear",
-      "human_direction": "unclear",
-      "ai_direction": "unclear",
-      "evidence_status": "insufficient",
-      "content_basis": "not_available",
+      "configuration": "no_clear_relational_signal",
+      "plain_label": "No clear human-AI relationship is described",
+      "human_experience_type": "neutral",
+      "ai_expressive_role": "neutral",
+      "human_direction": "neutral",
+      "ai_direction": "neutral",
+      "evidence_status": "sufficient",
+      "content_basis": "full_text",
       "evidence_basis_summary": {
         "input_policy": "full_article_body_required_v1",
         "source_count": 1,
-        "body_coverage": "no_full_body",
+        "body_coverage": "all_sources",
         "source_quality": {
           "b66369386a89e5f5bb55f510fca906c9": {
-            "flags": [
-              "no_usable_complete_body"
-            ],
-            "usable_complete_body": false
+            "flags": [],
+            "scope": "written_page",
+            "characters": 2769,
+            "body_sha256": "e2187f3fa18731c76b4d653af9876ca95750125406fc1d41bed465145d62ace3",
+            "quality_version": "stored_source_quality_v3",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
           }
         },
         "snippet_sources": 0,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "source_fingerprints": {
-          "b66369386a89e5f5bb55f510fca906c9": null
+          "b66369386a89e5f5bb55f510fca906c9": "e2187f3fa18731c76b4d653af9876ca95750125406fc1d41bed465145d62ace3"
         },
         "headline_only_sources": 0,
-        "not_available_sources": 1,
+        "not_available_sources": 0,
         "article_summary_sources": 0
       },
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
-        "source_reading_complete": false,
-        "people_evidence": "",
-        "ai_evidence": "",
-        "flags": [
-          "incomplete_written_source"
-        ]
+        "source_reading_complete": true,
+        "people_evidence": "The article reports policy discussions about competition and access but states no resulting change in people's capabilities, access, or constraints.",
+        "ai_evidence": "The summit discussed AI inputs and markets, but it did not report a concrete change in AI capability, adoption, reach, or limitation.",
+        "flags": []
       },
-      "story_country_iso3s": [],
-      "evidence_summary": "No full article body was available, so the source was not model-classified.",
-      "reasoning": "No full article body was available, so the source was not model-classified.",
+      "story_country_iso3s": [
+        "CAN",
+        "FRA",
+        "DEU",
+        "ITA",
+        "JPN",
+        "GBR",
+        "USA"
+      ],
+      "evidence_summary": "G7 delegates discussed competition issues surrounding AI inputs and downstream markets; no concrete human or AI outcome is reported.",
+      "reasoning": "G7 delegates discussed competition issues surrounding AI inputs and downstream markets; no concrete human or AI outcome is reported.",
       "relationship_patterns": {
         "mutualism": false,
         "ai_benefiting_parasitism": false,
@@ -10867,7 +10884,7 @@
         "not_clear_yet": true
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "",
+      "public_takeaway": "The article reports policy discussions about competition and access but states no resulting change in people's capabilities, access, or constraints.",
       "multi_label_available": true,
       "distribution_coded": true,
       "signal_provenance": "model_classification",
@@ -14958,26 +14975,26 @@
       "gain": 34,
       "loss": 17,
       "mixed": 10,
-      "none": 14,
-      "unresolved": 63
+      "none": 15,
+      "unresolved": 62
     },
     "ai": {
       "gain": 47,
       "loss": 9,
       "mixed": 6,
-      "none": 13,
-      "unresolved": 63
+      "none": 14,
+      "unresolved": 62
     },
-    "evidence_complete": 75,
+    "evidence_complete": 76,
     "counting_rule": "Each axis partitions the same records. Mixed is one category. The two axes are not added together."
   },
   "direction_policy_version": "source_representations_independent_axes_2026_09",
   "classification_scope": {
     "unit": "development",
     "total": 138,
-    "complete_written_sources": 75,
-    "incomplete_written_sources": 63,
+    "complete_written_sources": 76,
+    "incomplete_written_sources": 62,
     "legacy_configuration_note": "Legacy single-label fields are retained for compatibility; independent axis categories are authoritative under the current policy."
   },
-  "content_sha256": "9a0f5f2e5b563da85e43e3a20b633a111ababc6fd71ebe3857d51f6075381001"
+  "content_sha256": "f09da6e34fb02a62b127b9cbbe34f47c57c01169ec33eb2397691a707d1411fe"
 }

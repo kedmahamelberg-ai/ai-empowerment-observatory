@@ -1,6 +1,6 @@
 {
   "schema_version": "aieo_relationship_evidence_audit_v1",
-  "generated_at": "2026-12-11T11:44:33.823178Z",
+  "generated_at": "2026-12-11T12:03:49.973016Z",
   "release_id": "2026-W49",
   "period_start": "2026-11-30",
   "period_end": "2026-12-06",
@@ -20,21 +20,21 @@
       "benefit_shown": 34,
       "downside_shown": 17,
       "benefit_and_downside": 10,
-      "no_clear_people_change": 14,
-      "too_little_evidence": 63
+      "no_clear_people_change": 15,
+      "too_little_evidence": 62
     },
     "uneven_effect_count": 7,
     "body_coverage_counts": {
-      "all_sources": 74,
-      "no_full_body": 63,
+      "all_sources": 75,
+      "no_full_body": 62,
       "some_sources": 1
     },
     "reported_body_coverage_counts": {
-      "complete_written_source": 75,
-      "incomplete_written_source": 63
+      "complete_written_source": 76,
+      "incomplete_written_source": 62
     },
     "audit_flag_counts": {
-      "insufficient_evidence": 63
+      "insufficient_evidence": 62
     },
     "plain_language_note": "The five primary outcome counts add up to the weekly total. An uneven effect is a separate detail that can overlap with any outcome."
   },
@@ -3639,39 +3639,45 @@
       "event_id": "a0eda6d9-fdc5-4128-82cb-492a2c74cc21",
       "title": "G7 French Presidency hosts Competition Summit regarding key inputs into Artificial Intelligence",
       "date": "2026-12-04",
-      "primary_outcome": "too_little_evidence",
-      "primary_outcome_label": "Too little evidence",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
-        "content_basis": "not_available",
-        "evidence_status": "insufficient",
+        "content_basis": "full_text",
+        "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "insufficient_evidence",
+        "configuration": "no_clear_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
-          "source_reading_complete": false,
-          "people_evidence": "",
-          "ai_evidence": "",
-          "flags": [
-            "incomplete_written_source"
-          ]
+          "source_reading_complete": true,
+          "people_evidence": "The article reports policy discussions about competition and access but states no resulting change in people's capabilities, access, or constraints.",
+          "ai_evidence": "The summit discussed AI inputs and markets, but it did not report a concrete change in AI capability, adoption, reach, or limitation.",
+          "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article not available",
+        "label": "Full article used for every source",
         "source_count": 1,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "no_full_body"
+        "body_coverage": "all_sources"
       },
       "source_markets": [
         "GBR"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "CAN",
+        "FRA",
+        "DEU",
+        "ITA",
+        "JPN",
+        "GBR",
+        "USA"
+      ],
       "sources": [
         {
           "article_id": "b66369386a89e5f5bb55f510fca906c9",
@@ -3685,9 +3691,7 @@
           ]
         }
       ],
-      "audit_flags": [
-        "insufficient_evidence"
-      ]
+      "audit_flags": []
     },
     {
       "event_id": "bdfb7cf5-b818-4b1a-a7bc-67473d02a631",
