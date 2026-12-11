@@ -24,7 +24,10 @@ def prior_attempt(runs: list[dict], current_id: int) -> dict | None:
         raise ValueError("Current recovery run is missing from GitHub's run list")
     anchor = timestamp(current["created_at"])
     for run in runs:
-        if run.get("id") == current_id or run.get("event") not in {"schedule", "workflow_dispatch"}:
+        if (run.get("id") == current_id or
+                run.get("event") not in {"schedule", "workflow_dispatch"} or
+                run.get("conclusion") == "startup_failure"):
+            # No job began, so a later guarded opportunity is safe.
             continue
         created = timestamp(run["created_at"])
         if anchor - WINDOW <= created <= anchor:
@@ -49,13 +52,12 @@ def github_runs(repository: str, token: str) -> list[dict]:
 
 def main() -> int:
     should_run = True
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
-        prior = prior_attempt(github_runs(os.environ["GITHUB_REPOSITORY"],
-                                          os.environ["GITHUB_TOKEN"]),
-                              int(os.environ["GITHUB_RUN_ID"]))
-        should_run = prior is None
-        if prior is not None:
-            print(f"Recovery already attempted in the 16-hour window: run {prior['id']}.")
+    prior = prior_attempt(github_runs(os.environ["GITHUB_REPOSITORY"],
+                                      os.environ["GITHUB_TOKEN"]),
+                          int(os.environ["GITHUB_RUN_ID"]))
+    should_run = prior is None
+    if prior is not None:
+        print(f"Recovery already attempted in the 16-hour window: run {prior['id']}.")
     with open(os.environ["GITHUB_OUTPUT"], "a") as output:
         output.write(f"should_run={str(should_run).lower()}\n")
     print("Scheduled recovery may proceed." if should_run else "Skipping duplicate recovery.")
