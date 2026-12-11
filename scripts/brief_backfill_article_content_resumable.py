@@ -215,6 +215,16 @@ def target_scope(client, scope, release_id):
     article_ids, run_id = latest_collection_article_ids(client)
     return article_ids, f"collection:{run_id}"
 
+def narrow_article_scope(target_ids, article_id):
+    """Permit one reviewed source only when it belongs to the selected release."""
+    if not article_id:
+        return target_ids
+    if target_ids is None:
+        raise SystemExit("--article-id requires --scope=release")
+    if article_id not in target_ids:
+        raise SystemExit(f"Article {article_id} is absent from the selected release")
+    return {article_id}
+
 def article_rows(client, target_ids):
     if target_ids is None:
         yield from paged_rows(client, "articles", "*", page_size=100)
@@ -423,6 +433,7 @@ def main():
         help="Limit extraction to the newest collection, one weekly release, or all stored articles.",
     )
     parser.add_argument("--release-id", default="")
+    parser.add_argument("--article-id", default="", help="Exact source-reviewed article ID within the release")
     parser.add_argument("--report-output", default="")
     parser.add_argument("--session-id", default="")
     args = parser.parse_args()
@@ -430,6 +441,7 @@ def main():
     client = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"])
     workflow_run_id = os.environ.get("GITHUB_RUN_ID")
     target_ids, target_label = target_scope(client, args.scope, args.release_id)
+    target_ids = narrow_article_scope(target_ids, args.article_id)
     stored, latest_outcome, attempt_details = load_state(client, target_ids, details=True)
     stored_before = set(stored)
     rows = list(article_rows(client, target_ids))
