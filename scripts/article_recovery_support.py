@@ -209,7 +209,7 @@ def alternate_links(html, base):
     for node in soup.select("a[href]"):
         text = node.get_text(" ", strip=True)
         # Landing pages such as research.arizona.edu explicitly link the full story.
-        if re.match(r"^(?:read (?:more|the (?:full |original )?(?:article|story))|lire (?:la suite|l['’]article)|阅读全文|查看原文)", text, re.I):
+        if re.match(r"^(?:read (?:more|the (?:full |original )?(?:article|story)|the press release)|lire (?:la suite|l['’]article|le communiqu[eé](?: de presse)?)|阅读全文|查看原文)", text, re.I):
             out.append({"url": urljoin(base, node["href"]), "kind": "publisher_linked_full_story"})
     seen = {url_identity(base)}
     result = []

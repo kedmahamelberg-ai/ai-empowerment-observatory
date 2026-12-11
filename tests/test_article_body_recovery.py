@@ -165,6 +165,29 @@ class AcquisitionTests(unittest.TestCase):
         self.assertEqual(links[0]['kind'], 'publisher_linked_full_story')
         self.assertFalse(support.same_article(page(title='Contact the university admissions office'), links[0]['url'], URL, TITLE))
 
+    def test_linked_official_press_release_requires_matching_title(self):
+        listing = ('https://www.autoritedelaconcurrence.fr/en/article/'
+                   'g7-french-presidency-hosts-competition-summit-regarding-key-inputs-artificial-intelligence')
+        full = ('https://www.autoritedelaconcurrence.fr/en/press-release/'
+                'g7-french-presidency-hosts-competition-summit-regarding-key-inputs-artificial')
+        title = 'G7 French Presidency hosts Competition Summit regarding key inputs into Artificial Intelligence'
+        primary = {'outcome': 'too_little_extractable_text', 'final_url': listing,
+                   '_html': f'<h1>{title}</h1><a href="{full}">Read the press release</a>'}
+        linked = {'outcome': 'stored', 'final_url': full,
+                  '_html': page(title=title), 'body_text': BODY}
+        with patch.object(base, 'fetch_public_candidate', side_effect=[primary, linked]) as fetch:
+            result = base.fetch_and_extract(listing, title)
+        self.assertEqual(result['outcome'], 'stored')
+        self.assertTrue(result['recovered_from_alternate'])
+        self.assertEqual(fetch.call_args.kwargs['kind'], 'publisher_linked_full_story')
+        self.assertEqual(result['body_text'], BODY)
+        unrelated = {**linked, '_html': page(title='Unrelated competition decision')}
+        with patch.object(base, 'fetch_public_candidate', side_effect=[primary, unrelated]), patch.object(
+                base, 'render_fallback', return_value={'outcome': 'browser_timeout'}):
+            held = base.fetch_and_extract(listing, title)
+        self.assertNotEqual(held['outcome'], 'stored')
+        self.assertNotIn('body_text', held)
+
     def test_feed_accepts_only_matching_full_content(self):
         xml = f'<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><item><link>{URL}</link><title>{TITLE}</title><description>summary only</description><content:encoded><![CDATA[<p>{BODY}</p>]]></content:encoded></item></channel></rss>'.encode()
         self.assertIn('Paragraph 7', publisher_content(xml, 'application/rss+xml', URL)['text'])
