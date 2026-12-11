@@ -15,7 +15,6 @@ class RecoveryDueGuardTests(unittest.TestCase):
 
     def test_primary_or_manual_attempt_prevents_fallback(self):
         for event, status in (("schedule", "in_progress"),
-                              ("schedule", "startup_failure"),
                               ("workflow_dispatch", "completed")):
             with self.subTest(event=event, status=status):
                 prior = {
@@ -23,6 +22,13 @@ class RecoveryDueGuardTests(unittest.TestCase):
                     "created_at": "2026-12-11T03:37:00Z", "status": status,
                 }
                 self.assertEqual(prior_attempt([self.current, prior], 22), prior)
+
+    def test_startup_failure_without_jobs_allows_guarded_recovery(self):
+        failed = {
+            "id": 21, "event": "schedule", "status": "completed",
+            "conclusion": "startup_failure", "created_at": "2026-12-11T03:37:00Z",
+        }
+        self.assertIsNone(prior_attempt([self.current, failed], 22))
 
     def test_next_due_window_remains_eligible(self):
         old = {
