@@ -1,0 +1,76 @@
+name: Repair reviewed W49 French G7 source body
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/repair-reviewed-w49-g7-body.yml'
+
+permissions:
+  contents: write
+  actions: read
+  deployments: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: aieo-weekly-pipeline
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - id: check
+        name: Confirm reviewed source and published edition
+        run: |
+          python - <<'PY'
+          import json, os
+          release = json.load(open('data/releases/current.json', encoding='utf-8'))
+          expected_id = 'b66369386a89e5f5bb55f510fca906c9'
+          expected_url = 'https://www.autoritedelaconcurrence.fr/en/article/g7-french-presidency-hosts-competition-summit-regarding-key-inputs-artificial-intelligence'
+          if release.get('release_id') != '2026-W49':
+              raise SystemExit('Current edition moved; reviewed W49 repair requires a fresh publication plan.')
+          rows = [r for r in release.get('units', {}).get('coverage_articles', []) if r.get('article_id') == expected_id]
+          if len(rows) != 1 or rows[0].get('url') != expected_url:
+              raise SystemExit('Reviewed source identity no longer matches the saved release.')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
+              out.write('should_run=true\n')
+          print('One reviewed W49 article is eligible for source recovery.')
+          PY
+
+  recover_bodies:
+    needs: plan
+    if: needs.plan.outputs.should_run == 'true'
+    uses: ./.github/workflows/enrich-new-brief-article-bodies.yml
+    with:
+      scope: release
+      release_id: '2026-W49'
+      retry_mode: all
+      article_id: b66369386a89e5f5bb55f510fca906c9
+    secrets: inherit
+
+  refresh_readings:
+    needs: [plan, recover_bodies]
+    if: needs.recover_bodies.outputs.new_bodies_saved != '0' && needs.recover_bodies.outputs.new_bodies_saved != ''
+    uses: ./.github/workflows/classify-current-symbiosis.yml
+    with:
+      lens: both
+      replace: false
+      release_id: '2026-W49'
+    secrets: inherit
+
+  period_summaries:
+    needs: refresh_readings
+    uses: ./.github/workflows/build-period-summaries.yml
+    secrets: inherit
+
+  publish:
+    needs: period_summaries
+    uses: ./.github/workflows/publish-observatory-release.yml
+    secrets: inherit
