@@ -2,7 +2,6 @@ import sys
 import unittest
 import yaml
 from datetime import date, datetime
-from unittest.mock import patch
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from plan_weekly_collection import plan
@@ -27,10 +26,23 @@ class WeeklyCollectionPlan(unittest.TestCase):
             ('2026-10-25T23:17:00+00:00', '2026-W43'),
             ('2027-01-03T23:17:00+00:00', '2026-W53'),
         ):
-            with self.subTest(stamp=stamp), patch('release_common.datetime') as clock:
-                instant = datetime.fromisoformat(stamp)
-                clock.now.side_effect = lambda tz: instant.astimezone(tz)
-                self.assertEqual(plan()['release_id'], release_id)
+            with self.subTest(stamp=stamp):
+                self.assertEqual(plan(datetime.fromisoformat(stamp))['release_id'], release_id)
+
+    def test_sunday_1600_cutoff_in_both_seasons_and_iso_year(self):
+        for stamp, expected in (
+            ('2026-12-13T14:59:59+00:00', '2026-W49'),
+            ('2026-12-13T15:00:00+00:00', '2026-W50'),
+            ('2026-07-12T13:59:59+00:00', '2026-W27'),
+            ('2026-07-12T14:00:00+00:00', '2026-W28'),
+            ('2026-03-29T14:00:00+00:00', '2026-W13'),
+            ('2026-10-25T15:00:00+00:00', '2026-W43'),
+            ('2027-01-03T15:00:00+00:00', '2026-W53'),
+            ('2026-12-13T23:59:59+01:00', '2026-W50'),
+            ('2026-12-14T00:00:00+01:00', '2026-W50'),
+        ):
+            with self.subTest(stamp=stamp):
+                self.assertEqual(plan(datetime.fromisoformat(stamp))['release_id'], expected)
 
     def test_publication_dates_keep_buffer_articles_outside_week(self):
         period=previous_complete_week(date(2026,9,7))
@@ -45,3 +57,13 @@ class WeeklyCollectionPlan(unittest.TestCase):
         for name in ('relationship-release-boundary', 'classify-relationships', 'relationship-signal'):
             self.assertIn('plan', jobs[name]['needs'])
             self.assertEqual(jobs[name]['with']['release_id'], '${{ needs.plan.outputs.release_id }}')
+
+    def test_schedule_and_recovery_use_amsterdam_sunday_afternoon(self):
+        root = Path(__file__).resolve().parents[1]
+        # BaseLoader preserves the GitHub YAML key "on" as a string.
+        pipeline = yaml.load((root / '.github/workflows/weekly-observatory.yml').read_text(), Loader=yaml.BaseLoader)
+        self.assertEqual(pipeline['on']['schedule'], [{'cron': '0 16 * * 0', 'timezone': 'Europe/Amsterdam'}])
+        watchdog = yaml.load((root / '.github/workflows/ensure-weekly-observatory.yml').read_text(), Loader=yaml.BaseLoader)
+        schedules = watchdog['on']['schedule']
+        self.assertEqual(schedules[0], {'cron': '17,47 16 * * 0', 'timezone': 'Europe/Amsterdam'})
+        self.assertTrue(all(entry['timezone'] == 'Europe/Amsterdam' for entry in schedules))

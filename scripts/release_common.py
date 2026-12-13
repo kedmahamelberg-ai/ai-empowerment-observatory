@@ -177,6 +177,25 @@ def previous_complete_week(as_of: date | None = None) -> Period:
     return Period(start=end - timedelta(days=6), end=end)
 
 
+def collection_week(as_of: date | datetime | None = None) -> Period:
+    """Select this week from Sunday 16:00 Amsterdam, otherwise last week.
+
+    Sunday's collection captures the articles available at collection time;
+    it does not assert that the remaining Sunday hours have been observed.
+    Date-only historical requests retain midnight semantics.
+    """
+    instant = as_of if as_of is not None else datetime.now(AMSTERDAM)
+    if isinstance(instant, date) and not isinstance(instant, datetime):
+        instant = datetime.combine(instant, time.min, tzinfo=AMSTERDAM)
+    elif instant.tzinfo is None:
+        instant = instant.replace(tzinfo=AMSTERDAM)
+    local = instant.astimezone(AMSTERDAM)
+    current = local.date()
+    if current.weekday() == 6 and local.hour >= 16:
+        return Period(start=current - timedelta(days=6), end=current)
+    return previous_complete_week(current)
+
+
 def calendar_month(month_text: str, *, launch_start: date | None = None) -> Period:
     match = re.fullmatch(r"(\d{4})-(\d{2})", month_text.strip())
     if not match:

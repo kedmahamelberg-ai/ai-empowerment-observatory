@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from release_common import iso_week_id, previous_complete_week
+from release_common import iso_week_id, collection_week
 
 ROOT = Path(__file__).resolve().parents[1]
 ACTIVE = {'queued', 'in_progress', 'waiting', 'requested', 'pending', 'action_required'}
@@ -49,7 +49,7 @@ def deployed_release_id() -> str:
 
 
 def main() -> int:
-    target_id = iso_week_id(previous_complete_week())
+    target_id = iso_week_id(collection_week())
     current_path = ROOT / 'data/releases/current.json'
     current_id = json.loads(current_path.read_text()).get('release_id', '') if current_path.exists() else ''
     published_id = deployed_release_id()

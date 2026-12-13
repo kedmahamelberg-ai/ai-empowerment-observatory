@@ -9,11 +9,11 @@ on:
       - '.github/workflows/weekly-observatory.yml'
       - '.github/workflows/ensure-weekly-observatory.yml'
   schedule:
-    # UTC fallbacks cover 00:32 and 00:47 Monday in both Dutch seasons.
-    # Early Sunday checks in winter are harmless: the planner still targets
-    # only the most recently completed Amsterdam week.
-    - cron: '32,47 22,23 * * 0'
-    - cron: '32,47 0 * * 1'
+    # Recover missed Sunday starts using the same Amsterdam cutoff as the planner.
+    - cron: '17,47 16 * * 0'
+      timezone: Europe/Amsterdam
+    - cron: '17 18,21 * * 0'
+      timezone: Europe/Amsterdam
     # Later checks recover stalled publication and rate-limit interruptions.
     - cron: '17 2,7,10 * * 1'
       timezone: Europe/Amsterdam

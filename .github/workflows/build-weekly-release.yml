@@ -26,11 +26,11 @@ on:
   workflow_dispatch:
     inputs:
       period_start:
-        description: "Optional period start (YYYY-MM-DD). Leave both dates blank for the previous complete Monday-Sunday week."
+        description: "Optional period start (YYYY-MM-DD). Leave both dates blank for the collection week (advances Sunday at 16:00 Amsterdam)."
         required: false
         type: string
       period_end:
-        description: "Optional period end (YYYY-MM-DD). Leave both dates blank for the previous complete Monday-Sunday week."
+        description: "Optional period end (YYYY-MM-DD). Leave both dates blank for the collection week (advances Sunday at 16:00 Amsterdam)."
         required: false
         type: string
       replace:
