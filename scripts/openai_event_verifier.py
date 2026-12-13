@@ -180,10 +180,12 @@ def verify(article, evidence, *, event_title=""):
     return result
 
 
-def assignment_policy(verdict, *, similarity, competing, story_match=False):
+def assignment_policy(verdict, *, similarity, competing, story_match=False, historical=False):
     """No legacy classifier thresholds or self-reported LLM confidence."""
     relationship = verdict["relationship"]
     if relationship == "same_event":
+        if historical:
+            return "review", ["cross-week event identity requires historical source review before merging"]
         if not competing and similarity >= 0.70:
             return "auto_merge", []
         return "review", ["same-event evidence requires review because candidates compete or retrieval support is weak"]

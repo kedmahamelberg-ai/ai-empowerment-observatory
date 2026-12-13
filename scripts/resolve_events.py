@@ -1118,6 +1118,16 @@ def main() -> int:
             proposed_decision, review_reasons = event_verifier.assignment_policy(
                 verdict, similarity=top_similarity, competing=competing,
                 story_match=story_match,
+                # Historical identity already has a human-gated reconciliation
+                # stage. Headline-only retrieval must not bypass that boundary
+                # and replace a prior edition's event with a later occurrence.
+                historical=any(
+                    ev.date.isocalendar()[:2] != article.date.isocalendar()[:2]
+                    for ev in evidence
+                    if any(pair.get("evidence_id") == ev.article_id and
+                           pair.get("relationship") == "same_event"
+                           for pair in verdict.get("pairs", []))
+                ),
             )
             auto_merge = proposed_decision == "auto_merge"
 
