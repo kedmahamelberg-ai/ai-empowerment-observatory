@@ -6,9 +6,9 @@
   "period_start": "2026-01-01",
   "period_end": "2026-12-31",
   "observed_week_start": "2026-08-10",
-  "observed_week_end": "2026-12-06",
-  "generated_at": "2026-12-07T01:02:40.031200Z",
-  "revision": 20,
+  "observed_week_end": "2026-12-13",
+  "generated_at": "2026-12-13T16:31:15.572944Z",
+  "revision": 21,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
@@ -26,7 +26,8 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
   ],
   "weekly_revisions": {
     "2026-W33": 20,
@@ -45,65 +46,66 @@
     "2026-W46": 5,
     "2026-W47": 4,
     "2026-W48": 3,
-    "2026-W49": 1
+    "2026-W49": 2,
+    "2026-W50": 1
   },
   "reality": {
-    "distinct_event_records": 2248,
-    "new_developments": 2195,
-    "first_time_event_records": 2194,
+    "distinct_event_records": 2386,
+    "new_developments": 2333,
+    "first_time_event_records": 2332,
     "follow_on_developments": 1,
     "active_story_families": 1
   },
   "attention": {
-    "published_coverage_articles": 2355,
-    "coverage_episode_count": 2376,
-    "recurring_event_appearances": 26,
+    "published_coverage_articles": 2500,
+    "coverage_episode_count": 2521,
+    "recurring_event_appearances": 27,
     "resurfaced_event_appearances": 0,
-    "same_event_new_coverage_articles": 2,
-    "rediscovered_article_records": 506,
-    "unique_publications": 1053,
-    "unique_domains": 998
+    "same_event_new_coverage_articles": 3,
+    "rediscovered_article_records": 512,
+    "unique_publications": 1105,
+    "unique_domains": 1047
   },
   "replication_delay": {
-    "observed_recurrence_count": 2,
+    "observed_recurrence_count": 3,
     "median_days": 6.92,
     "p75_days": 6.92,
     "p90_days": 6.92
   },
   "article_rediscovery_delay": {
-    "observed_rediscovery_count": 356,
+    "observed_rediscovery_count": 362,
     "median_days": 0.0,
     "p75_days": 0.0,
     "p90_days": 7.0
   },
   "distributions": {
     "topics": {
-      "other": 1120,
-      "government_regulation": 333,
-      "infrastructure_investment": 189,
-      "education_research": 188,
-      "creativity_ip": 102,
-      "healthcare": 85,
-      "work_employment": 78,
-      "privacy_security": 68,
-      "business_productivity": 55,
-      "consumer_services": 30
+      "other": 1184,
+      "government_regulation": 350,
+      "education_research": 206,
+      "infrastructure_investment": 196,
+      "creativity_ip": 105,
+      "healthcare": 93,
+      "work_employment": 86,
+      "privacy_security": 70,
+      "business_productivity": 64,
+      "consumer_services": 32
     },
     "empowerment_status": {
-      "non_empowerment": 1380,
-      "expanding": 441,
-      "mixed": 207,
-      "unclear": 179,
-      "contracting": 41
+      "non_empowerment": 1459,
+      "expanding": 465,
+      "mixed": 238,
+      "unclear": 180,
+      "contracting": 44
     }
   },
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
-    "considered_through": "2026-12-07T00:19:18.868257+00:00",
+    "considered_through": "2026-12-13T15:38:48.03925+00:00",
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-12-07T00:36:50.302725+00:00",
+    "current_through": "2026-12-13T16:01:06.84319+00:00",
     "weekly_revisions_included": {
       "2026-W33": 20,
       "2026-W34": 18,
@@ -121,11 +123,12 @@
       "2026-W46": 5,
       "2026-W47": 4,
       "2026-W48": 3,
-      "2026-W49": 1
+      "2026-W49": 2,
+      "2026-W50": 1
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
-  "story": "AIEO observed 2355 newly published AI-news articles. They represented 2195 new developments and 26 appearances of developments already in memory.",
+  "story": "AIEO observed 2500 newly published AI-news articles. They represented 2333 new developments and 27 appearances of developments already in memory.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
   "revision_reason": "A newly completed weekly release was added to this period.",
   "revision_history": [
@@ -445,8 +448,33 @@
         "2026-W48": 3,
         "2026-W49": 1
       }
+    },
+    {
+      "revision": 21,
+      "changed_at": "2026-12-13T16:31:15.572944Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 20,
+        "2026-W34": 18,
+        "2026-W35": 19,
+        "2026-W36": 15,
+        "2026-W37": 14,
+        "2026-W38": 13,
+        "2026-W39": 12,
+        "2026-W40": 12,
+        "2026-W41": 10,
+        "2026-W42": 9,
+        "2026-W43": 8,
+        "2026-W44": 7,
+        "2026-W45": 6,
+        "2026-W46": 5,
+        "2026-W47": 4,
+        "2026-W48": 3,
+        "2026-W49": 2,
+        "2026-W50": 1
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/annual/archive/2026/revision-19.json",
-  "content_sha256": "4659fa4430cbfaf9177730ec04dc2da3b7da3e5daec13d0367e19f4c050be03c"
+  "previous_revision_path": "/data/releases/annual/archive/2026/revision-20.json",
+  "content_sha256": "b0610b88ee3b9b5c4b9298ae03a40b28b69ea020a00af4956f685dc14a9f1bf7"
 }
