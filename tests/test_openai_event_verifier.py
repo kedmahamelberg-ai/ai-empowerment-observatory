@@ -91,6 +91,17 @@ class EventVerifierTests(unittest.TestCase):
         ):
             self.assertEqual(verifier.assignment_policy({"relationship": label}, similarity=similarity, competing=competing)[0], expected)
 
+    def test_cross_week_identity_cannot_bypass_historical_review(self):
+        # W49's Dec 2 university forum and W50's Dec 10 UNDP/WAIC meeting
+        # shared generic Hong Kong AI-governance headlines. Two model votes
+        # and a high retrieval score did not establish the same occurrence.
+        decision, reasons = verifier.assignment_policy(
+            {"relationship": "same_event"}, similarity=.99,
+            competing=False, story_match=True, historical=True)
+        self.assertEqual(decision, 'review')
+        self.assertIn('historical source review', reasons[0])
+
+
     def test_second_check_vetoes_a_merge_and_records_total_cost(self):
         def reply(*args, **kwargs):
             response = self.scripted_reply(*args, **kwargs)
