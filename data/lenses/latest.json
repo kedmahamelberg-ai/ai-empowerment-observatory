@@ -1,17 +1,17 @@
 {
   "meta": {
-    "stage": "7C.5a_full_body_required",
+    "stage": "7C.6_validated_whole_sources",
     "provisional": true,
-    "classification_run_id": "6a829209-b944-48c8-ad1b-f5fe8604fcf2",
-    "run_key": "dual_lens_20261207T003745Z",
-    "confidence_calibrated": false,
-    "residual_normalized_count": 70,
-    "confidence_note": "Model self-confidence is excluded from index weighting and quality-review selection.",
+    "classification_run_id": "92ef1373-4237-4f06-b9ac-601426002bf0",
+    "run_key": "dual_lens_20261213T160233Z",
+    "collection_run_key": "run_20261213T151025Z",
+    "codebook": "observatory_dual_lens_v1.1",
     "method": {
       "coverage_lens": "one weight per observed AI-relevant article",
       "event_lens": "one weight per unique active AI event",
       "empowerment_index": "mean deterministic unit score x 100",
       "directional_amplification_gap": "Coverage Empowerment Index - Event Empowerment Index",
+      "country_rule": "primary event country only in pilot country aggregation; global/multi-country metadata is retained separately",
       "country_signal_min_n": 3
     }
   },
@@ -20,37 +20,37 @@
       "lens": "coverage",
       "scope": "global",
       "country_iso3": null,
-      "unit_count_total": 148,
-      "unit_count_ai_relevant": 147,
-      "unit_count_scored": 76,
-      "review_required_count": 72,
-      "empowerment_index": 34.2105,
-      "mean_confidence": null,
+      "unit_count_total": 152,
+      "unit_count_ai_relevant": 152,
+      "unit_count_scored": 85,
+      "review_required_count": 68,
+      "empowerment_index": 18.8235,
+      "mean_confidence": 0.4832,
       "status_distribution": {
-        "expanding": 0.2721,
-        "contracting": 0.0204,
-        "mixed": 0.0476,
-        "non_empowerment": 0.1769,
-        "unclear": 0.483
+        "expanding": 0.1908,
+        "contracting": 0.0197,
+        "mixed": 0.2368,
+        "non_empowerment": 0.1118,
+        "unclear": 0.4408
       },
       "narrative_distribution": {
-        "opportunity": 0.2993,
-        "threat": 0.0476,
-        "contested": 0.102,
-        "descriptive_neutral": 0.0884,
-        "unclear": 0.4626
+        "opportunity": 0.2237,
+        "threat": 0.0592,
+        "contested": 0.2434,
+        "descriptive_neutral": 0.0329,
+        "unclear": 0.4408
       },
       "breadth_distribution": {
-        "broad": 0.4082,
-        "targeted": 0.102,
-        "concentrated": 0.0,
-        "unclear": 0.4898
+        "broad": 0.1974,
+        "targeted": 0.2632,
+        "concentrated": 0.0329,
+        "unclear": 0.5066
       },
       "dimension_distribution": {
-        "agentic": 0.102,
-        "creative": 0.0476,
-        "normative": 0.2245,
-        "operational": 0.2177
+        "agentic": 0.3421,
+        "creative": 0.1447,
+        "normative": 0.3421,
+        "operational": 0.3618
       },
       "signal_ready": true
     },
@@ -58,91 +58,91 @@
       "lens": "event",
       "scope": "global",
       "country_iso3": null,
-      "unit_count_total": 143,
-      "unit_count_ai_relevant": 142,
-      "unit_count_scored": 138,
-      "review_required_count": 5,
-      "empowerment_index": 17.8744,
-      "mean_confidence": null,
+      "unit_count_total": 146,
+      "unit_count_ai_relevant": 146,
+      "unit_count_scored": 81,
+      "review_required_count": 66,
+      "empowerment_index": 18.107,
+      "mean_confidence": 0.4795,
       "status_distribution": {
-        "expanding": 0.2676,
-        "contracting": 0.0211,
-        "mixed": 0.0563,
-        "non_empowerment": 0.6268,
-        "unclear": 0.0282
+        "expanding": 0.1849,
+        "contracting": 0.0205,
+        "mixed": 0.2329,
+        "non_empowerment": 0.1164,
+        "unclear": 0.4452
       },
       "narrative_distribution": {
-        "opportunity": 0.3099,
-        "threat": 0.0493,
-        "contested": 0.0915,
-        "descriptive_neutral": 0.0915,
-        "unclear": 0.4577
+        "opportunity": 0.2055,
+        "threat": 0.0616,
+        "contested": 0.2534,
+        "descriptive_neutral": 0.0342,
+        "unclear": 0.4452
       },
       "breadth_distribution": {
-        "broad": 0.4155,
-        "targeted": 0.1056,
-        "concentrated": 0.0,
-        "unclear": 0.4789
+        "broad": 0.1781,
+        "targeted": 0.274,
+        "concentrated": 0.0342,
+        "unclear": 0.5137
       },
       "dimension_distribution": {
-        "agentic": 0.1056,
-        "creative": 0.0493,
-        "normative": 0.2254,
-        "operational": 0.2254
+        "agentic": 0.3356,
+        "creative": 0.137,
+        "normative": 0.3356,
+        "operational": 0.3562
       },
       "signal_ready": true
     },
     "amplification": {
       "scope": "global",
       "country_iso3": null,
-      "coverage_index": 34.2105,
-      "event_index": 17.8744,
-      "directional_amplification_gap": 16.3361,
-      "coverage_unit_count": 147,
-      "event_unit_count": 142,
-      "coverage_event_ratio": 1.0352,
+      "coverage_index": 18.8235,
+      "event_index": 18.107,
+      "directional_amplification_gap": 0.7165,
+      "coverage_unit_count": 152,
+      "event_unit_count": 146,
+      "coverage_event_ratio": 1.0411,
       "coverage_narrative_distribution": {
-        "opportunity": 0.2993,
-        "threat": 0.0476,
-        "contested": 0.102,
-        "descriptive_neutral": 0.0884,
-        "unclear": 0.4626
+        "opportunity": 0.2237,
+        "threat": 0.0592,
+        "contested": 0.2434,
+        "descriptive_neutral": 0.0329,
+        "unclear": 0.4408
       },
       "event_narrative_distribution": {
-        "opportunity": 0.3099,
-        "threat": 0.0493,
-        "contested": 0.0915,
-        "descriptive_neutral": 0.0915,
-        "unclear": 0.4577
+        "opportunity": 0.2055,
+        "threat": 0.0616,
+        "contested": 0.2534,
+        "descriptive_neutral": 0.0342,
+        "unclear": 0.4452
       },
       "signal_ready": true
     }
   },
   "countries": [
     {
-      "country_iso3": "ARG",
+      "country_iso3": "AUS",
       "coverage": {
         "lens": "coverage",
         "scope": "country",
-        "country_iso3": "ARG",
+        "country_iso3": "AUS",
         "unit_count_total": 1,
         "unit_count_ai_relevant": 1,
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": null,
+        "mean_confidence": 0.9,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
-          "mixed": 0.0,
-          "non_empowerment": 1.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
           "unclear": 0.0
         },
         "narrative_distribution": {
           "opportunity": 0.0,
           "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 1.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "breadth_distribution": {
@@ -152,35 +152,35 @@
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.0,
-          "creative": 0.0,
-          "normative": 0.0,
-          "operational": 0.0
+          "agentic": 1.0,
+          "creative": 1.0,
+          "normative": 1.0,
+          "operational": 1.0
         },
         "signal_ready": false
       },
       "event": {
         "lens": "event",
         "scope": "country",
-        "country_iso3": "ARG",
+        "country_iso3": "AUS",
         "unit_count_total": 1,
         "unit_count_ai_relevant": 1,
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": null,
+        "mean_confidence": 0.9,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
-          "mixed": 0.0,
-          "non_empowerment": 1.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
           "unclear": 0.0
         },
         "narrative_distribution": {
           "opportunity": 0.0,
           "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 1.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "breadth_distribution": {
@@ -190,16 +190,16 @@
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.0,
-          "creative": 0.0,
-          "normative": 0.0,
-          "operational": 0.0
+          "agentic": 1.0,
+          "creative": 1.0,
+          "normative": 1.0,
+          "operational": 1.0
         },
         "signal_ready": false
       },
       "amplification": {
         "scope": "country",
-        "country_iso3": "ARG",
+        "country_iso3": "AUS",
         "coverage_index": 0.0,
         "event_index": 0.0,
         "directional_amplification_gap": 0.0,
@@ -209,15 +209,431 @@
         "coverage_narrative_distribution": {
           "opportunity": 0.0,
           "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 1.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "event_narrative_distribution": {
           "opportunity": 0.0,
           "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "signal_ready": false
+      }
+    },
+    {
+      "country_iso3": "AUT",
+      "coverage": {
+        "lens": "coverage",
+        "scope": "country",
+        "country_iso3": "AUT",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.9,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 1.0,
           "contested": 0.0,
-          "descriptive_neutral": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 1.0,
+          "targeted": 0.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 1.0,
+          "operational": 1.0
+        },
+        "signal_ready": false
+      },
+      "event": {
+        "lens": "event",
+        "scope": "country",
+        "country_iso3": "AUT",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.9,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 1.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 1.0,
+          "targeted": 0.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 1.0,
+          "operational": 1.0
+        },
+        "signal_ready": false
+      },
+      "amplification": {
+        "scope": "country",
+        "country_iso3": "AUT",
+        "coverage_index": 0.0,
+        "event_index": 0.0,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 1,
+        "event_unit_count": 1,
+        "coverage_event_ratio": 1.0,
+        "coverage_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 1.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "event_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 1.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "signal_ready": false
+      }
+    },
+    {
+      "country_iso3": "BEL",
+      "coverage": {
+        "lens": "coverage",
+        "scope": "country",
+        "country_iso3": "BEL",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.8,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 0.0,
+          "concentrated": 0.0,
+          "unclear": 1.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 1.0,
+          "operational": 0.0
+        },
+        "signal_ready": false
+      },
+      "event": {
+        "lens": "event",
+        "scope": "country",
+        "country_iso3": "BEL",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.8,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 0.0,
+          "concentrated": 0.0,
+          "unclear": 1.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 1.0,
+          "operational": 0.0
+        },
+        "signal_ready": false
+      },
+      "amplification": {
+        "scope": "country",
+        "country_iso3": "BEL",
+        "coverage_index": 0.0,
+        "event_index": 0.0,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 1,
+        "event_unit_count": 1,
+        "coverage_event_ratio": 1.0,
+        "coverage_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "event_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "signal_ready": false
+      }
+    },
+    {
+      "country_iso3": "BGD",
+      "coverage": {
+        "lens": "coverage",
+        "scope": "country",
+        "country_iso3": "BGD",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 66.6667,
+        "mean_confidence": 0.85,
+        "status_distribution": {
+          "expanding": 1.0,
+          "contracting": 0.0,
+          "mixed": 0.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 1.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 0.0,
+          "creative": 0.0,
+          "normative": 0.0,
+          "operational": 1.0
+        },
+        "signal_ready": false
+      },
+      "event": {
+        "lens": "event",
+        "scope": "country",
+        "country_iso3": "BGD",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 66.6667,
+        "mean_confidence": 0.85,
+        "status_distribution": {
+          "expanding": 1.0,
+          "contracting": 0.0,
+          "mixed": 0.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 1.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 0.0,
+          "creative": 0.0,
+          "normative": 0.0,
+          "operational": 1.0
+        },
+        "signal_ready": false
+      },
+      "amplification": {
+        "scope": "country",
+        "country_iso3": "BGD",
+        "coverage_index": 66.6667,
+        "event_index": 66.6667,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 1,
+        "event_unit_count": 1,
+        "coverage_event_ratio": 1.0,
+        "coverage_narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "event_narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "signal_ready": false
+      }
+    },
+    {
+      "country_iso3": "BRA",
+      "coverage": {
+        "lens": "coverage",
+        "scope": "country",
+        "country_iso3": "BRA",
+        "unit_count_total": 2,
+        "unit_count_ai_relevant": 2,
+        "unit_count_scored": 2,
+        "review_required_count": 0,
+        "empowerment_index": 33.3334,
+        "mean_confidence": 0.825,
+        "status_distribution": {
+          "expanding": 0.5,
+          "contracting": 0.0,
+          "mixed": 0.5,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.5,
+          "threat": 0.0,
+          "contested": 0.5,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 1.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 1.0,
+          "normative": 1.0,
+          "operational": 0.5
+        },
+        "signal_ready": false
+      },
+      "event": {
+        "lens": "event",
+        "scope": "country",
+        "country_iso3": "BRA",
+        "unit_count_total": 2,
+        "unit_count_ai_relevant": 2,
+        "unit_count_scored": 2,
+        "review_required_count": 0,
+        "empowerment_index": 33.3334,
+        "mean_confidence": 0.825,
+        "status_distribution": {
+          "expanding": 0.5,
+          "contracting": 0.0,
+          "mixed": 0.5,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.5,
+          "threat": 0.0,
+          "contested": 0.5,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 1.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 1.0,
+          "normative": 1.0,
+          "operational": 0.5
+        },
+        "signal_ready": false
+      },
+      "amplification": {
+        "scope": "country",
+        "country_iso3": "BRA",
+        "coverage_index": 33.3334,
+        "event_index": 33.3334,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 2,
+        "event_unit_count": 2,
+        "coverage_event_ratio": 1.0,
+        "coverage_narrative_distribution": {
+          "opportunity": 0.5,
+          "threat": 0.0,
+          "contested": 0.5,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "event_narrative_distribution": {
+          "opportunity": 0.5,
+          "threat": 0.0,
+          "contested": 0.5,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "signal_ready": false
@@ -229,37 +645,37 @@
         "lens": "coverage",
         "scope": "country",
         "country_iso3": "CAN",
-        "unit_count_total": 8,
-        "unit_count_ai_relevant": 7,
-        "unit_count_scored": 7,
-        "review_required_count": 1,
-        "empowerment_index": 38.0952,
-        "mean_confidence": null,
+        "unit_count_total": 4,
+        "unit_count_ai_relevant": 4,
+        "unit_count_scored": 4,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.8375,
         "status_distribution": {
-          "expanding": 0.7143,
-          "contracting": 0.0,
-          "mixed": 0.0,
-          "non_empowerment": 0.2857,
+          "expanding": 0.25,
+          "contracting": 0.25,
+          "mixed": 0.5,
+          "non_empowerment": 0.0,
           "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.5714,
-          "threat": 0.2857,
-          "contested": 0.1429,
+          "opportunity": 0.25,
+          "threat": 0.25,
+          "contested": 0.5,
           "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 0.5714,
-          "targeted": 0.4286,
+          "broad": 0.5,
+          "targeted": 0.5,
           "concentrated": 0.0,
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.1429,
-          "creative": 0.1429,
-          "normative": 0.1429,
-          "operational": 0.5714
+          "agentic": 0.75,
+          "creative": 0.25,
+          "normative": 0.75,
+          "operational": 1.0
         },
         "signal_ready": true
       },
@@ -267,168 +683,64 @@
         "lens": "event",
         "scope": "country",
         "country_iso3": "CAN",
-        "unit_count_total": 8,
-        "unit_count_ai_relevant": 7,
-        "unit_count_scored": 7,
-        "review_required_count": 1,
-        "empowerment_index": 38.0952,
-        "mean_confidence": null,
+        "unit_count_total": 4,
+        "unit_count_ai_relevant": 4,
+        "unit_count_scored": 4,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.8375,
         "status_distribution": {
-          "expanding": 0.7143,
-          "contracting": 0.0,
-          "mixed": 0.0,
-          "non_empowerment": 0.2857,
+          "expanding": 0.25,
+          "contracting": 0.25,
+          "mixed": 0.5,
+          "non_empowerment": 0.0,
           "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.5714,
-          "threat": 0.2857,
-          "contested": 0.1429,
+          "opportunity": 0.25,
+          "threat": 0.25,
+          "contested": 0.5,
           "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 0.5714,
-          "targeted": 0.4286,
+          "broad": 0.5,
+          "targeted": 0.5,
           "concentrated": 0.0,
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.1429,
-          "creative": 0.1429,
-          "normative": 0.1429,
-          "operational": 0.5714
+          "agentic": 0.75,
+          "creative": 0.25,
+          "normative": 0.75,
+          "operational": 1.0
         },
         "signal_ready": true
       },
       "amplification": {
         "scope": "country",
         "country_iso3": "CAN",
-        "coverage_index": 38.0952,
-        "event_index": 38.0952,
+        "coverage_index": 0.0,
+        "event_index": 0.0,
         "directional_amplification_gap": 0.0,
-        "coverage_unit_count": 7,
-        "event_unit_count": 7,
+        "coverage_unit_count": 4,
+        "event_unit_count": 4,
         "coverage_event_ratio": 1.0,
         "coverage_narrative_distribution": {
-          "opportunity": 0.5714,
-          "threat": 0.2857,
-          "contested": 0.1429,
+          "opportunity": 0.25,
+          "threat": 0.25,
+          "contested": 0.5,
           "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "event_narrative_distribution": {
-          "opportunity": 0.5714,
-          "threat": 0.2857,
-          "contested": 0.1429,
+          "opportunity": 0.25,
+          "threat": 0.25,
+          "contested": 0.5,
           "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "signal_ready": true
-      }
-    },
-    {
-      "country_iso3": "CHE",
-      "coverage": {
-        "lens": "coverage",
-        "scope": "country",
-        "country_iso3": "CHE",
-        "unit_count_total": 1,
-        "unit_count_ai_relevant": 1,
-        "unit_count_scored": 1,
-        "review_required_count": 0,
-        "empowerment_index": 66.6667,
-        "mean_confidence": null,
-        "status_distribution": {
-          "expanding": 1.0,
-          "contracting": 0.0,
-          "mixed": 0.0,
-          "non_empowerment": 0.0,
-          "unclear": 0.0
-        },
-        "narrative_distribution": {
-          "opportunity": 1.0,
-          "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.0,
-          "unclear": 0.0
-        },
-        "breadth_distribution": {
-          "broad": 1.0,
-          "targeted": 0.0,
-          "concentrated": 0.0,
-          "unclear": 0.0
-        },
-        "dimension_distribution": {
-          "agentic": 0.0,
-          "creative": 0.0,
-          "normative": 1.0,
-          "operational": 1.0
-        },
-        "signal_ready": false
-      },
-      "event": {
-        "lens": "event",
-        "scope": "country",
-        "country_iso3": "CHE",
-        "unit_count_total": 1,
-        "unit_count_ai_relevant": 1,
-        "unit_count_scored": 1,
-        "review_required_count": 0,
-        "empowerment_index": 66.6667,
-        "mean_confidence": null,
-        "status_distribution": {
-          "expanding": 1.0,
-          "contracting": 0.0,
-          "mixed": 0.0,
-          "non_empowerment": 0.0,
-          "unclear": 0.0
-        },
-        "narrative_distribution": {
-          "opportunity": 1.0,
-          "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.0,
-          "unclear": 0.0
-        },
-        "breadth_distribution": {
-          "broad": 1.0,
-          "targeted": 0.0,
-          "concentrated": 0.0,
-          "unclear": 0.0
-        },
-        "dimension_distribution": {
-          "agentic": 0.0,
-          "creative": 0.0,
-          "normative": 1.0,
-          "operational": 1.0
-        },
-        "signal_ready": false
-      },
-      "amplification": {
-        "scope": "country",
-        "country_iso3": "CHE",
-        "coverage_index": 66.6667,
-        "event_index": 66.6667,
-        "directional_amplification_gap": 0.0,
-        "coverage_unit_count": 1,
-        "event_unit_count": 1,
-        "coverage_event_ratio": 1.0,
-        "coverage_narrative_distribution": {
-          "opportunity": 1.0,
-          "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.0,
-          "unclear": 0.0
-        },
-        "event_narrative_distribution": {
-          "opportunity": 1.0,
-          "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.0,
-          "unclear": 0.0
-        },
-        "signal_ready": false
       }
     },
     {
@@ -437,37 +749,37 @@
         "lens": "coverage",
         "scope": "country",
         "country_iso3": "CHN",
-        "unit_count_total": 21,
-        "unit_count_ai_relevant": 21,
-        "unit_count_scored": 21,
+        "unit_count_total": 25,
+        "unit_count_ai_relevant": 25,
+        "unit_count_scored": 25,
         "review_required_count": 0,
-        "empowerment_index": 46.0318,
-        "mean_confidence": null,
+        "empowerment_index": 30.6667,
+        "mean_confidence": 0.86,
         "status_distribution": {
-          "expanding": 0.619,
+          "expanding": 0.48,
           "contracting": 0.0,
-          "mixed": 0.0952,
-          "non_empowerment": 0.2857,
+          "mixed": 0.2,
+          "non_empowerment": 0.32,
           "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.9048,
+          "opportunity": 0.76,
           "threat": 0.0,
-          "contested": 0.0476,
-          "descriptive_neutral": 0.0476,
+          "contested": 0.2,
+          "descriptive_neutral": 0.04,
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 0.9048,
-          "targeted": 0.0952,
-          "concentrated": 0.0,
-          "unclear": 0.0
+          "broad": 0.28,
+          "targeted": 0.44,
+          "concentrated": 0.12,
+          "unclear": 0.16
         },
         "dimension_distribution": {
-          "agentic": 0.2381,
-          "creative": 0.1429,
-          "normative": 0.381,
-          "operational": 0.5714
+          "agentic": 0.28,
+          "creative": 0.32,
+          "normative": 0.44,
+          "operational": 0.64
         },
         "signal_ready": true
       },
@@ -475,64 +787,168 @@
         "lens": "event",
         "scope": "country",
         "country_iso3": "CHN",
-        "unit_count_total": 21,
-        "unit_count_ai_relevant": 21,
-        "unit_count_scored": 21,
+        "unit_count_total": 23,
+        "unit_count_ai_relevant": 23,
+        "unit_count_scored": 23,
         "review_required_count": 0,
-        "empowerment_index": 46.0318,
-        "mean_confidence": null,
+        "empowerment_index": 27.5362,
+        "mean_confidence": 0.8587,
         "status_distribution": {
-          "expanding": 0.619,
+          "expanding": 0.4348,
           "contracting": 0.0,
-          "mixed": 0.0952,
-          "non_empowerment": 0.2857,
+          "mixed": 0.2174,
+          "non_empowerment": 0.3478,
           "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.9048,
+          "opportunity": 0.7391,
           "threat": 0.0,
-          "contested": 0.0476,
-          "descriptive_neutral": 0.0476,
+          "contested": 0.2174,
+          "descriptive_neutral": 0.0435,
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 0.9048,
-          "targeted": 0.0952,
-          "concentrated": 0.0,
-          "unclear": 0.0
+          "broad": 0.2174,
+          "targeted": 0.4783,
+          "concentrated": 0.1304,
+          "unclear": 0.1739
         },
         "dimension_distribution": {
-          "agentic": 0.2381,
-          "creative": 0.1429,
-          "normative": 0.381,
-          "operational": 0.5714
+          "agentic": 0.2609,
+          "creative": 0.3043,
+          "normative": 0.4348,
+          "operational": 0.6087
         },
         "signal_ready": true
       },
       "amplification": {
         "scope": "country",
         "country_iso3": "CHN",
-        "coverage_index": 46.0318,
-        "event_index": 46.0318,
-        "directional_amplification_gap": 0.0,
-        "coverage_unit_count": 21,
-        "event_unit_count": 21,
-        "coverage_event_ratio": 1.0,
+        "coverage_index": 30.6667,
+        "event_index": 27.5362,
+        "directional_amplification_gap": 3.1305,
+        "coverage_unit_count": 25,
+        "event_unit_count": 23,
+        "coverage_event_ratio": 1.087,
         "coverage_narrative_distribution": {
-          "opportunity": 0.9048,
+          "opportunity": 0.76,
           "threat": 0.0,
-          "contested": 0.0476,
-          "descriptive_neutral": 0.0476,
+          "contested": 0.2,
+          "descriptive_neutral": 0.04,
           "unclear": 0.0
         },
         "event_narrative_distribution": {
-          "opportunity": 0.9048,
+          "opportunity": 0.7391,
           "threat": 0.0,
-          "contested": 0.0476,
-          "descriptive_neutral": 0.0476,
+          "contested": 0.2174,
+          "descriptive_neutral": 0.0435,
           "unclear": 0.0
         },
         "signal_ready": true
+      }
+    },
+    {
+      "country_iso3": "DEU",
+      "coverage": {
+        "lens": "coverage",
+        "scope": "country",
+        "country_iso3": "DEU",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.85,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 1.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 1.0,
+          "normative": 1.0,
+          "operational": 0.0
+        },
+        "signal_ready": false
+      },
+      "event": {
+        "lens": "event",
+        "scope": "country",
+        "country_iso3": "DEU",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.85,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.0,
+          "targeted": 1.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 1.0,
+          "normative": 1.0,
+          "operational": 0.0
+        },
+        "signal_ready": false
+      },
+      "amplification": {
+        "scope": "country",
+        "country_iso3": "DEU",
+        "coverage_index": 0.0,
+        "event_index": 0.0,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 1,
+        "event_unit_count": 1,
+        "coverage_event_ratio": 1.0,
+        "coverage_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "event_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "signal_ready": false
       }
     },
     {
@@ -543,22 +959,22 @@
         "country_iso3": "FRA",
         "unit_count_total": 5,
         "unit_count_ai_relevant": 5,
-        "unit_count_scored": 4,
-        "review_required_count": 1,
-        "empowerment_index": 33.3333,
-        "mean_confidence": null,
+        "unit_count_scored": 5,
+        "review_required_count": 0,
+        "empowerment_index": 20.0,
+        "mean_confidence": 0.87,
         "status_distribution": {
           "expanding": 0.4,
           "contracting": 0.0,
-          "mixed": 0.2,
-          "non_empowerment": 0.2,
-          "unclear": 0.2
+          "mixed": 0.6,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.4,
+          "opportunity": 0.2,
           "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.6,
+          "contested": 0.8,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "breadth_distribution": {
@@ -568,10 +984,10 @@
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.2,
-          "creative": 0.0,
-          "normative": 0.6,
-          "operational": 0.4
+          "agentic": 0.8,
+          "creative": 0.2,
+          "normative": 0.8,
+          "operational": 1.0
         },
         "signal_ready": true
       },
@@ -581,22 +997,22 @@
         "country_iso3": "FRA",
         "unit_count_total": 5,
         "unit_count_ai_relevant": 5,
-        "unit_count_scored": 4,
-        "review_required_count": 1,
-        "empowerment_index": 33.3333,
-        "mean_confidence": null,
+        "unit_count_scored": 5,
+        "review_required_count": 0,
+        "empowerment_index": 20.0,
+        "mean_confidence": 0.87,
         "status_distribution": {
           "expanding": 0.4,
           "contracting": 0.0,
-          "mixed": 0.2,
-          "non_empowerment": 0.2,
-          "unclear": 0.2
+          "mixed": 0.6,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.4,
+          "opportunity": 0.2,
           "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.6,
+          "contested": 0.8,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "breadth_distribution": {
@@ -606,34 +1022,34 @@
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.2,
-          "creative": 0.0,
-          "normative": 0.6,
-          "operational": 0.4
+          "agentic": 0.8,
+          "creative": 0.2,
+          "normative": 0.8,
+          "operational": 1.0
         },
         "signal_ready": true
       },
       "amplification": {
         "scope": "country",
         "country_iso3": "FRA",
-        "coverage_index": 33.3333,
-        "event_index": 33.3333,
+        "coverage_index": 20.0,
+        "event_index": 20.0,
         "directional_amplification_gap": 0.0,
         "coverage_unit_count": 5,
         "event_unit_count": 5,
         "coverage_event_ratio": 1.0,
         "coverage_narrative_distribution": {
-          "opportunity": 0.4,
+          "opportunity": 0.2,
           "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.6,
+          "contested": 0.8,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "event_narrative_distribution": {
-          "opportunity": 0.4,
+          "opportunity": 0.2,
           "threat": 0.0,
-          "contested": 0.0,
-          "descriptive_neutral": 0.6,
+          "contested": 0.8,
+          "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "signal_ready": true
@@ -645,37 +1061,37 @@
         "lens": "coverage",
         "scope": "country",
         "country_iso3": "GBR",
-        "unit_count_total": 4,
-        "unit_count_ai_relevant": 4,
-        "unit_count_scored": 4,
+        "unit_count_total": 3,
+        "unit_count_ai_relevant": 3,
+        "unit_count_scored": 3,
         "review_required_count": 0,
-        "empowerment_index": 50.0,
-        "mean_confidence": null,
+        "empowerment_index": 44.4445,
+        "mean_confidence": 0.8667,
         "status_distribution": {
-          "expanding": 0.75,
+          "expanding": 0.6667,
           "contracting": 0.0,
-          "mixed": 0.25,
+          "mixed": 0.3333,
           "non_empowerment": 0.0,
           "unclear": 0.0
         },
         "narrative_distribution": {
           "opportunity": 0.0,
-          "threat": 0.0,
-          "contested": 1.0,
+          "threat": 0.6667,
+          "contested": 0.3333,
           "descriptive_neutral": 0.0,
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 1.0,
-          "targeted": 0.0,
+          "broad": 0.6667,
+          "targeted": 0.3333,
           "concentrated": 0.0,
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.25,
+          "agentic": 1.0,
           "creative": 0.0,
           "normative": 1.0,
-          "operational": 0.0
+          "operational": 0.3333
         },
         "signal_ready": true
       },
@@ -683,16 +1099,82 @@
         "lens": "event",
         "scope": "country",
         "country_iso3": "GBR",
-        "unit_count_total": 2,
-        "unit_count_ai_relevant": 2,
-        "unit_count_scored": 2,
+        "unit_count_total": 3,
+        "unit_count_ai_relevant": 3,
+        "unit_count_scored": 3,
         "review_required_count": 0,
-        "empowerment_index": 33.3334,
-        "mean_confidence": null,
+        "empowerment_index": 44.4445,
+        "mean_confidence": 0.8667,
         "status_distribution": {
-          "expanding": 0.5,
+          "expanding": 0.6667,
           "contracting": 0.0,
-          "mixed": 0.5,
+          "mixed": 0.3333,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.6667,
+          "contested": 0.3333,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 0.6667,
+          "targeted": 0.3333,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 1.0,
+          "operational": 0.3333
+        },
+        "signal_ready": true
+      },
+      "amplification": {
+        "scope": "country",
+        "country_iso3": "GBR",
+        "coverage_index": 44.4445,
+        "event_index": 44.4445,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 3,
+        "event_unit_count": 3,
+        "coverage_event_ratio": 1.0,
+        "coverage_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.6667,
+          "contested": 0.3333,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "event_narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.6667,
+          "contested": 0.3333,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "signal_ready": true
+      }
+    },
+    {
+      "country_iso3": "HKG",
+      "coverage": {
+        "lens": "coverage",
+        "scope": "country",
+        "country_iso3": "HKG",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.9,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
           "non_empowerment": 0.0,
           "unclear": 0.0
         },
@@ -710,22 +1192,60 @@
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 0.5,
+          "agentic": 1.0,
           "creative": 0.0,
           "normative": 1.0,
-          "operational": 0.0
+          "operational": 1.0
+        },
+        "signal_ready": false
+      },
+      "event": {
+        "lens": "event",
+        "scope": "country",
+        "country_iso3": "HKG",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 0.0,
+        "mean_confidence": 0.9,
+        "status_distribution": {
+          "expanding": 0.0,
+          "contracting": 0.0,
+          "mixed": 1.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 0.0,
+          "threat": 0.0,
+          "contested": 1.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 1.0,
+          "targeted": 0.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 1.0,
+          "operational": 1.0
         },
         "signal_ready": false
       },
       "amplification": {
         "scope": "country",
-        "country_iso3": "GBR",
-        "coverage_index": 50.0,
-        "event_index": 33.3334,
-        "directional_amplification_gap": 16.6666,
-        "coverage_unit_count": 4,
-        "event_unit_count": 2,
-        "coverage_event_ratio": 2.0,
+        "country_iso3": "HKG",
+        "coverage_index": 0.0,
+        "event_index": 0.0,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 1,
+        "event_unit_count": 1,
+        "coverage_event_ratio": 1.0,
         "coverage_narrative_distribution": {
           "opportunity": 0.0,
           "threat": 0.0,
@@ -744,17 +1264,17 @@
       }
     },
     {
-      "country_iso3": "IND",
+      "country_iso3": "JPN",
       "coverage": {
         "lens": "coverage",
         "scope": "country",
-        "country_iso3": "IND",
+        "country_iso3": "JPN",
         "unit_count_total": 1,
         "unit_count_ai_relevant": 1,
         "unit_count_scored": 1,
         "review_required_count": 0,
-        "empowerment_index": 66.6667,
-        "mean_confidence": null,
+        "empowerment_index": 33.3333,
+        "mean_confidence": 0.8,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -770,13 +1290,13 @@
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 1.0,
-          "targeted": 0.0,
+          "broad": 0.0,
+          "targeted": 1.0,
           "concentrated": 0.0,
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 1.0,
+          "agentic": 0.0,
           "creative": 0.0,
           "normative": 0.0,
           "operational": 1.0
@@ -786,13 +1306,13 @@
       "event": {
         "lens": "event",
         "scope": "country",
-        "country_iso3": "IND",
+        "country_iso3": "JPN",
         "unit_count_total": 1,
         "unit_count_ai_relevant": 1,
         "unit_count_scored": 1,
         "review_required_count": 0,
-        "empowerment_index": 66.6667,
-        "mean_confidence": null,
+        "empowerment_index": 33.3333,
+        "mean_confidence": 0.8,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -808,13 +1328,13 @@
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 1.0,
-          "targeted": 0.0,
+          "broad": 0.0,
+          "targeted": 1.0,
           "concentrated": 0.0,
           "unclear": 0.0
         },
         "dimension_distribution": {
-          "agentic": 1.0,
+          "agentic": 0.0,
           "creative": 0.0,
           "normative": 0.0,
           "operational": 1.0
@@ -823,9 +1343,9 @@
       },
       "amplification": {
         "scope": "country",
-        "country_iso3": "IND",
-        "coverage_index": 66.6667,
-        "event_index": 66.6667,
+        "country_iso3": "JPN",
+        "coverage_index": 33.3333,
+        "event_index": 33.3333,
         "directional_amplification_gap": 0.0,
         "coverage_unit_count": 1,
         "event_unit_count": 1,
@@ -848,17 +1368,17 @@
       }
     },
     {
-      "country_iso3": "PRK",
+      "country_iso3": "TUN",
       "coverage": {
         "lens": "coverage",
         "scope": "country",
-        "country_iso3": "PRK",
+        "country_iso3": "TUN",
         "unit_count_total": 1,
         "unit_count_ai_relevant": 1,
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": null,
+        "mean_confidence": 0.85,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -890,13 +1410,13 @@
       "event": {
         "lens": "event",
         "scope": "country",
-        "country_iso3": "PRK",
+        "country_iso3": "TUN",
         "unit_count_total": 1,
         "unit_count_ai_relevant": 1,
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": null,
+        "mean_confidence": 0.85,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -927,7 +1447,7 @@
       },
       "amplification": {
         "scope": "country",
-        "country_iso3": "PRK",
+        "country_iso3": "TUN",
         "coverage_index": 0.0,
         "event_index": 0.0,
         "directional_amplification_gap": 0.0,
@@ -952,42 +1472,146 @@
       }
     },
     {
+      "country_iso3": "TUR",
+      "coverage": {
+        "lens": "coverage",
+        "scope": "country",
+        "country_iso3": "TUR",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 66.6667,
+        "mean_confidence": 0.85,
+        "status_distribution": {
+          "expanding": 1.0,
+          "contracting": 0.0,
+          "mixed": 0.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 1.0,
+          "targeted": 0.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 0.0,
+          "operational": 1.0
+        },
+        "signal_ready": false
+      },
+      "event": {
+        "lens": "event",
+        "scope": "country",
+        "country_iso3": "TUR",
+        "unit_count_total": 1,
+        "unit_count_ai_relevant": 1,
+        "unit_count_scored": 1,
+        "review_required_count": 0,
+        "empowerment_index": 66.6667,
+        "mean_confidence": 0.85,
+        "status_distribution": {
+          "expanding": 1.0,
+          "contracting": 0.0,
+          "mixed": 0.0,
+          "non_empowerment": 0.0,
+          "unclear": 0.0
+        },
+        "narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "breadth_distribution": {
+          "broad": 1.0,
+          "targeted": 0.0,
+          "concentrated": 0.0,
+          "unclear": 0.0
+        },
+        "dimension_distribution": {
+          "agentic": 1.0,
+          "creative": 0.0,
+          "normative": 0.0,
+          "operational": 1.0
+        },
+        "signal_ready": false
+      },
+      "amplification": {
+        "scope": "country",
+        "country_iso3": "TUR",
+        "coverage_index": 66.6667,
+        "event_index": 66.6667,
+        "directional_amplification_gap": 0.0,
+        "coverage_unit_count": 1,
+        "event_unit_count": 1,
+        "coverage_event_ratio": 1.0,
+        "coverage_narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "event_narrative_distribution": {
+          "opportunity": 1.0,
+          "threat": 0.0,
+          "contested": 0.0,
+          "descriptive_neutral": 0.0,
+          "unclear": 0.0
+        },
+        "signal_ready": false
+      }
+    },
+    {
       "country_iso3": "USA",
       "coverage": {
         "lens": "coverage",
         "scope": "country",
         "country_iso3": "USA",
-        "unit_count_total": 6,
-        "unit_count_ai_relevant": 6,
-        "unit_count_scored": 4,
-        "review_required_count": 2,
-        "empowerment_index": -16.6667,
-        "mean_confidence": null,
+        "unit_count_total": 15,
+        "unit_count_ai_relevant": 15,
+        "unit_count_scored": 15,
+        "review_required_count": 0,
+        "empowerment_index": 17.7778,
+        "mean_confidence": 0.8767,
         "status_distribution": {
-          "expanding": 0.0,
-          "contracting": 0.1667,
-          "mixed": 0.0,
-          "non_empowerment": 0.5,
-          "unclear": 0.3333
+          "expanding": 0.3333,
+          "contracting": 0.0667,
+          "mixed": 0.5333,
+          "non_empowerment": 0.0667,
+          "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.0,
-          "threat": 0.1667,
-          "contested": 0.5,
-          "descriptive_neutral": 0.3333,
+          "opportunity": 0.2667,
+          "threat": 0.2,
+          "contested": 0.4667,
+          "descriptive_neutral": 0.0667,
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 0.3333,
-          "targeted": 0.5,
+          "broad": 0.4,
+          "targeted": 0.4667,
           "concentrated": 0.0,
-          "unclear": 0.1667
+          "unclear": 0.1333
         },
         "dimension_distribution": {
-          "agentic": 0.0,
-          "creative": 0.0,
-          "normative": 0.5,
-          "operational": 0.0
+          "agentic": 0.8667,
+          "creative": 0.2,
+          "normative": 0.8667,
+          "operational": 0.6
         },
         "signal_ready": true
       },
@@ -995,61 +1619,61 @@
         "lens": "event",
         "scope": "country",
         "country_iso3": "USA",
-        "unit_count_total": 6,
-        "unit_count_ai_relevant": 6,
-        "unit_count_scored": 4,
-        "review_required_count": 2,
-        "empowerment_index": -16.6667,
-        "mean_confidence": null,
+        "unit_count_total": 14,
+        "unit_count_ai_relevant": 14,
+        "unit_count_scored": 14,
+        "review_required_count": 0,
+        "empowerment_index": 19.0476,
+        "mean_confidence": 0.875,
         "status_distribution": {
-          "expanding": 0.0,
-          "contracting": 0.1667,
-          "mixed": 0.1667,
-          "non_empowerment": 0.3333,
-          "unclear": 0.3333
+          "expanding": 0.3571,
+          "contracting": 0.0714,
+          "mixed": 0.5,
+          "non_empowerment": 0.0714,
+          "unclear": 0.0
         },
         "narrative_distribution": {
-          "opportunity": 0.0,
-          "threat": 0.1667,
+          "opportunity": 0.2143,
+          "threat": 0.2143,
           "contested": 0.5,
-          "descriptive_neutral": 0.3333,
+          "descriptive_neutral": 0.0714,
           "unclear": 0.0
         },
         "breadth_distribution": {
-          "broad": 0.5,
+          "broad": 0.3571,
           "targeted": 0.5,
           "concentrated": 0.0,
-          "unclear": 0.0
+          "unclear": 0.1429
         },
         "dimension_distribution": {
-          "agentic": 0.0,
-          "creative": 0.0,
-          "normative": 0.6667,
-          "operational": 0.0
+          "agentic": 0.8571,
+          "creative": 0.2143,
+          "normative": 0.8571,
+          "operational": 0.6429
         },
         "signal_ready": true
       },
       "amplification": {
         "scope": "country",
         "country_iso3": "USA",
-        "coverage_index": -16.6667,
-        "event_index": -16.6667,
-        "directional_amplification_gap": 0.0,
-        "coverage_unit_count": 6,
-        "event_unit_count": 6,
-        "coverage_event_ratio": 1.0,
+        "coverage_index": 17.7778,
+        "event_index": 19.0476,
+        "directional_amplification_gap": -1.2698,
+        "coverage_unit_count": 15,
+        "event_unit_count": 14,
+        "coverage_event_ratio": 1.0714,
         "coverage_narrative_distribution": {
-          "opportunity": 0.0,
-          "threat": 0.1667,
-          "contested": 0.5,
-          "descriptive_neutral": 0.3333,
+          "opportunity": 0.2667,
+          "threat": 0.2,
+          "contested": 0.4667,
+          "descriptive_neutral": 0.0667,
           "unclear": 0.0
         },
         "event_narrative_distribution": {
-          "opportunity": 0.0,
-          "threat": 0.1667,
+          "opportunity": 0.2143,
+          "threat": 0.2143,
           "contested": 0.5,
-          "descriptive_neutral": 0.3333,
+          "descriptive_neutral": 0.0714,
           "unclear": 0.0
         },
         "signal_ready": true
