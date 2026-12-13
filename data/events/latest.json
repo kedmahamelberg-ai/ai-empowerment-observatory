@@ -3,18 +3,2970 @@
     "stage": "7B.5-openai-event-identity",
     "verifier": {
       "provider": "openai",
-      "model": "gpt-5-nano",
-      "revision": "gpt-5-nano:low:aieo-openai-json-v1:english-event-verifier-v3-explicit-pairs",
-      "reasoning_effort": "low"
+      "model": "gpt-6-luna",
+      "revision": "gpt-6-luna:none:aieo-openai-json-v1:english-event-verifier-v3-explicit-pairs",
+      "reasoning_effort": "none"
     },
-    "resolution_run_key": "resolve_20261207T000936Z",
-    "article_count": 148,
-    "active_event_count": 2532,
+    "resolution_run_key": "resolve_20261213T152902Z",
+    "article_count": 152,
+    "active_event_count": 2671,
     "pending_review_count": 0,
-    "coverage_to_event_ratio": 0.058,
+    "coverage_to_event_ratio": 0.057,
     "warning": "Only active resolved events are included. Pending-review events are excluded from the Event Lens."
   },
   "events": [
+    {
+      "event_id": "1c128f8d-46d1-4ed2-af0c-fc3aa183b00e",
+      "event_title": "The School of Artificial Intelligence at our university holds a major discussion on teaching and educational concepts.",
+      "event_summary": null,
+      "event_date": "2026-12-13",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "dee0d800fc62cd110f8d7078af47c921",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "我校人工智能学院开展教育教学思想大讨论",
+          "publisher": "武汉理工大学",
+          "url": "https://news.whut.edu.cn/zhxw/202612/t20261213_1440809.shtml",
+          "published_at": "2026-12-13T11:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "297dc10c-92ab-48e0-aeff-f57b070eee05",
+      "event_title": "Tyler Cowen: The 'Big AI Policy Mistake' Is Closer Than Ever",
+      "event_summary": null,
+      "event_date": "2026-12-13",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "5d1cd075810e4c15334f50376ae9951f",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Tyler Cowen: The ‘Big AI Policy Mistake’ Is Closer Than Ever",
+          "publisher": "The Free Press",
+          "url": "https://www.thefp.com/p/tyler-cowen-the-big-ai-policy-mistake-trump-nvidia-sanders-china-anthropic",
+          "published_at": "2026-12-13T06:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "676ae0e5-d4ee-4cf3-aea0-f52e6255fd31",
+      "event_title": "Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027: SpaceX, Anthropic, or Nvidia?",
+      "event_summary": null,
+      "event_date": "2026-12-13",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "db1b565defb94775c5557950e71fd84a",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/SPCX-Q/pressreleases/9262830/spacex-anthropic-or-nvidia-which-is-the-best-artificial-intelligence-ai-stock-to-buy-for-2027",
+          "published_at": "2026-12-13T07:54:59+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "6a6271c6-ddc2-4b59-9d0c-71cfcbf695f5",
+      "event_title": "Applying Artificial Intelligence in the Coach and Bus Industry",
+      "event_summary": null,
+      "event_date": "2026-12-13",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "4ff332e5dde9a84879e6902b375264ab",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Putting artificial intelligence to work in the coach and bus industry",
+          "publisher": "Route One",
+          "url": "https://www.route-one.net/features/putting-artificial-intelligence-to-work-in-the-coach-and-bus-industry",
+          "published_at": "2026-12-13T06:00:04+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "ac57bf39-5022-4ba8-adf4-c98bb1dc022f",
+      "event_title": "G20 Summit: Canada Pushes for International AI Regulation",
+      "event_summary": null,
+      "event_date": "2026-12-13",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "17dca4f581c0028d92076c00709dd032",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Sommet du G20: le Canada poussera pour une réglementation de l’IA à l’international",
+          "publisher": "Les Affaires",
+          "url": "https://www.lesaffaires.com/secteurs/techno-et-ia/sommet-du-g20-le-canada-poussera-pour-une-reglementation-de-lia-a-linternational",
+          "published_at": "2026-12-13T02:34:12+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "afd660e6-9a47-4c4e-b775-2880140a2472",
+      "event_title": "[Special Report | Front View] Artificial Intelligence in Nuclear Weapon Decision-Making: Can Humans Preserve the Last Line of Defense Against Nuclear War?",
+      "event_summary": null,
+      "event_date": "2026-12-13",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e05252677f1095a8c16d932881632a72",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+          "publisher": "UN News",
+          "url": "https://news.un.org/zh/story/2026/12/1143351",
+          "published_at": "2026-12-13T01:46:52+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "dc3c0b39-5c8d-47b0-b749-d5ce161244e3",
+      "event_title": "Artificial Intelligence: Understanding Everything About This Ecological Bomb",
+      "event_summary": null,
+      "event_date": "2026-12-13",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c19e4a3c945dc873c00f521a0605a18f",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle : tout comprendre à cette bombe écologique",
+          "publisher": "Reporterre, le média de l'écologie",
+          "url": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique",
+          "published_at": "2026-12-13T06:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "0cffa371-6dab-4024-9973-96a2ebbf0772",
+      "event_title": "Internet Security and Encryption: The Giants of Artificial Intelligence Accused of a Dangerous Game",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "8c3ff63402d16eb3ea5431f00d23e3df",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Sécurité d’internet et chiffrement: les géants de l’intelligence artificielle accusés d’un jeu dangereux",
+          "publisher": "Le Temps",
+          "url": "https://www.letemps.ch/cyber/intelligence-artificielle/securite-d-internet-et-chiffrement-les-geants-de-l-intelligence-artificielle-accuses-d-un-jeu-dangereux",
+          "published_at": "2026-12-12T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "272d8997-ae6d-420e-8327-ccfb18c59ada",
+      "event_title": "The Next Crisis for Crypto: Artificial Intelligence, Quantum Computing, and Washington",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "8535a6c417081598322e0e5d1dbd1713",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
+          "publisher": "Fortune",
+          "url": "https://fortune.com/2026/12/12/crypto-reckoning-ai-quantum-computing-washington-bitcoin",
+          "published_at": "2026-12-12T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "2d731435-c7b6-4035-9134-3121ee2b5b99",
+      "event_title": "For an Artificial Intelligence Serving the Common Goods",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "2992d1f77134e5c33e53796174297347",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Pour une intelligence artificielle au service des biens communs",
+          "publisher": "Le Club de Mediapart",
+          "url": "https://blogs.mediapart.fr/cadtm/blog/111226/pour-une-intelligence-artificielle-au-service-des-biens-communs",
+          "published_at": "2026-12-12T08:57:33+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "34fcf80c-a39f-48b3-9cd8-cb4d3c0d652d",
+      "event_title": "Beijing Huairou Comprehensive National Science Center’s Artificial Intelligence Yuan Shuxiang Launch",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a8841137ff825f6e96c96e1445eee883",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "北京怀柔综合性国家科学中心人工智能元数空间发布",
+          "publisher": "中国科技网",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/12/content_628919.html",
+          "published_at": "2026-12-12T11:17:33+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "3f3f6c17-c882-49dc-ad69-47973251a4af",
+      "event_title": "The Next Crisis for Crypto: Artificial Intelligence, Quantum Computing, and Washington",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e436863ca72812c0da58016583b62c5d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
+          "publisher": "Yahoo! Finance Canada",
+          "url": "https://ca.finance.yahoo.com/news/crypto-next-reckoning-artificial-intelligence-130000232.html",
+          "published_at": "2026-12-12T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "402521cb-131c-40bf-8bb9-cfdcccc8c7aa",
+      "event_title": "Seize the “BRICS Opportunity” (Global Hotspot) of artificial intelligence",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "9cf7c57be0d703aa2a7e4b632da4625e",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "把握人工智能“金砖机遇”（环球热点）",
+          "publisher": "人民日报",
+          "url": "http://paper.people.com.cn/rmrbhwb/pc/content/202612/12/content_30196071.html",
+          "published_at": "2026-12-12T00:06:19+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "435e14e8-a545-4fec-8151-cb335e840491",
+      "event_title": "G20 Summit in Miami... Artificial Intelligence...",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e418fab955e6ee09697a837d58b71cd2",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Sommet du G20 à Miami.. L'intelligence artificiell...",
+          "publisher": "arabcanadanews.ca",
+          "url": "https://arabcanadanews.ca/fr/article/sommet-du-g20-a-miami-lintelligence-artificielle-et-les-tensions-commerciales-mettent-carney-a-lepreuve-face-a-trump",
+          "published_at": "2026-12-12T15:05:10+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "45641224-8b36-4905-b07a-43434515c77e",
+      "event_title": "NVIDIA vs. TSMC: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "2864abb83d7df4254943c5345bb36467",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/TSM/pressreleases/9259003/nvidia-vs-taiwan-semiconductor-manufacturing-which-artificial-intelligence-stock-is-a-better-buy-for-2027",
+          "published_at": "2026-12-12T21:35:51+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "7187fb82-8c28-4069-8bac-95c51f74afae",
+      "event_title": "Europe is building artificial intelligence centers, and America will decide who may use them.",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "cd496310e54bcc96b502eef1a34acf67",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Europe is building artificial intelligence centres, and America will decide who may use them",
+          "publisher": "Tomorrow's Affairs",
+          "url": "https://tomorrowsaffairs.com/europe-is-building-artificial-intelligence-centres-and-america-will-decide-who-may-use-them",
+          "published_at": "2026-12-12T20:08:26+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "73a15abf-073a-4b1a-8998-dd187aa38963",
+      "event_title": "The 3rd International Arab Conference on Artificial Intelligence in Education concludes its work in Tunis",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "cdb09ffd5f948b530548ff3ef17c4410",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "La 3e Conférence internationale arabe sur l'intelligence artificielle dans l'éducation clôt ses travaux à Tunis",
+          "publisher": "وكالة الأنباء السعودية",
+          "url": "https://www.spa.gov.sa/fr/N2749620",
+          "published_at": "2026-12-12T11:56:04+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "7a7ddb17-90de-4687-8722-7d665afc24e8",
+      "event_title": "Peking University’s specialized training course on improving artificial intelligence literacy for middle-level cadres was held",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "0a24611c9d7cd6af551813c89feaf605",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "北京大学中层干部人工智能素养提升专题研修班举行",
+          "publisher": "北京大学新闻网",
+          "url": "https://news.pku.edu.cn/info/7921/3347341.htm",
+          "published_at": "2026-12-12T09:06:42+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "88326adb-6beb-42c2-92fd-414ea42bcf37",
+      "event_title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "27a0940b8bb22df79eb468146a2fefe5",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9255113/my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-this-incredibly-cheap-infrastructure-provider-hint-it-isnt-micron-or-nvidia",
+          "published_at": "2026-12-12T12:14:02+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "a95d137d-3e7a-4ac1-8cdd-816b20eb9eb9",
+      "event_title": "Lines of Defense - Artificial Intelligence, Pillar of the Fifth Age of War",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "08b346bd2da55fdee0a9ccbcc3405576",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Lignes de défense - L'intelligence artificielle, pilier du cinquième âge de la guerre",
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261212-l-intelligence-artificielle-pilier-du-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
+          "published_at": "2026-12-12T23:04:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "c5dc30e2-a6b5-4637-b347-8b705dd112a6",
+      "event_title": "Prediction: This Artificial Intelligence (AI) Stock Will Outperform Nvidia and AMD in 2027",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "1a0527c5067169b0a12ea347d0a55c1d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/AMD/pressreleases/9256644/prediction-this-artificial-intelligence-ai-stock-will-beat-nvidia-and-amd-in-2027",
+          "published_at": "2026-12-12T14:55:50+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "ca7e81f7-5cb0-494b-a73f-b2d054889796",
+      "event_title": "Artificial intelligence is giving smaller farms a boost",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "839c14646901a068f7651233e61a0daa",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial intelligence is giving smaller farms a boost",
+          "publisher": "The Western Producer",
+          "url": "https://www.producer.com/farm-family/artificial-intelligence-is-giving-smaller-farms-a-boost",
+          "published_at": "2026-12-12T19:11:23+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "d381c037-7568-4862-be87-e0f2c7513009",
+      "event_title": "The Bad Years of Artificial Intelligence",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "65277d16cd16e48be0936dd8893cd148",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "🔥 The bad news years of artificial intelligence",
+          "publisher": "Exponential View | Azeem Azhar",
+          "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes",
+          "published_at": "2026-12-12T05:14:27+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "dd9e52d7-9968-41ba-86b5-2f23650e046b",
+      "event_title": "The AI Panic: How Chatbots Can Reinforce False Ideas?",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e93150282a4680f510eaba9c6898ffa7",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "La psychose de l'intelligence artificielle.. Comment les robots de chat peuvent-ils renforcer les idées fausses ?",
+          "publisher": "arabcanadanews.ca",
+          "url": "https://arabcanadanews.ca/fr/article/la-psychose-de-lintelligence-artificielle-comment-les-robots-de-chat-peuvent-ils-renforcer-les-idees-fausses",
+          "published_at": "2026-12-12T16:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "fcb510fc-a292-40b6-a6af-6501e7547fc9",
+      "event_title": "Beijing’s medical institutions will widely implement artificial intelligence products next year. Old hospitals will equip their server rooms with “AI butlers”.",
+      "event_summary": null,
+      "event_date": "2026-12-12",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "b8d0dbe2e8691258427a97d439822015",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "北京医疗机构明年普遍落地人工智能产品 百年老院为机房配上“AI管家”",
+          "publisher": "北京市人民政府门户网站",
+          "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261212_4986145.html",
+          "published_at": "2026-12-12T01:44:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "0337f02a-0108-4751-8144-59c3600ba865",
+      "event_title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Launches Security Cost Review Program",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "f122dab81745c0ab6de32067c94a5bba",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Launches Security Cost Review Program",
+          "publisher": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/artificial-intelligence-technology-solutions-inc-subsidiary-robotic-assistance-devices",
+          "published_at": "2026-12-11T12:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "05e4bb46-e3f5-436a-90c8-c231b925cb88",
+      "event_title": "Artificial Intelligence at Work: The European Union Wants to Ban Layoffs by Algorithms",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "bf20a8c17713f04e25afcfcda13198ac",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle au travail : l’Union européenne veut interdire les licenciements par algorithmes",
+          "publisher": "Sud Ouest",
+          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/intelligence-artificielle-au-travail-l-union-europeenne-veut-interdire-les-licenciements-par-algorithmes-31880591.php",
+          "published_at": "2026-12-11T15:56:48+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "0687829a-2af1-47bf-9ee7-73ae205d7e67",
+      "event_title": "Embedded Artificial Intelligence: First Flight of a Mirage 2000D",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c9368957226f8b694261ccea993d88db",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle embarquée : premier vol expérimental d’un Mirage 2000D",
+          "publisher": "Ministère des Armées",
+          "url": "https://www.defense.gouv.fr/air/actualites/intelligence-artificielle-embarquee-premier-vol-experimental-dun-mirage-2000d",
+          "published_at": "2026-12-11T18:23:11+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "07339c37-e34a-4fb4-8760-d2672afc6eae",
+      "event_title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c0026d32861ca49a844761b1dabbf863",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
+          "publisher": "KCRA",
+          "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226",
+          "published_at": "2026-12-11T18:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "09e1b6de-6b8d-4030-b58f-123d29845677",
+      "event_title": "It strengthens its monitoring of corporate risks through artificial intelligence: how MMA sets an example in the insurance sector.",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "6ce48be452a3467ca4a9a209fe5cbeca",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Il renforce son suivi des risques d’entreprise grâce à l’intelligence artificielle : comment MMA donne l’exemple dans le secteur de l’assurance",
+          "publisher": "L'Usine Digitale",
+          "url": "https://www.usine-digitale.fr/assurance/il-renforce-son-suivi-des-risques-dentreprise-grace-a-lintelligence-artificielle-comment-mma-donne-lexemple-dans-le-secteur-de-lassurance.H5G4VWS3FNAXBMJWX75QQNMDOY.html",
+          "published_at": "2026-12-11T13:23:29+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "0d42a7b7-0c81-48d6-8284-4325c0296db2",
+      "event_title": "AI Literacy for Patrons: Teaching Basic Generative AI Concepts in 60 Minutes (Train-the-Trainer)",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "2d0e4544379f32e0396d26d72b1c8c35",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "AI Literacy for Patrons: How to Teach Basic Generative AI Concepts in 60 Minutes (Train-the-Trainer)",
+          "publisher": "American Library Association",
+          "url": "https://www.ala.org/pla/education/onlinelearning/webinars/buildingAItrainer",
+          "published_at": "2026-12-11T23:13:36+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "1bd3a4e2-390a-4761-ac02-0d1aaa652656",
+      "event_title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "32dbf5819ca407747e5e9b620e5af821",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence",
+          "publisher": "Beth Israel Deaconess Medical Center",
+          "url": "https://bidmc.org/news-stories/all-news-stories/news/2026/12/doctors-ai-endoscopy-lessons-from-autopilot",
+          "published_at": "2026-12-11T17:32:21+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "1d5954f9-1b26-4417-b7e9-7d587f6a8a32",
+      "event_title": "Artificial Intelligence: The Latest on Connected Work Glasses…",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "52018218155c5926616cc40ceb288e2b",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle (I.A.) : actualité des lunettes connectées au travail…",
+          "publisher": "UNSA",
+          "url": "https://www.unsa.org/intelligence-artificielle-i-a-actualite-des-lunettes-connectees-au-travail",
+          "published_at": "2026-12-11T09:58:19+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "22f3f64f-eb54-486a-8937-2f7e66b0e419",
+      "event_title": "Artificial intelligence talks a good game, but it has nothing to lose",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "99f9ae400629031c42b94e35853bec46",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial intelligence talks a good game, but it has nothing to lose",
+          "publisher": "VTDigger",
+          "url": "https://vtdigger.org/2026/12/11/artificial-intelligence-talks-a-good-game-but-it-has-nothing-to-lose",
+          "published_at": "2026-12-11T20:47:42+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "27835b9e-48e5-4248-a792-888d8d7dc6b5",
+      "event_title": "What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "8e0caa2813c9ddc0b9f63f15bf5a1585",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype",
+          "publisher": "Keiser University",
+          "url": "https://www.keiseruniversity.edu/articles/what-can-you-do-with-an-artificial-intelligence-degree",
+          "published_at": "2026-12-11T21:05:01+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "2c56d390-d222-404b-87a3-6f0809a2b824",
+      "event_title": "PME MTL Centre-Ouest brings artificial intelligence into the daily lives of small businesses",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "5601cc7b81302e16306a10effaddd22e",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "PME MTL Centre-Ouest fait entrer l'intelligence artificielle dans le quotidien des petites entreprises",
+          "publisher": "Journaldesvoisins.com",
+          "url": "https://journaldesvoisins.com/formation-pme-mtl-ia-dans-les-petites-entreprises",
+          "published_at": "2026-12-11T17:11:11+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "2f267bff-69ef-4069-9f91-820424ab781a",
+      "event_title": "Artificial intelligence at the heart of the fourth summit between Donald Trump and Xi Jinping",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "28e022e6320e3df32b6cc89af3cfe8a7",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "L’intelligence artificielle au cœur du quatrième sommet entre Donald Trump et Xi Jinping",
+          "publisher": "l'Opinion",
+          "url": "https://www.lopinion.fr/international/lintelligence-artificielle-au-c%C5%93ur-du-quatrieme-sommet-entre-donald-trump-et-xi-jinping",
+          "published_at": "2026-12-11T11:52:42+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "3536e1c0-eb59-40cc-8b49-5ae2fe0dfa74",
+      "event_title": "Market volatility and regulatory scrutiny impact artificial intelligence sector",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "48f69cfcd54daba74321539acee41fb8",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Market volatility and regulatory scrutiny impact artificial intelligence sector",
+          "publisher": "SC Media",
+          "url": "https://www.scworld.com/brief/market-volatility-and-regulatory-scrutiny-impact-artificial-intelligence-sector",
+          "published_at": "2026-12-11T23:19:10+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "37e2ce92-b877-4e55-acef-8c1247302bbe",
+      "event_title": "Putting Your Mental Health in the Hands of AI is Not Without Risk",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "d0a5d99b4c055b370ebd675a6b135f0d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Confier sa santé mentale à l’IA n’est pas sans risque",
+          "publisher": "Le Devoir",
+          "url": "https://www.ledevoir.com/actualites/sante/1031945/pieges-aide-sante-mentale-intelligence-artificielle",
+          "published_at": "2026-12-11T12:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "3e4a2097-7642-4686-b08c-941e035fcdec",
+      "event_title": "Generative AI in the corporate world: a use for superficial tasks",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c0de48d04a17282c45d4ff5208faccae",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "L’IA générative en entreprise : une utilisation pour des tâches superficielles",
+          "publisher": "Next.ink",
+          "url": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles",
+          "published_at": "2026-12-11T16:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "43ac6436-afd9-44d3-9e56-59801661ce29",
+      "event_title": "Artificial Intelligence: Machines could surpass the best human minds by 2028",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "1d639cdfcbe92ef934d67841a2ee5aa0",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle : les machines pourraient dépasser les meilleurs cerveaux humains dès 2028",
+          "publisher": "TIME France",
+          "url": "https://www.timefrance.fr/ia/intelligence-artificielle-les-machines-pourraient-depasser-les-meilleurs-cerveaux-humains-des-2028",
+          "published_at": "2026-12-11T14:28:17+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "4cb36573-9059-4b3b-8dc4-6d81f1522e56",
+      "event_title": "Generative AI: Redefining the Off-Road Sector - White Paper",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "7221059e446eca8199ddc20be459a180",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "IA générative : redéfinir le secteur des engins hors route - Livre blanc",
+          "publisher": "LTTS",
+          "url": "https://www.ltts.com/fr/whitepaper/gen-AI-redefining-off-highway-industry",
+          "published_at": "2026-12-11T11:56:14+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "539e63b8-634c-4c8a-959a-2fe488d6d5ea",
+      "event_title": "Artificial Intelligence | An Anthropics study predicts that AI could surpass humans as early as 2028",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "0d852ca1e01d5f3d773a03313c7c045f",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle | Une étude d’Anthropic prédit que l’IA pourrait surpasser l'humain dès 2028",
+          "publisher": "98.5 Montréal",
+          "url": "https://www.985fm.ca/audio/821573/une-etude-d-anthropic-predit-que-l-ia-pourrait-surpasser-l-humain-des-2028",
+          "published_at": "2026-12-11T13:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "55645ae5-6bd1-4624-9f31-1c5ea69f3cfe",
+      "event_title": "Artificial Intelligence and the Ethics of Self-Study",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "5981568756f7e7d33d101326e07e7618",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial Intelligence and the Ethics of Self-Study",
+          "publisher": "The CPA Journal",
+          "url": "https://www.cpajournal.com/2026/12/11/artificial-intelligence-and-the-ethics-of-self-study-2",
+          "published_at": "2026-12-11T20:05:04+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "60a7f4bc-a9d5-4a8c-8bb3-ca9dab149e5a",
+      "event_title": "How can AI become a public good? The International Artificial Intelligence Open Innovation Conference opened in Hangzhou.",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 2,
+      "sources": [
+        {
+          "article_id": "ebe3e6313bc723cfd727765592e14014",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "AI如何成为公共产品？国际人工智能开放创新会议在杭开幕",
+          "publisher": "杭州网",
+          "url": "https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9413464.htm",
+          "published_at": "2026-12-11T02:34:17+00:00"
+        },
+        {
+          "article_id": "a1df635502c58638b424f26285a229d0",
+          "canonical": false,
+          "similarity_score": 0.9339,
+          "headline": "AI如何成为公共产品？——国际人工智能开放创新会议正式开幕",
+          "publisher": "中国日报网",
+          "url": "https://cn.chinadaily.com.cn/a/202612/11/WS6b1b9f2fe4b0e14252fd0db2.html",
+          "published_at": "2026-12-11T06:58:54+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "6200f071-b60c-40b5-9c80-6afeffecc0a1",
+      "event_title": "The use of artificial intelligence at work is struggling to take off, according to the OECD.",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "843ef2a5abff6ce1b711c27687ec0388",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+          "publisher": "Le Monde.fr",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
+          "published_at": "2026-12-11T11:30:06+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "62f5e6c3-b836-46d8-a8ef-4ebcaef575c8",
+      "event_title": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "9153470fdece29bc4dc14a7a01d77876",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
+          "publisher": "The 74 Million",
+          "url": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes",
+          "published_at": "2026-12-11T11:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "6841c3d7-1445-4151-862f-2ae34a16ef80",
+      "event_title": "AI Policy Agenda for the 120th Congress: Affordability and Accountability",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "b8e192a99c08ff716674374f56bc67ad",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "AI Policy Agenda for the 120th Congress: Affordability and Accountability",
+          "publisher": "Ash Center",
+          "url": "https://ash.harvard.edu/articles/ai-policy-agenda-for-the-120th-congress-affordability-and-accountability",
+          "published_at": "2026-12-11T23:30:59+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "6eec1de3-da96-4ee3-ace3-dfa5af51a52e",
+      "event_title": "Is Artificial Intelligence Compatible with Health?",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "0ef9c8603283968e192fd5a66e0b4716",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "L’intelligence artificielle et la santé sont-elles compatibles ?",
+          "publisher": "Carenews",
+          "url": "https://www.carenews.com/vyv-3/news/l-intelligence-artificielle-et-la-sante-sont-elles-compatibles",
+          "published_at": "2026-12-11T15:36:12+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "70f8592e-101e-4d59-890b-46465b3d736e",
+      "event_title": "Quebec forms an expert committee to combat deepfakes and AI fraud",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "ccd1186c3de787f7715a21445206a15a",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Le Québec forme un comité d'experts pour lutter contre le deepfake et la fraude par intelligence artificielle",
+          "publisher": "arabcanadanews.ca",
+          "url": "https://arabcanadanews.ca/fr/article/le-quebec-forme-un-comite-dexperts-pour-lutter-contre-le-deepfake-et-la-fraude-par-intelligence-artificielle",
+          "published_at": "2026-12-11T10:55:08+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "8aad21b9-5812-438f-8c91-9e4ff6d14765",
+      "event_title": "Artificial intelligence and entrepreneurship. Christian Jekinnou, president of Afric'innov: \"It is important to have a clear perspective and human judgment",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "704f6003e431d1411fd6e157f8eb9fdb",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle et entrepreneuriat . Christian Jekinnou, président d'Afric'innov : \"C'est important d'avoir le recul et le jugement humain\"",
+          "publisher": "africaradio.com",
+          "url": "https://www.africaradio.com/actualite-117788-intelligence-artificielle-et-entrepreneuriat-christian-jekinnou-president-d-afric-innov-c-est-important-d-avoir-le-recul-et-le-jugement-humain",
+          "published_at": "2026-12-11T06:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "9a0bd102-89c3-49f9-b791-51e73c5f55e1",
+      "event_title": "Conversations That Matter: Supporting businesses with artificial intelligence",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e39fe0c84ffae4f1bd16d960f57f0a73",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Conversations That Matter: Supporting businesses with artificial intelligence",
+          "publisher": "Vancouver Sun",
+          "url": "https://vancouversun.com/news/conversations-that-matter-supporting-businesses-with-artificial-intelligence",
+          "published_at": "2026-12-11T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "9bb190d3-4df5-4c42-9f13-865b015d07e0",
+      "event_title": "Detecting emotions through artificial intelligence? That is the objective of this new Toulouse laboratory",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "9ae388cad170a3210a0a4a0e83ec98d7",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Détecter les émotions grâce à l'intelligence artificielle ? C'est l'objectif de ce nouveau laboratoire toulousain",
+          "publisher": "L'Opinion Indépendante",
+          "url": "https://lopinion.com/amp/articles/actualite/36512_detecter-emotions-grace-intelligence-artificielle-objectif-nouveau-laboratoire-toulousain",
+          "published_at": "2026-12-11T14:11:03+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "a74497fc-8fae-4440-8faa-0bd98a633542",
+      "event_title": "Five Key Points for Using Artificial Intelligence on Dairy Farms",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "438f1e24c03355106ad14cf36288d5e6",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Five key points for using artificial intelligence on dairy farms",
+          "publisher": "Michigan Farm News",
+          "url": "https://www.michiganfarmnews.com/about/news-media/five-key-points-using-artificial-intelligence-dairy-farms",
+          "published_at": "2026-12-11T18:22:46+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "acd73457-b2b5-47b6-803f-4041006ba6ab",
+      "event_title": "Do You Know a Clanker? The Emerging Shape of U.S. AI Regulation",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c83447c0e90c68c75c89850dc95202c3",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
+          "publisher": "Galaxy",
+          "url": "https://www.galaxy.com/insights/research/trace-act-us-ai-regulation",
+          "published_at": "2026-12-11T21:14:51+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "ae658687-5c92-411d-ac22-56b75748d34b",
+      "event_title": "Turkey launches homegrown open-weight AI model",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "0cf678f59c08ef88fca7ad530f7ca41e",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Türkiye launches homegrown open-weight AI model",
+          "publisher": "Daily Sabah",
+          "url": "https://www.dailysabah.com/business/economy/turkiye-launches-homegrown-open-weight-ai-model",
+          "published_at": "2026-12-11T10:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "b01d3b17-93a2-4933-a5cc-d8ac9edb24ff",
+      "event_title": "Muse lands in Taiwan and Hong Kong: What can AI agents do? How can risks be prevented?",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "89b5073be99471d4da09b81bbb42f418",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？",
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp",
+          "published_at": "2026-12-11T10:19:21+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "b1c22c91-c37a-4c16-9351-c52c73a07a1d",
+      "event_title": "Artificial intelligence, our false companion in solitude",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "9d1e4575418df75f491066a2608ff6e2",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "L’intelligence artificielle, ce faux ami de nos solitudes",
+          "publisher": "Aleteia",
+          "url": "https://fr.aleteia.org/2026/12/11/lintelligence-artificielle-ce-faux-ami-de-nos-solitudes",
+          "published_at": "2026-12-11T10:06:52+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "b7e41352-9258-4928-8899-0b6403280e98",
+      "event_title": "When Artificial Intelligence Takes Up Arms",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "fa00adcc5de4e002fc4c6e17cbd03158",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Quand l'intelligence artificielle prend les armes",
+          "publisher": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/quand-l-intelligence-artificielle-prend-les-armes_8324658.html",
+          "published_at": "2026-12-11T06:53:44+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "b80b0abd-df5a-4952-8509-c92beb5f6584",
+      "event_title": "The use of artificial intelligence in the world of work remains still limited and superficial.",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "4069b87187f2e1e52735e83ae0a312de",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "L'usage de l'intelligence artificielle dans le monde du travail reste encore limité et superficiel",
+          "publisher": "Les Echos",
+          "url": "https://www.lesechos.fr/monde/enjeux-internationaux/lusage-de-lintelligence-artificielle-dans-le-monde-du-travail-reste-encore-limite-et-superficiel-2267553",
+          "published_at": "2026-12-11T16:16:41+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "bb7eaaab-2cf7-458e-8423-ec089d25181c",
+      "event_title": "The Beijing Huairou Comprehensive National Science Center’s Artificial Intelligence Meta-Space was officially launched, and the full-chain innovation ecosystem for AI for Science is accelerating.",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "4972c47d197653d3d6c706ec1d30a20d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "北京怀柔综合性国家科学中心人工智能元数空间正式发布，AI for Science全链条创新生态加速成势",
+          "publisher": "国际科技创新中心",
+          "url": "https://www.ncsti.gov.cn/kjdt/scyq/hrkxc/cqdt/202612/t20261211_269023.html",
+          "published_at": "2026-12-11T09:14:50+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "c1fa141e-95e6-46b2-a45e-2933368c7823",
+      "event_title": "A Global Beverage Leader Revs Up Retail Spending with Generative AI",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "fabbdb861f4018157a8e0ae356d25a7c",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Un leader mondial des boissons révolutionne ses dépenses commerciales de détail grâce à l'IA générative",
+          "publisher": "NTT Data",
+          "url": "https://www.nttdata.com/fr-fr/insights/case-studies/global-beverage-leader-transforms-trade-spend-with-genai",
+          "published_at": "2026-12-11T13:05:27+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "cc936ae3-3093-4092-be9f-21e1416bf8d1",
+      "event_title": "Artificial Intelligence: Only 6% of workers use it daily at work, according to the OECD",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "0bf9240922e4f5ef85156385fe5a0bdc",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle : seuls 6 % des actifs l’utilisent quotidiennement au travail, selon l’OCDE",
+          "publisher": "Europe 1",
+          "url": "https://www.europe1.fr/societe/intelligence-artificielle-seuls-6-des-actifs-lutilisent-quotidiennement-au-travail-selon-locde-1256096",
+          "published_at": "2026-12-11T13:06:45+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "cd3ff894-97f4-413e-b047-a27afd963fe9",
+      "event_title": "Iberdrola launches Energy AI Marketplace, an artificial intelligence platform to drive the transformation of the electricity sector",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "312a5134f172da81056755655d660ba6",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Iberdrola launches Energy AI Marketplace, an artificial intelligence platform to drive the transformation of the electricity sector",
+          "publisher": "Iberdrola",
+          "url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-launches-energy-ai-marketplace-artificial-intelligence-platform-drive-transformation-electricity-sector",
+          "published_at": "2026-12-11T13:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "cf294f63-d6c7-4329-a632-089019996772",
+      "event_title": "AI risks need checking before tech is deployed, not after | Letters",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "f5b08ac9846ee6d4ecad6d920b016e42",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "AI risks need checking before tech is deployed, not after | Letters",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
+          "published_at": "2026-12-11T18:36:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "cfd5f4f1-657f-4816-91e3-82a27c514e3b",
+      "event_title": "Google AI Policy Has 'Eroded Trust' With K-12 Schools, More Than 50 Education Groups Argue",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "3739fa8fd4e30a673ea9cac6170b55f1",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Google AI Policy Has 'Eroded Trust' With K-12 Schools, More Than 50 Education Groups Argue",
+          "publisher": "Education Week",
+          "url": "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12",
+          "published_at": "2026-12-11T00:30:26+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "dc4adc56-3ab7-4a80-8dc8-a9ee2fa1ba9a",
+      "event_title": "Between artificial intelligence and academic freedom: An observation on the academic opportunities in the Chinese mainland by a Hong Kong scholar — Overseas scholars’ trip to China — China University Forum",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "f628d76e7a99134cb854c8a804c95422",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "在人工智能与学术自由之间：一位香港学者的内地学术机遇观察——海外学者中国行——中国高校论坛",
+          "publisher": "学术桥",
+          "url": "https://www.acabridge.cn/overseas_college/qnlt/202612/t20261211_2806695.shtml",
+          "published_at": "2026-12-11T11:10:55+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "e2cead2d-efe7-4cd6-8057-e229494da720",
+      "event_title": "“Scientific Exploration in the Age of Artificial Intelligence and the Future of Youth” – Tsinghua Kebo Cultural Week Joint Forum",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "58b7f5bd9b2b6eb4d833a4a5023fce99",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "“人工智能时代的科学探索与青年未来”清华科博文化周联合论坛举行",
+          "publisher": "清华大学",
+          "url": "https://www.tsinghua.edu.cn/info/1660/129851.htm",
+          "published_at": "2026-12-11T08:20:38+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "ecb89c70-563f-4a52-9c8f-075cd7a24bc5",
+      "event_title": "Adhere to technological self-reliance and innovation, and drive the development of large-scale artificial intelligence models to reach new heights.",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a6d3a3f9d292a94b88596ea5e7593f97",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "坚持技术自立自强，推动人工智能大模型“摸高攀峰”",
+          "publisher": "上海国际人才网",
+          "url": "https://www.sh-italent.com/Article/202612/202612100033.shtml",
+          "published_at": "2026-12-11T03:27:27+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "edcf7f15-de7c-46ae-baae-d2ad91fcc646",
+      "event_title": "Tessera AI model provides an accessible way to view Earth",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "cd44a8b5f0ca8c3fd9851c4251a0f05d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Tessera AI model offers accessible way to view Earth",
+          "publisher": "ESA",
+          "url": "https://www.esa.int/pl/articles/about-us/directorates/earth-observation-programmes/copernicus/tessera-ai-model-offers-accessible-way-to-view-earth",
+          "published_at": "2026-12-11T01:48:32+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "ef02cdb3-2764-4e3d-bcde-5756a22a4f3d",
+      "event_title": "Artificial Intelligence: Sovereignty through Research",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "ec99e92fe2ff9e40e67dea18fa2254cb",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle : la souveraineté par la recherche",
+          "publisher": "Les Echos",
+          "url": "https://www.lesechos.fr/idees-debats/editos-analyses/intelligence-artificielle-la-souverainete-par-la-recherche-2267552",
+          "published_at": "2026-12-11T16:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f05ae4fa-6903-4c8c-b54d-1141f1f35561",
+      "event_title": "Fears of artificial intelligence causing markets to crash",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "d2dc273d54823c79479b906ef923eaf3",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial intelligence fears causing markets to tumble",
+          "publisher": "CityNews Vancouver",
+          "url": "https://vancouver.citynews.ca/video/2026/12/11/artificial-intelligence-fears-causing-markets-to-tumble",
+          "published_at": "2026-12-11T23:21:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f211147a-7898-4893-b155-d3a2f9158419",
+      "event_title": "Sichuan Youth Artificial Intelligence College was officially established.",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "04fc17104adcd976ca747a22b5ed623c",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "四川青少年人工智能学院正式揭牌成立",
+          "publisher": "中国科技网",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/11/content_628608.html",
+          "published_at": "2026-12-11T10:23:28+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f2a21124-7f38-4658-a0e7-c3d5480e246a",
+      "event_title": "Do you think artificial intelligence is an existential threat to humanity?",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a5f580438e06445a3f3096152818b88d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Do you think artificial intelligence is an existential threat to humanity?",
+          "publisher": "Castanet",
+          "url": "https://www.castanet.net/news/Poll/640776/Do-you-think-artificial-intelligence-is-an-existential-threat-to-humanity",
+          "published_at": "2026-12-11T02:30:39+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f65d001f-ab4b-4980-9e96-59fefd19cfac",
+      "event_title": "Stolen Books and Artificial Intelligence: Dutch Authors Sue Meta",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "6a27922d274c7502f7699db3d19674fe",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Livres piratés et intelligence artificielle : les auteurs néerlandais assignent Meta",
+          "publisher": "ActuaLitté.com",
+          "url": "https://actualitte.com/article/135827/droit-justice/livres-pirates-et-intelligence-artificielle-les-auteurs-neerlandais-assignent-meta",
+          "published_at": "2026-12-11T09:49:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f99b9093-ec3b-49e7-a635-a923b626e47c",
+      "event_title": "OpenAI Unveils New Astra AI Model Following Backlash to Previous Update",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "6f14c687fdb4e057c538712f34fd4140",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+          "published_at": "2026-12-11T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "fd43b0c2-655c-42d6-9ed6-792c91d5ecfb",
+      "event_title": "[Xinhua Analysis] Further stimulating the vitality of the artificial intelligence industry; institutional guarantees for beneficial technology development",
+      "event_summary": null,
+      "event_date": "2026-12-11",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "00fc08f137b4af1929ec28d19b79427f",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "【新华解读】进一步激发人工智能产业活力 制度保障科技向善",
+          "publisher": "东方财富网",
+          "url": "https://finance.eastmoney.com/a/202612113953847613.html",
+          "published_at": "2026-12-11T14:58:37+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "08122438-5215-4d45-a47d-6f24aeeed69b",
+      "event_title": "AI model creates genetic neighborhoods to guide personalized cancer care",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "b5a536ac2834e64fc34ad5fa8931cb5d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "AI model creates genetic neighborhoods to guide personalized cancer care",
+          "publisher": "News-Medical",
+          "url": "https://www.news-medical.net/news/20261210/AI-model-creates-genetic-neighborhoods-to-guide-personalized-cancer-care.aspx",
+          "published_at": "2026-12-10T18:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "0bc47ed4-e2b3-4d43-abd4-7507345110d6",
+      "event_title": "[上观 News] 5,401 teams, 34,000 people participated in the competition; 31 \"champions\" were determined at Xuhui",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "fc9697ace050f168f5dde477b47fdd2e",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "【上观新闻】5401支团队、3.4万人揭榜，人工智能擂台赛在徐汇决出31个“擂主”",
+          "publisher": "同济大学新闻网",
+          "url": "https://news.tongji.edu.cn/info/1006/97469.htm",
+          "published_at": "2026-12-10T07:47:37+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "19fd21b7-d8b7-4b47-95f5-20895404820b",
+      "event_title": "Agents of Change: The Current State of Artificial Intelligence Policy",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "55a80c98ace86db14de225802f6fc696",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Agents of Change: The Current State of Artificial Intelligence Policy",
+          "publisher": "House Judiciary Committee Republicans | (.gov)",
+          "url": "https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy",
+          "published_at": "2026-12-10T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "2f772307-e2b7-4460-a2f5-aca4337870aa",
+      "event_title": "South Asian employers’ organizations explore artificial intelligence solutions",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c2851804045c458ccf273e98df18e273",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "South Asian employers’ organizations explore artificial intelligence solutions",
+          "publisher": "International Labour Organization",
+          "url": "https://www.ilo.org/resource/news/south-asian-employers%E2%80%99-organizations-explore-artificial-intelligence",
+          "published_at": "2026-12-10T20:38:52+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "41f505fc-701e-4ef1-ace7-15b00cde8b2d",
+      "event_title": "Challenges, Practices, and Recommendations for AI Risk Governance",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c45b65b14ce414cbbd2b59a5a0970506",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "人工智能风险治理的挑战、实践与建议",
+          "publisher": "安全内参",
+          "url": "https://www.secrss.com/articles/96460",
+          "published_at": "2026-12-10T12:10:03+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "48378fd1-f21d-40ed-b180-ac22fb5794c0",
+      "event_title": "Washington State Leaders Call for AI Regulation Amid Encryption Scare",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "35fae8bcb6f211f74974abd9913b7c97",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Washington state leaders call for AI regulation amid encryption scare",
+          "publisher": "KUOW",
+          "url": "https://www.kuow.org/technology/2026-12-10/washington-state-leaders-call-for-ai-regulation-amid-encryption-scare",
+          "published_at": "2026-12-10T21:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "489a9b2c-2dea-4266-8d64-93f6e3a7a948",
+      "event_title": "FAU Launches AI+X Undergraduate Degrees, Bringing Artificial Intelligence Expertise to High-Demand Disciplines",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "131f6bc14c34fdf332f60df9d4926194",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "FAU Launches AI+X Undergraduate Degrees, Bringing Artificial Intelligence Expertise to High-Demand Disciplines",
+          "publisher": "Florida Atlantic University",
+          "url": "https://www.fau.edu/news/2026/aixdegrees/index.php",
+          "published_at": "2026-12-10T17:16:47+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "4f9d052c-b822-4f92-95f8-514557cd42c3",
+      "event_title": "The Central Economic Work Conference mentioned \"artificial intelligence\" three times: related to employment, industry, and security.",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "f7822ba3f6d4794d6f33267841819fee",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "中央经济工作会议三提“人工智能”：涉及就业、产业、安全",
+          "publisher": "21财经",
+          "url": "https://m.21jingji.com/article/20261210/herald/8565d3ee369b186411143a945c410476.html",
+          "published_at": "2026-12-10T15:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "506efc5c-64d4-43e8-b9cd-299e75bc75dc",
+      "event_title": "Drones, robots, artificial intelligence: how technology is transforming war in Ukraine",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "27fa936c3da1a144247b5bb55cacad34",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine",
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html",
+          "published_at": "2026-12-10T16:59:02+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "58d83f17-8c63-4ff9-855d-da81875d0199",
+      "event_title": "Palantir CEO Alex Karp warns that one AI model to rule them all would be 'disastrous' for the US",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "2ee064982ec96c314875a649d8170ff0",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
+          "publisher": "Yahoo Finance UK",
+          "url": "https://uk.finance.yahoo.com/news/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html",
+          "published_at": "2026-12-10T23:03:49+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "5db45b94-29b0-44be-b853-6a8031bd2937",
+      "event_title": "Quebec takes action to combat deepfakes. A co...",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "881d68e6779d14ee2a86e3c91f61556a",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Le Québec agit pour faire face au deepfake.. Un co...",
+          "publisher": "arabcanadanews.ca",
+          "url": "https://arabcanadanews.ca/fr/article/le-quebec-agit-pour-faire-face-au-deepfake-un-comite-dexperts-etudie-le-contenu-sexuel-falsifie-et-la-fraude-par-intelligence-artificielle",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "656260e0-2aae-4e01-b932-b683e9808d40",
+      "event_title": "Generative A.I. (yawn)",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "2a0c97aebcf3ea8fb53ab8d397ed5fd1",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Generative A.I. (yawn)",
+          "publisher": "The College Voice",
+          "url": "https://thecollegevoice.org/2026/12/10/generative-a-i-yawn",
+          "published_at": "2026-12-10T23:53:08+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "65a850d5-6411-43d3-9015-240137c73c4f",
+      "event_title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a4b6373454188fdf11f7ed8333e99b5b",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks",
+          "publisher": "C-SPAN",
+          "url": "https://www.c-span.org/program/house-committee/cybersecurity-executives-testify-on-us-readiness-for-artificial-intelligence-based-attacks/688826",
+          "published_at": "2026-12-10T17:02:58+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "74ad2e50-d2af-422b-b8ee-ef6b1839d05a",
+      "event_title": "Artificial Intelligence: Emmanuel Macron Calls on the Army to Adapt to the \"Fifth Age of War",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 2,
+      "sources": [
+        {
+          "article_id": "ab3551cf09977acbb6abb9a6aa64736d",
+          "canonical": false,
+          "similarity_score": 0.8821,
+          "headline": "Intelligence artificielle, robotisation : Emmanuel Macron met en garde contre tout retard pris au « cinquième âge de la guerre »",
+          "publisher": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/intelligence-artificielle-robotisation-emmanuel-macron-met-en-garde-contre-tout-retard-pris-au-cinquieme-age-de-la-guerre-20261210",
+          "published_at": "2026-12-10T17:37:06+00:00"
+        },
+        {
+          "article_id": "3e4b77b6fe70501b877ef7f73efdf6aa",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle : Emmanuel Macron appelle l'armée à s'adapter au « cinquième âge de la guerre",
+          "publisher": "Les Echos",
+          "url": "https://www.lesechos.fr/monde/europe/intelligence-artificielle-emmanuel-macron-appelle-larmee-a-sadapter-au-cinquieme-age-de-la-guerre-2267338",
+          "published_at": "2026-12-10T17:00:02+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "82bd9a6a-9c00-4041-b3ab-4d09df329166",
+      "event_title": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a88c7e931071ed6e9d2d1ae43976bd47",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators",
+          "publisher": "UConn Today",
+          "url": "https://today.uconn.edu/2026/12/new-graduate-class-on-artificial-intelligence-to-culminate-in-students-offering-policy-recommendations-to-state-legislators",
+          "published_at": "2026-12-10T13:51:54+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "881ef940-e116-45e6-a219-19ffbde1c08d",
+      "event_title": "Artificial intelligence poses an existential risk to humanity, Mark Carney says",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a4a7b025731dff8cafd285a3aa22adc3",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial intelligence poses an existential risk to humanity, Mark Carney says",
+          "publisher": "Toronto Star",
+          "url": "https://www.thestar.com/politics/federal/artificial-intelligence-poses-an-existential-risk-to-humanity-mark-carney-says/article_98439cd2-3cdc-4919-8f5f-88ff4badab1e.html",
+          "published_at": "2026-12-10T22:40:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "8d5d4c2d-d3d3-4efa-b1ef-31ceb94855d7",
+      "event_title": "Carney warns of the danger of the intellig...",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "2e21abc1a1131deebe85317e2bdd496c",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Carney met en garde contre le danger de l'intellig...",
+          "publisher": "arabcanadanews.ca",
+          "url": "https://arabcanadanews.ca/fr/article/carney-met-en-garde-contre-le-danger-de-lintelligence-artificielle-pour-lhumanite-et-appelle-a-une-cooperation-internationale-pour-garantir-sa-securite",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "908e14af-7814-4cde-afe4-0c825c72551b",
+      "event_title": "The Bookseller launches industry-wide survey on artificial intelligence",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "7447a82c353cb6745e700f46158e5041",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "The Bookseller launches industry-wide survey on artificial intelligence",
+          "publisher": "The Bookseller",
+          "url": "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence",
+          "published_at": "2026-12-10T12:40:20+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "a1815a59-35d4-40ea-a47b-8df2c1af97f7",
+      "event_title": "How can companies use their documents without compromising data security?",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "350ce96329deb40a7e4af97657c74100",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "GED et intelligence artificielle : comment les entreprises peuvent-elles exploiter leurs documents sans compromettre la sécurité de leurs données ?",
+          "publisher": "Futura, le média qui explore le monde",
+          "url": "https://www.futura-sciences.com/tech/questions-reponses/internet-ged-intelligence-artificielle-entreprises-peuvent-elles-exploiter-leurs-documents-compromettre-securite-leurs-donnees-26824",
+          "published_at": "2026-12-10T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "a32ddcd6-8211-408c-904d-d76d7fae1c86",
+      "event_title": "Montgomery County parents, students push back against proposed AI policy in schools",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a7251f0ee1dedaf94a8f96bc0aa2ce0b",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Montgomery County parents, students push back against proposed AI policy in schools",
+          "publisher": "WUSA9",
+          "url": "https://www.wusa9.com/article/news/education/montgomery-county-parents-students-push-back-against-proposed-ai-policy-in-schools-artificial-intelligence-maryland/65-04e0ca2c-8535-4dca-a7f3-b6e0e6f4adba",
+          "published_at": "2026-12-10T21:51:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "add63db4-f1c4-4390-8c2e-56a481816cf3",
+      "event_title": "NextLM launches Savant 4.0, an AI model that helps eliminate guesswork in business prospecting",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a1f082944f1235ac89805dffc5b4ca87",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "NextLM launches Savant 4.0, an AI model that helps take guesswork out of business prospecting",
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting",
+          "published_at": "2026-12-10T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "b877c410-56db-4fc5-8275-06f6071b1e96",
+      "event_title": "Governor Spanberger Unveils AI Regulation Legislation Package",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 2,
+      "sources": [
+        {
+          "article_id": "f78fb3bd82a86d48d70625029b57c86b",
+          "canonical": false,
+          "similarity_score": 0.8069,
+          "headline": "Gov. Spanberger announces AI regulation and safety agenda",
+          "publisher": "WSLS",
+          "url": "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation",
+          "published_at": "2026-12-10T20:57:27+00:00"
+        },
+        {
+          "article_id": "b03fe29d88fb1741aa9284e03d337dde",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Gov. Spanberger reveals AI regulation legislation package",
+          "publisher": "WDBJ7",
+          "url": "https://www.wdbj7.com/2026/12/10/gov-spanberger-reveals-ai-regulation-legislation-package",
+          "published_at": "2026-12-10T18:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "b97ab822-6d96-47b8-b04f-c9678a98d620",
+      "event_title": "False Eyes: Real vs. Fake in the Age of AI",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "21cfbc1c59ce6f4327a97946bc9a2cb3",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Lying eyes: Real versus fake in era of AI",
+          "publisher": "Brantford Expositor",
+          "url": "https://www.brantfordexpositor.ca/news/lying-eyes-real-versus-fake-in-era-of-ai",
+          "published_at": "2026-12-10T22:01:20+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "c222d64d-a9ff-46fc-95ed-a905cdec09ba",
+      "event_title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "0850250455f22e1ed37cf72ddafec712",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+          "published_at": "2026-12-10T19:01:31+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "c53a8a38-d11b-47e9-96de-6a6a6a6f02f1",
+      "event_title": "AI Model Predicts Chemotherapy Benefit in Node-Negative Breast Cancer",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "98588e53710a6a17629c880ec1e813cb",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "AI Model Predicts Chemotherapy Benefit in Node-Negative Breast Cancer",
+          "publisher": "The American Journal of Managed Care",
+          "url": "https://www.ajmc.com/view/ai-model-predicts-chemotherapy-benefit-in-node-negative-breast-cancer",
+          "published_at": "2026-12-10T19:55:25+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "cfad47e2-7786-466a-9a84-d40a56a276df",
+      "event_title": "AI-powered cyberattacks are intensifying worldwide.",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "b4c957732bbfa93e1a7335610c30aa8f",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Les cyberattaques dopées à l’intelligence artificielle s’intensifient dans le monde",
+          "publisher": "سانا",
+          "url": "https://sana.sy/fr/miscellaneous/2347585",
+          "published_at": "2026-12-10T21:20:16+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f1af324b-f4ee-42ab-b9cf-068bead645a0",
+      "event_title": "The China-Indonesia Artificial Intelligence Application Cooperation Center was launched in Jakarta",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 3,
+      "sources": [
+        {
+          "article_id": "8d8659b6bac40eea9204f305895e1fbb",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "中国－印尼人工智能应用合作中心在雅加达启动",
+          "publisher": "新华网",
+          "url": "https://www.news.cn/20261210/a7a5799d71234829bb0fee5007c52f17/c.html",
+          "published_at": "2026-12-10T09:00:11+00:00"
+        },
+        {
+          "article_id": "e2c80dffc9f6320cd4880003f1d0e9d2",
+          "canonical": false,
+          "similarity_score": 0.9942,
+          "headline": "中国—印尼人工智能应用合作中心在雅加达启动",
+          "publisher": "人民日报",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196020.html",
+          "published_at": "2026-12-12T06:16:06+00:00"
+        },
+        {
+          "article_id": "78ef34a3ce451c27c2a126a89f0f315a",
+          "canonical": false,
+          "similarity_score": 0.9931,
+          "headline": "中国－印尼人工智能应用合作中心在雅加达启动",
+          "publisher": "光明网",
+          "url": "https://news.gmw.cn/2026-12/11/content_39148375.htm",
+          "published_at": "2026-12-10T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f2194dce-033d-44d3-923b-b9d02842461d",
+      "event_title": "“AI Creates·Intelligence Unleashes the Future” The sixth “Haiju Yingcai” Global Innovation and Entrepreneurship Conference special event was held",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "7ff82a0004f3450d67bdfdb93f2ed8ca",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "“AI才创·智启未来” 第六届“海聚英才”全球创新创业大会专场活动举行",
+          "publisher": "上海国际人才网",
+          "url": "https://www.sh-italent.com/Article/202612/202612100026.shtml",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f72d4e5d-2694-4382-b601-d557b7bd8867",
+      "event_title": "Google Analytics Now Includes Search Console Generative AI Metrics",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "d646ad9afe46938faf105257c7e4d5b8",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Google Analytics Now Has Search Console Generative AI Metrics",
+          "publisher": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+          "published_at": "2026-12-10T20:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "fb1ef7d7-83f8-4752-8922-1430eec436be",
+      "event_title": "Artificial Intelligence in Fintech: U.S. Legal and Regulatory Perspectives",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "c7a65f305d37f4faee76848f2ca396b1",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
+          "publisher": "JD Supra",
+          "url": "https://www.jdsupra.com/legalnews/artificial-intelligence-in-fintech-us-3611518",
+          "published_at": "2026-12-10T21:08:47+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "fbe5f0bb-8b16-483e-800a-5db725f17998",
+      "event_title": "Focusing on the construction of the artificial intelligence ecosystem, the Municipal Economic Informatization Commission conducts research on Zhangjiang Artificial Intelligence Town.",
+      "event_summary": null,
+      "event_date": "2026-12-10",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "95d242f957862d4d68d02b2e07a63d95",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "聚焦人工智能生态建设 市经济信息化委调研张江人工智能小镇",
+          "publisher": "上海国际人才网",
+          "url": "https://www.sh-italent.com/Article/202612/202612100029.shtml",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "09665462-f14e-47f4-bfd5-20f949aecae7",
+      "event_title": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "a43a88444eb2b1671d934b83ed10eb24",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning",
+          "publisher": "Modern War Institute -",
+          "url": "https://mwi.westpoint.edu/what-a-year-experimenting-with-artificial-intelligence-taught-us-about-the-art-of-military-planning",
+          "published_at": "2026-12-09T11:51:36+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "09bc07d3-1fee-4a8b-9a44-6d133fd1eb9a",
+      "event_title": "Artificial intelligence must assist public service workers — not replace them | Opinion",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "3a4bfc55fc0329678a3a803f88d379cd",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Artificial intelligence must help public service workers — not replace them | Opinion",
+          "publisher": "Ottawa Citizen",
+          "url": "https://ottawacitizen.com/opinion/artificial-intelligence-must-help-public-servants-not-replace-them",
+          "published_at": "2026-12-09T18:04:34+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "0f0016b9-951e-4acf-86dc-17c632139272",
+      "event_title": "Family claims ChatGPT caused their son's death; doctors warn that using artificial intelligence is risky",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "dfc926bd2daf5ec63251be16211ebd57",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "家属指ChatGPT致儿子死亡 医生警告使用人工智能有风险",
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/simp",
+          "published_at": "2026-12-09T09:07:21+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "174a4cd7-12d8-410e-a699-d10ad97d5ef2",
+      "event_title": "[Science and Technology Daily] Focuses on Artificial Intelligence Driving High-Quality Development: The Third “Beijing-Shanghai Forum” Held at Renmin University of China",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e5f1ab204c3c9c6e3b7732ac8bd08ec2",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "[科技日报]聚焦人工智能赋能高质量发展 第三届“京沪论坛”在中国人民大学举办",
+          "publisher": "人大新闻网",
+          "url": "https://news.ruc.edu.cn/2130460941837611010.html",
+          "published_at": "2026-12-09T07:00:15+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "228fe647-84ba-4de9-8d73-7484d8fb1a42",
+      "event_title": "“Waking up” data helps the AI entity break out of its confines—visiting the National Artificial Intelligence Pilot Project Base (Medical)·Beijing",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "154fe0742bbd40fb7189877ce76b873a",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "“唤醒”数据 让智能体走出院墙——探访国家人工智能应用中试基地（医疗）·北京",
+          "publisher": "北京市人民政府门户网站",
+          "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261209_4978326.html",
+          "published_at": "2026-12-09T02:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "86d83a7e-2197-4eb1-ad05-d51fa0d0f253",
+      "event_title": "Tech bros need to see the sense in AI regulation or risk losing it all",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "1a886e44828e46fd0279293745a2a973",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Tech bros need to see the sense in AI regulation or risk losing it all",
+          "publisher": "The National",
+          "url": "https://www.thenationalnews.com/opinion/comment/2026/12/09/tech-bros-need-to-see-the-sense-in-ai-regulation-or-risk-losing-it-all",
+          "published_at": "2026-12-09T06:27:55+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "97e65f64-5c6b-4aa0-b147-30c815ac770c",
+      "event_title": "Selling Our Humanity to Artificial Intelligence",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e887505b28a74ab1040d4148003ab811",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Trading Away Our Humanity to Artificial Intelligence",
+          "publisher": "The Intercept",
+          "url": "https://theintercept.com/2026/12/09/humanity-artificial-intelligence",
+          "published_at": "2026-12-09T11:04:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "a63abd80-f296-4b90-be85-ca923c3b2369",
+      "event_title": "Generative AI decodes structural fingerprints in quantum materials",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "1a5409fcb188fe8b6235b6c71e4b838b",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Generative AI decodes structural fingerprints in quantum materials",
+          "publisher": "Phys.org",
+          "url": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
+          "published_at": "2026-12-09T15:40:12+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "aeb0bcf0-5dd2-4dd7-b8b6-445fe7aa31a1",
+      "event_title": "Artificial Intelligence: The CIA Ready to Use Its Secrets for the Benefit of American Giants",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "252821a03bbe249d9ac4dd6f646379f9",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle : la CIA prête à mettre ses secrets au service des géants américains",
+          "publisher": "L'Express",
+          "url": "https://www.lexpress.fr/economie/high-tech/intelligence-artificielle-la-cia-prete-a-mettre-ses-secrets-au-service-des-geants-americains-BWAINUNVRNHEVLKTVZASYLCK34",
+          "published_at": "2026-12-09T16:45:59+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "c19bff5b-2694-4038-9312-1a476c53440c",
+      "event_title": "Turkey to launch BILGE, its domestic open-source AI model family",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 2,
+      "sources": [
+        {
+          "article_id": "8e18c2bb566e8133300de9e705dffd48",
+          "canonical": false,
+          "similarity_score": 0.716,
+          "headline": "Turkish AI model family BİLGE to debut on Dec 11",
+          "publisher": "Hürriyet Daily News",
+          "url": "https://www.hurriyetdailynews.com/turkish-ai-model-family-bilge-to-debut-on-dec-11-230388",
+          "published_at": "2026-12-10T06:02:39+00:00"
+        },
+        {
+          "article_id": "7ed626c61c2da4d11633b10004ac0851",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Türkiye to launch BILGE, its domestic open source AI model family",
+          "publisher": "Daily Sabah",
+          "url": "https://www.dailysabah.com/business/tech/turkiye-to-launch-bilge-its-domestic-open-source-ai-model-family",
+          "published_at": "2026-12-09T10:12:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "c3cecb94-e5e4-48b0-9a0c-26c28bcb2d18",
+      "event_title": "Nicola Jennings on artificial intelligence – cartoon",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "3294fc2c4b5d1cf8f6c28fed830fad32",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Nicola Jennings on artificial intelligence – cartoon",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/09/nicola-jennings-artificial-intelligence-cartoon",
+          "published_at": "2026-12-09T17:34:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "c580c303-0e35-4a91-8dae-25036b2aba01",
+      "event_title": "UN Human Rights Chief Urges AI Regulation Amid Growing Risk Concerns",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "925425b746056df831095d474882570b",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "UN human rights chief urges AI regulation amid growing risk concerns",
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-2026-12-09",
+          "published_at": "2026-12-09T09:44:41+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "d059caca-ed25-483b-9fe4-4fe39d1cb3af",
+      "event_title": "Artificial Intelligence: The Myth of European Sovereignty",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "5a2dc86d78eb94fafd35dbe29225fe60",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Intelligence artificielle : le mythe de la souveraineté européenne",
+          "publisher": "Radio France",
+          "url": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/l-intelligence-artificielle-le-mythe-de-la-souverainete-europeenne-5714693",
+          "published_at": "2026-12-09T06:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "e193fbd2-aaf3-4885-baf3-f261cc4209ea",
+      "event_title": "We must deliberately choose to say goodbye to artificial intelligence",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "07ddca27a542b47177899e7206f8a43a",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "« Il faut faire le choix délibéré de dire adieu à l’intelligence artificielle »",
+          "publisher": "La Croix",
+          "url": "https://www.la-croix.com/a-vif/il-faut-faire-le-choix-delibere-de-dire-adieu-a-l-intelligence-artificielle-20261209",
+          "published_at": "2026-12-09T11:17:03+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "e2f5f277-f02a-4964-a32e-03d1cbbf34a9",
+      "event_title": "Green Info - Artificial Intelligence: The Great Fear of Banks",
+      "event_summary": null,
+      "event_date": "2026-12-09",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "89533ba0179fe88cb8e3618678cb1dcb",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Info éco - Intelligence artificielle : la grande peur des banques",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261209-intelligence-artificielle-la-grande-peur-des-banques",
+          "published_at": "2026-12-09T09:34:30+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "1ab36ecf-0847-492d-a584-c8494f581048",
+      "event_title": "After Generative AI and Agentive AI, Here Comes Physical AI",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "934f1b7d8c7838d2ecc9d2f49d424939",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Après l’IA générative et agentique, voici l’IA physique",
+          "publisher": "L’actualité",
+          "url": "https://lactualite.com/techno/apres-lia-generative-et-agentique-voici-lia-physique",
+          "published_at": "2026-12-08T14:23:58+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "460c4199-de8a-4db9-9cb3-7200c24c9b2a",
+      "event_title": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "6cf3b1b326d8e508ac61e114750b82d2",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
+          "publisher": "ABC7 Bay Area",
+          "url": "https://abc7news.com/post/california-bill-strengthen-artificial-intelligence-guardrails-lawmakers-aim-slow-development-improving-ai/20130433",
+          "published_at": "2026-12-08T06:18:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "8d00e085-7eaf-443e-a36b-66860f678bae",
+      "event_title": "Generative AI and Remote Work: The Rayman Remake Hides a Message Against Ubisoft",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "822b1e8c8816d86694393cdc91a93f6b",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+          "publisher": "next.ink",
+          "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft",
+          "published_at": "2026-12-08T16:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "955189a1-048f-4d86-8935-f8c25776061d",
+      "event_title": "Generative AI Copyright: Law and Litigation",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "fee048a37e5c53ead45abcfe8f9a4ee9",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Generative AI Copyright: Law & Litigation",
+          "publisher": "AIMultiple",
+          "url": "https://aimultiple.com/generative-ai-copyright",
+          "published_at": "2026-12-08T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "971ea6a6-142f-4de3-a9b4-b49cfee29615",
+      "event_title": "How does AI accelerate the illegal distribution of \"GTA VI\" on computers?",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "5d0ba72fe75c9986cff7c4521968559a",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Comment l’IA accélère-t-elle le portage illégal de «GTA VI» sur ordinateurs?",
+          "publisher": "Le Devoir",
+          "url": "https://www.ledevoir.com/culture/ecrans/1030748/comment-ia-accelere-elle-portage-illegal-gta-vi-ordinateurs",
+          "published_at": "2026-12-08T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "ce247484-db2b-49f5-92b2-370a9e06c6f2",
+      "event_title": "For Microsoft, the automation of AI development must be prohibited",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "01bda53e6fd009e8873a2a76ce3e443d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Pour Microsoft, l’automatisation du développement de l’IA doit être interdite",
+          "publisher": "Le Devoir",
+          "url": "https://www.ledevoir.com/economie/techno/1031087/microsoft-automatisation-developpement-ia-doit-etre-interdite",
+          "published_at": "2026-12-08T17:42:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "d09f0cce-6ffc-45bf-8ccc-91691eb366f3",
+      "event_title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "7c7bbf45c771cad46d880f584e5809e9",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+          "published_at": "2026-12-08T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f69cfc68-bb12-41a7-9795-f54b8ecb7be8",
+      "event_title": "Microsoft Seeks Government Restrictions on AI Model Development",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "8c9769b72037741d9fc16980f820a0a4",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Watch Microsoft (MSFT) Seeks Government Limits on AI Model Development",
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video",
+          "published_at": "2026-12-08T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "f8d57f2f-fdf8-4e51-9a9f-9ead0f268210",
+      "event_title": "Google Launches Updated AI Model for Image Generation and Editing",
+      "event_summary": null,
+      "event_date": "2026-12-08",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e7b96ee65cc5cbcb011b2393f9decf3f",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Google Debuts Updated AI Model for Generating, Editing Images",
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
+          "published_at": "2026-12-08T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "09aedb0b-1dfd-4e86-ae32-daa95472c8ec",
+      "event_title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+      "event_summary": null,
+      "event_date": "2026-12-07",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "d91b871b2958779a0006b18b3cfc09ff",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+          "publisher": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/AVGO/pressreleases/9176386/not-nvidia-not-broadcom-this-is-the-artificial-intelligence-ai-chip-stock-wall-street-is-underestimating-for-2027",
+          "published_at": "2026-12-07T22:29:44+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "3ae8eb0e-8164-4b88-8edc-70c16b214950",
+      "event_title": "Va. General Assembly embraces flexible approach for AI regulation",
+      "event_summary": null,
+      "event_date": "2026-12-07",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "7be127c2a97d66ace24a111d6af5579f",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Va. General Assembly embraces flexible approach for AI regulation",
+          "publisher": "Virginia Mercury",
+          "url": "https://virginiamercury.com/2026/12/07/virginia-lawmakers-embrace-flexible-approach-for-ai-regulation",
+          "published_at": "2026-12-07T10:29:07+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "73a66624-d54c-4e9d-9d58-0e5a21b5b0fe",
+      "event_title": "American AI giants Palantir and Anduril enter the global top 100 weapons manufacturers list, amid record sales",
+      "event_summary": null,
+      "event_date": "2026-12-07",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "e0a36817f2b327d33e5f31e47ef47643",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Les géants américains de l’intelligence artificielle Palantir et Anduril intègrent le classement mondial des 100 premiers fabricants d’armes, sur fond de ventes record",
+          "publisher": "BFM",
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/les-geants-americains-de-l-intelligence-artificielle-palantir-et-anduril-integrent-le-classement-mondial-des-100-premiers-fabricants-d-armes-sur-fond-de-ventes-record_AD-202612070440.html",
+          "published_at": "2026-12-07T11:30:25+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "9211dbbe-8e3e-4b96-a06d-1b4b6a8b8252",
+      "event_title": "Will AI break encryption systems? US NSA plans new restrictions, and many giants have stopped research!",
+      "event_summary": null,
+      "event_date": "2026-12-07",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "0e8bc41b3b329ba18b76c5888e242ce2",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "AI或将攻破加密体系？美国安局拟出台限制新规，多家巨头叫停研究！",
+          "publisher": "财联社",
+          "url": "https://www.cls.cn/detail/2554250",
+          "published_at": "2026-12-07T00:12:00+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "dae22439-f5c8-41a1-860e-47e01e118e2f",
+      "event_title": "What the Blue Wave Means for AI Policy",
+      "event_summary": null,
+      "event_date": "2026-12-07",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "63d5ffab883dca5c88c32014d1bdd32c",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "What the Blue Wave Means for AI Policy",
+          "publisher": "Lawfare",
+          "url": "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
+          "published_at": "2026-12-07T13:41:07+00:00"
+        }
+      ]
+    },
+    {
+      "event_id": "e81bb36c-3b96-4b5f-aa4b-2899b4c7ccb9",
+      "event_title": "Interac reports an AI-orchestrated cyberattack",
+      "event_summary": null,
+      "event_date": "2026-12-07",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "548676a259b845d1722d0c1aabe90f1d",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "Interac signale une cyberattaque orchestrée par l’intelligence artificielle",
+          "publisher": "La Presse",
+          "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-07/interac-signale-une-cyberattaque-orchestree-par-l-intelligence-artificielle.php",
+          "published_at": "2026-12-07T17:28:51+00:00"
+        }
+      ]
+    },
     {
       "event_id": "0029ba9f-26a6-472c-b395-0b07eac57dff",
       "event_title": "Wang Jun, Deputy Consul General, attended the international conference on “Media Transformation in the Era of Artificial Intelligence”",
@@ -394,6 +3346,27 @@
       ]
     },
     {
+      "event_id": "19173fa8-8fd7-460c-9a2c-7ba3c5545c31",
+      "event_title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "event_summary": null,
+      "event_date": "2026-12-05",
+      "first_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
+      "cluster_confidence": null,
+      "article_count": 1,
+      "sources": [
+        {
+          "article_id": "5c77d82f12d5ea516aadd129521aac50",
+          "canonical": true,
+          "similarity_score": 1.0,
+          "headline": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "publisher": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "published_at": "2026-12-05T18:12:00+00:00"
+        }
+      ]
+    },
+    {
       "event_id": "1d0ef477-d8ce-4b31-ac96-f99841f1b5bd",
       "event_title": "Tech companies generated $32.8 billion in revenue in Quebec, according to Aviseo.",
       "event_summary": null,
@@ -452,7 +3425,7 @@
           "headline": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence)",
           "publisher": "The Guardian",
           "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-          "published_at": "2026-12-05T18:45:00+00:00"
+          "published_at": "2026-12-06T22:33:00+00:00"
         },
         {
           "article_id": "ce21a789fb4118f3338e181542b14be8",
@@ -753,9 +3726,9 @@
       "event_summary": null,
       "event_date": "2026-12-04",
       "first_seen_at": "2026-12-06T23:49:25.429325+00:00",
-      "last_seen_at": "2026-12-06T23:49:25.429325+00:00",
+      "last_seen_at": "2026-12-13T15:10:25.146138+00:00",
       "cluster_confidence": null,
-      "article_count": 1,
+      "article_count": 2,
       "sources": [
         {
           "article_id": "84ffe18f66651ff036b6409acff7ce3d",
@@ -765,6 +3738,15 @@
           "publisher": "人民日报",
           "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/04/content_30194645.html",
           "published_at": "2026-12-04T08:00:00+00:00"
+        },
+        {
+          "article_id": "ab44667594641967f23752123a325ae4",
+          "canonical": false,
+          "similarity_score": 0.7487,
+          "headline": "联合国机构与政企学界齐聚香港共话AI治理",
+          "publisher": "新华网",
+          "url": "http://www.news.cn/20261210/eb096da5d7e04dfd80be9784c5305960/c.html",
+          "published_at": "2026-12-10T12:03:10+00:00"
         }
       ]
     },
