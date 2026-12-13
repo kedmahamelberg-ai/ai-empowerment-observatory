@@ -1,20 +1,20 @@
 {
   "meta": {
     "version": "public_insights_v4_release_bound",
-    "generated_at": "2026-12-13T16:32:38.367075Z",
+    "generated_at": "2026-12-13T20:34:22.635465Z",
     "release_id": "2026-W50",
-    "release_revision": 1,
-    "classification_run_id": "92ef1373-4237-4f06-b9ac-601426002bf0",
+    "release_revision": 2,
+    "classification_run_id": "5857000c-3a0d-48c7-8b21-f48e944dfc27",
     "collection_run_id": "b8dfa69e-ebd5-4d86-a28c-144021689f1d",
     "observation_start": "2026-12-07",
     "observation_end": "2026-12-13",
     "source_of_truth": "/data/analysis/current.json",
-    "coverage_units": 77,
-    "event_units": 73,
+    "coverage_units": 78,
+    "event_units": 74,
     "extra_coverage": 6,
-    "first_time_event_records": 138,
+    "first_time_event_records": 139,
     "follow_on_event_records": 0,
-    "recurring_event_records": 1,
+    "recurring_event_records": 0,
     "source_method": "Publications and organisations are dynamically observed through the current discovery workflow; this is not a fixed journal whitelist.",
     "theme_method": "Descriptive themes are a separate navigation layer. They do not affect the empowerment index.",
     "population": "complete_content_developments"
@@ -22,37 +22,37 @@
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
-    "total": 73,
-    "evidence_complete": 73,
+    "total": 74,
+    "evidence_complete": 74,
     "human": {
-      "gain": 29,
-      "loss": 14,
-      "mixed": 18,
+      "gain": 32,
+      "loss": 13,
+      "mixed": 17,
       "none": 12,
       "unresolved": 0
     },
     "ai": {
-      "gain": 46,
-      "loss": 5,
-      "mixed": 11,
-      "none": 11,
+      "gain": 47,
+      "loss": 6,
+      "mixed": 9,
+      "none": 12,
       "unresolved": 0
     }
   },
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "c8f2bdb777e2d555f7c465bda80de65f47175c7d779aa9583048fd32de21d25d",
+    "content_sha256": "bb499e64380bda79ba3ae7c6de81be6281767722065e138662cc3ef837b6303f",
     "counts": {
       "collected_developments": 139,
       "collected_sources": 145,
-      "eligible_developments": 73,
-      "eligible_sources": 77,
-      "excluded_developments": 66,
-      "excluded_sources": 68
+      "eligible_developments": 74,
+      "eligible_sources": 78,
+      "excluded_developments": 65,
+      "excluded_sources": 67
     },
     "denominator": {
       "unit": "distinct_development",
-      "value": 73
+      "value": 74
     }
   },
   "collection_inventory": {
@@ -852,8 +852,8 @@
           },
           {
             "label": "Business & productivity",
-            "count": 11,
-            "share": 0.0759
+            "count": 13,
+            "share": 0.0897
           },
           {
             "label": "Safety, security & misinformation",
@@ -876,11 +876,6 @@
             "share": 0.0483
           },
           {
-            "label": "Infrastructure & investment",
-            "count": 7,
-            "share": 0.0483
-          },
-          {
             "label": "AI products & model releases",
             "count": 6,
             "share": 0.0414
@@ -891,9 +886,14 @@
             "share": 0.0414
           },
           {
+            "label": "Infrastructure & investment",
+            "count": 5,
+            "share": 0.0345
+          },
+          {
             "label": "Creativity & intellectual property",
-            "count": 3,
-            "share": 0.0207
+            "count": 4,
+            "share": 0.0276
           },
           {
             "label": "International affairs & defence",
@@ -916,14 +916,14 @@
             "share": 0.0138
           },
           {
-            "label": "Privacy & security",
+            "label": "Work, jobs & skills",
             "count": 2,
             "share": 0.0138
           },
           {
-            "label": "Work, jobs & skills",
-            "count": 2,
-            "share": 0.0138
+            "label": "Privacy & security",
+            "count": 1,
+            "share": 0.0069
           },
           {
             "label": "Science & research",
@@ -941,12 +941,12 @@
             "share": 0.1862
           },
           "mixed": {
-            "count": 33,
-            "share": 0.2276
+            "count": 34,
+            "share": 0.2345
           },
           "non_empowerment": {
-            "count": 17,
-            "share": 0.1172
+            "count": 16,
+            "share": 0.1103
           },
           "unclear": {
             "count": 65,
@@ -959,16 +959,16 @@
             "share": 0.2276
           },
           "descriptive_neutral": {
-            "count": 5,
-            "share": 0.0345
+            "count": 6,
+            "share": 0.0414
           },
           "opportunity": {
-            "count": 33,
-            "share": 0.2276
+            "count": 34,
+            "share": 0.2345
           },
           "threat": {
-            "count": 9,
-            "share": 0.0621
+            "count": 7,
+            "share": 0.0483
           },
           "unclear": {
             "count": 65,
@@ -995,8 +995,8 @@
           },
           {
             "label": "Business & productivity",
-            "count": 9,
-            "share": 0.0647
+            "count": 11,
+            "share": 0.0791
           },
           {
             "label": "Safety, security & misinformation",
@@ -1019,11 +1019,6 @@
             "share": 0.0504
           },
           {
-            "label": "Infrastructure & investment",
-            "count": 7,
-            "share": 0.0504
-          },
-          {
             "label": "Business, markets & investment",
             "count": 6,
             "share": 0.0432
@@ -1034,9 +1029,14 @@
             "share": 0.036
           },
           {
+            "label": "Infrastructure & investment",
+            "count": 5,
+            "share": 0.036
+          },
+          {
             "label": "Creativity & intellectual property",
-            "count": 3,
-            "share": 0.0216
+            "count": 4,
+            "share": 0.0288
           },
           {
             "label": "International affairs & defence",
@@ -1059,14 +1059,14 @@
             "share": 0.0144
           },
           {
-            "label": "Privacy & security",
+            "label": "Work, jobs & skills",
             "count": 2,
             "share": 0.0144
           },
           {
-            "label": "Work, jobs & skills",
-            "count": 2,
-            "share": 0.0144
+            "label": "Privacy & security",
+            "count": 1,
+            "share": 0.0072
           },
           {
             "label": "Science & research",
@@ -1080,16 +1080,16 @@
             "share": 0.0216
           },
           "expanding": {
-            "count": 25,
-            "share": 0.1799
+            "count": 26,
+            "share": 0.1871
           },
           "mixed": {
             "count": 31,
             "share": 0.223
           },
           "non_empowerment": {
-            "count": 79,
-            "share": 0.5683
+            "count": 78,
+            "share": 0.5612
           },
           "unclear": {
             "count": 1,
@@ -1098,20 +1098,20 @@
         },
         "by_narrative": {
           "contested": {
-            "count": 33,
-            "share": 0.2374
+            "count": 32,
+            "share": 0.2302
           },
           "descriptive_neutral": {
-            "count": 5,
-            "share": 0.036
+            "count": 6,
+            "share": 0.0432
           },
           "opportunity": {
-            "count": 29,
-            "share": 0.2086
+            "count": 31,
+            "share": 0.223
           },
           "threat": {
-            "count": 9,
-            "share": 0.0647
+            "count": 7,
+            "share": 0.0504
           },
           "unclear": {
             "count": 63,
@@ -1121,122 +1121,122 @@
       },
       "non_empowerment": {
         "coverage": {
-          "unit_count": 17,
+          "unit_count": 16,
           "themes": [
             {
-              "label": "Infrastructure & investment",
+              "label": "Business & productivity",
               "count": 5,
-              "share": 0.2941
+              "share": 0.3125
             },
             {
-              "label": "Business & productivity",
+              "label": "Infrastructure & investment",
               "count": 4,
-              "share": 0.2353
+              "share": 0.25
             },
             {
               "label": "Education & research",
               "count": 3,
-              "share": 0.1765
+              "share": 0.1875
             },
             {
               "label": "Work & jobs",
-              "count": 3,
-              "share": 0.1765
+              "count": 2,
+              "share": 0.125
             },
             {
               "label": "Government & rules",
               "count": 1,
-              "share": 0.0588
+              "share": 0.0625
             },
             {
               "label": "Other AI developments",
               "count": 1,
-              "share": 0.0588
+              "share": 0.0625
             }
           ]
         },
         "event": {
-          "unit_count": 79,
+          "unit_count": 78,
           "themes": [
             {
               "label": "Other AI developments",
               "count": 27,
-              "share": 0.3418
+              "share": 0.3462
             },
             {
               "label": "Safety, security & misinformation",
               "count": 9,
-              "share": 0.1139
+              "share": 0.1154
             },
             {
               "label": "Government, rights & regulation",
               "count": 7,
-              "share": 0.0886
+              "share": 0.0897
             },
             {
               "label": "Business, markets & investment",
               "count": 6,
-              "share": 0.0759
+              "share": 0.0769
             },
             {
               "label": "AI products & model releases",
               "count": 5,
-              "share": 0.0633
-            },
-            {
-              "label": "Infrastructure & investment",
-              "count": 5,
-              "share": 0.0633
+              "share": 0.0641
             },
             {
               "label": "Business & productivity",
-              "count": 3,
-              "share": 0.038
+              "count": 4,
+              "share": 0.0513
+            },
+            {
+              "label": "Infrastructure & investment",
+              "count": 4,
+              "share": 0.0513
             },
             {
               "label": "Education & research",
               "count": 3,
-              "share": 0.038
-            },
-            {
-              "label": "Work & jobs",
-              "count": 3,
-              "share": 0.038
+              "share": 0.0385
             },
             {
               "label": "Events & ecosystem",
               "count": 2,
-              "share": 0.0253
+              "share": 0.0256
             },
             {
               "label": "Government & rules",
               "count": 2,
-              "share": 0.0253
+              "share": 0.0256
             },
             {
               "label": "Health & medicine",
               "count": 2,
-              "share": 0.0253
+              "share": 0.0256
             },
             {
               "label": "International affairs & defence",
               "count": 2,
-              "share": 0.0253
+              "share": 0.0256
+            },
+            {
+              "label": "Work & jobs",
+              "count": 2,
+              "share": 0.0256
             },
             {
               "label": "Work, jobs & skills",
               "count": 2,
-              "share": 0.0253
+              "share": 0.0256
             },
             {
               "label": "Science & research",
               "count": 1,
-              "share": 0.0127
+              "share": 0.0128
             }
           ]
         }
       }
     }
   },
-  "source_relationship_sha256": "606c5aa594f56fd3aa6a263d217e4695544f82a047c1a67c0cd492f6e765f8db"
+  "source_relationship_sha256": "0c173b934724be13cf3916510083a0ae3f06606643e37e75b1717a1b22325c14"
 }
