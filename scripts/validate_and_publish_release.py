@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from release_common import iso_week_id, previous_complete_week
+from release_common import iso_week_id, collection_week
 from complete_content import build_cohort
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -127,7 +127,7 @@ def validate(*, allow_stale: bool = False) -> tuple[dict[str, Any], dict[str, An
     if not release_id or not period_start or not period_end:
         raise ReleaseError("Current release is missing release_id or period bounds.")
 
-    expected = previous_complete_week()
+    expected = collection_week()
     expected_id = iso_week_id(expected)
     if not allow_stale:
         if release_id != expected_id:
@@ -137,7 +137,7 @@ def validate(*, allow_stale: bool = False) -> tuple[dict[str, Any], dict[str, An
                 f"({period_start} to {period_end})."
             )
         if period_start != expected.start.isoformat() or period_end != expected.end.isoformat():
-            raise ReleaseError("Release ID and calendar period do not match the expected completed week.")
+            raise ReleaseError("Release ID and calendar period do not match the expected collection week.")
 
     if str(index.get("current_release_id") or "") != release_id:
         raise ReleaseError("Release index does not point to current.json.")

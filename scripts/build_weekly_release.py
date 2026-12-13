@@ -34,7 +34,7 @@ from release_common import (
     load_json,
     normalize_name,
     parse_date,
-    previous_complete_week,
+    collection_week,
     release_summary,
     source_stratum,
     source_summary,
@@ -1313,7 +1313,7 @@ def main() -> int:
     period = (
         Period(args.period_start, args.period_end)
         if args.period_start and args.period_end
-        else previous_complete_week()
+        else collection_week()
     )
     if period.start > period.end:
         raise ReleaseError("period_start must not be later than period_end.")

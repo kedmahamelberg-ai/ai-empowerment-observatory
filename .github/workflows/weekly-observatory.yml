@@ -2,14 +2,14 @@ name: Weekly Observatory Pipeline
 
 on:
   schedule:
-    # Two near-midnight starts protect against one delayed or dropped schedule.
-    # The planner and concurrency group skip a duplicate completed week.
-    - cron: "7,22 0 * * 1"
+    # Sunday collection uses the articles available at 16:00 Amsterdam.
+    # The watchdog recovers missed starts without duplicating an active run.
+    - cron: "0 16 * * 0"
       timezone: "Europe/Amsterdam"
   workflow_dispatch:
     inputs:
       force:
-        description: Rebuild the completed week even when it is already current
+        description: Rebuild the collection week even when it is already current
         type: boolean
         default: false
 
@@ -41,7 +41,7 @@ jobs:
         run: |
           python -m pip install -r requirements-relationship.txt -r requirements-extraction.txt PyYAML
           AIEO_AI_PROVIDER=local python -m unittest discover -s tests -v
-      - name: Pin the completed week and verify all five markets
+      - name: Pin the collection week and verify all five markets
         id: week
         env:
           FORCE_WEEKLY_REBUILD: ${{ inputs.force || false }}
