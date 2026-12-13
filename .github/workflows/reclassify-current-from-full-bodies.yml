@@ -21,6 +21,8 @@ on:
         type: boolean
 
 permissions:
+  actions: read
+  deployments: read
   contents: write
   pages: write
   id-token: write
