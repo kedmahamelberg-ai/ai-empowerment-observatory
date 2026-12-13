@@ -1,17 +1,17 @@
 {
   "meta": {
-    "stage": "7C.6_validated_whole_sources",
+    "stage": "7C.5a_full_body_required",
     "provisional": true,
     "classification_run_id": "5857000c-3a0d-48c7-8b21-f48e944dfc27",
     "run_key": "dual_lens_20261213T200747Z",
-    "collection_run_key": "run_20261213T151025Z",
-    "codebook": "observatory_dual_lens_v1.1",
+    "confidence_calibrated": false,
+    "residual_normalized_count": 64,
+    "confidence_note": "Model self-confidence is excluded from index weighting and quality-review selection.",
     "method": {
       "coverage_lens": "one weight per observed AI-relevant article",
       "event_lens": "one weight per unique active AI event",
       "empowerment_index": "mean deterministic unit score x 100",
       "directional_amplification_gap": "Coverage Empowerment Index - Event Empowerment Index",
-      "country_rule": "primary event country only in pilot country aggregation; global/multi-country metadata is retained separately",
       "country_signal_min_n": 3
     }
   },
@@ -23,9 +23,9 @@
       "unit_count_total": 152,
       "unit_count_ai_relevant": 152,
       "unit_count_scored": 85,
-      "review_required_count": 69,
+      "review_required_count": 67,
       "empowerment_index": 19.2157,
-      "mean_confidence": 0.4822,
+      "mean_confidence": null,
       "status_distribution": {
         "expanding": 0.1908,
         "contracting": 0.0197,
@@ -60,16 +60,16 @@
       "country_iso3": null,
       "unit_count_total": 146,
       "unit_count_ai_relevant": 146,
-      "unit_count_scored": 81,
-      "review_required_count": 67,
-      "empowerment_index": 19.3416,
-      "mean_confidence": 0.4795,
+      "unit_count_scored": 145,
+      "review_required_count": 1,
+      "empowerment_index": 10.8046,
+      "mean_confidence": null,
       "status_distribution": {
         "expanding": 0.1918,
         "contracting": 0.0205,
         "mixed": 0.2329,
-        "non_empowerment": 0.1096,
-        "unclear": 0.4452
+        "non_empowerment": 0.5479,
+        "unclear": 0.0068
       },
       "narrative_distribution": {
         "opportunity": 0.2192,
@@ -96,8 +96,8 @@
       "scope": "global",
       "country_iso3": null,
       "coverage_index": 19.2157,
-      "event_index": 19.3416,
-      "directional_amplification_gap": -0.1259,
+      "event_index": 10.8046,
+      "directional_amplification_gap": 8.4111,
       "coverage_unit_count": 152,
       "event_unit_count": 146,
       "coverage_event_ratio": 1.0411,
@@ -130,7 +130,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.95,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -168,7 +168,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.95,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -234,7 +234,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -272,7 +272,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -338,7 +338,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.85,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -376,7 +376,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.85,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -442,7 +442,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.85,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -480,7 +480,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.85,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -546,7 +546,7 @@
         "unit_count_scored": 2,
         "review_required_count": 0,
         "empowerment_index": 33.3334,
-        "mean_confidence": 0.825,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.5,
           "contracting": 0.0,
@@ -584,7 +584,7 @@
         "unit_count_scored": 2,
         "review_required_count": 0,
         "empowerment_index": 33.3334,
-        "mean_confidence": 0.825,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.5,
           "contracting": 0.0,
@@ -650,7 +650,7 @@
         "unit_count_scored": 5,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.84,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.2,
           "contracting": 0.2,
@@ -688,7 +688,7 @@
         "unit_count_scored": 5,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.84,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.2,
           "contracting": 0.2,
@@ -754,7 +754,7 @@
         "unit_count_scored": 26,
         "review_required_count": 0,
         "empowerment_index": 32.0513,
-        "mean_confidence": 0.8577,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.5,
           "contracting": 0.0,
@@ -792,7 +792,7 @@
         "unit_count_scored": 23,
         "review_required_count": 0,
         "empowerment_index": 30.4348,
-        "mean_confidence": 0.863,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.4783,
           "contracting": 0.0,
@@ -858,7 +858,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -896,7 +896,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -962,7 +962,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.95,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1000,7 +1000,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.95,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1066,7 +1066,7 @@
         "unit_count_scored": 6,
         "review_required_count": 0,
         "empowerment_index": 22.2222,
-        "mean_confidence": 0.8333,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.3333,
           "contracting": 0.0,
@@ -1104,7 +1104,7 @@
         "unit_count_scored": 6,
         "review_required_count": 0,
         "empowerment_index": 22.2222,
-        "mean_confidence": 0.8333,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.3333,
           "contracting": 0.0,
@@ -1170,7 +1170,7 @@
         "unit_count_scored": 3,
         "review_required_count": 0,
         "empowerment_index": 22.2222,
-        "mean_confidence": 0.8167,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.3333,
           "contracting": 0.0,
@@ -1208,7 +1208,7 @@
         "unit_count_scored": 3,
         "review_required_count": 0,
         "empowerment_index": 22.2222,
-        "mean_confidence": 0.8167,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.3333,
           "contracting": 0.0,
@@ -1274,7 +1274,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1312,7 +1312,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1378,7 +1378,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 33.3333,
-        "mean_confidence": 0.85,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1416,7 +1416,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 33.3333,
-        "mean_confidence": 0.85,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1482,7 +1482,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1520,7 +1520,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 0.0,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.0,
           "contracting": 0.0,
@@ -1586,7 +1586,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.85,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1624,7 +1624,7 @@
         "unit_count_scored": 1,
         "review_required_count": 0,
         "empowerment_index": 66.6667,
-        "mean_confidence": 0.9,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 1.0,
           "contracting": 0.0,
@@ -1690,7 +1690,7 @@
         "unit_count_scored": 17,
         "review_required_count": 0,
         "empowerment_index": 15.6863,
-        "mean_confidence": 0.8765,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.2941,
           "contracting": 0.0588,
@@ -1728,7 +1728,7 @@
         "unit_count_scored": 16,
         "review_required_count": 0,
         "empowerment_index": 20.8333,
-        "mean_confidence": 0.875,
+        "mean_confidence": null,
         "status_distribution": {
           "expanding": 0.375,
           "contracting": 0.0625,
