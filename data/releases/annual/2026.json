@@ -7,8 +7,8 @@
   "period_end": "2026-12-31",
   "observed_week_start": "2026-08-10",
   "observed_week_end": "2026-12-13",
-  "generated_at": "2026-12-13T16:31:15.572944Z",
-  "revision": 21,
+  "generated_at": "2026-12-13T20:34:09.681562Z",
+  "revision": 22,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
@@ -47,27 +47,27 @@
     "2026-W47": 4,
     "2026-W48": 3,
     "2026-W49": 2,
-    "2026-W50": 1
+    "2026-W50": 2
   },
   "reality": {
-    "distinct_event_records": 2386,
-    "new_developments": 2333,
-    "first_time_event_records": 2332,
+    "distinct_event_records": 2387,
+    "new_developments": 2334,
+    "first_time_event_records": 2333,
     "follow_on_developments": 1,
     "active_story_families": 1
   },
   "attention": {
     "published_coverage_articles": 2500,
     "coverage_episode_count": 2521,
-    "recurring_event_appearances": 27,
+    "recurring_event_appearances": 26,
     "resurfaced_event_appearances": 0,
-    "same_event_new_coverage_articles": 3,
+    "same_event_new_coverage_articles": 2,
     "rediscovered_article_records": 512,
     "unique_publications": 1105,
     "unique_domains": 1047
   },
   "replication_delay": {
-    "observed_recurrence_count": 3,
+    "observed_recurrence_count": 2,
     "median_days": 6.92,
     "p75_days": 6.92,
     "p90_days": 6.92
@@ -81,19 +81,19 @@
   "distributions": {
     "topics": {
       "other": 1184,
-      "government_regulation": 350,
+      "government_regulation": 351,
       "education_research": 206,
-      "infrastructure_investment": 196,
-      "creativity_ip": 105,
+      "infrastructure_investment": 194,
+      "creativity_ip": 106,
       "healthcare": 93,
       "work_employment": 86,
-      "privacy_security": 70,
-      "business_productivity": 64,
+      "privacy_security": 69,
+      "business_productivity": 66,
       "consumer_services": 32
     },
     "empowerment_status": {
-      "non_empowerment": 1459,
-      "expanding": 465,
+      "non_empowerment": 1458,
+      "expanding": 467,
       "mixed": 238,
       "unclear": 180,
       "contracting": 44
@@ -124,13 +124,13 @@
       "2026-W47": 4,
       "2026-W48": 3,
       "2026-W49": 2,
-      "2026-W50": 1
+      "2026-W50": 2
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
-  "story": "AIEO observed 2500 newly published AI-news articles. They represented 2333 new developments and 27 appearances of developments already in memory.",
+  "story": "AIEO observed 2500 newly published AI-news articles. They represented 2334 new developments and 26 appearances of developments already in memory.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
-  "revision_reason": "A newly completed weekly release was added to this period.",
+  "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
   "revision_history": [
     {
       "revision": 2,
@@ -473,8 +473,33 @@
         "2026-W49": 2,
         "2026-W50": 1
       }
+    },
+    {
+      "revision": 22,
+      "changed_at": "2026-12-13T20:34:09.681562Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W33": 20,
+        "2026-W34": 18,
+        "2026-W35": 19,
+        "2026-W36": 15,
+        "2026-W37": 14,
+        "2026-W38": 13,
+        "2026-W39": 12,
+        "2026-W40": 12,
+        "2026-W41": 10,
+        "2026-W42": 9,
+        "2026-W43": 8,
+        "2026-W44": 7,
+        "2026-W45": 6,
+        "2026-W46": 5,
+        "2026-W47": 4,
+        "2026-W48": 3,
+        "2026-W49": 2,
+        "2026-W50": 2
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/annual/archive/2026/revision-20.json",
-  "content_sha256": "b0610b88ee3b9b5c4b9298ae03a40b28b69ea020a00af4956f685dc14a9f1bf7"
+  "previous_revision_path": "/data/releases/annual/archive/2026/revision-21.json",
+  "content_sha256": "5730c5794b9ec045db2d30d7735c365ae97ffb0f2f95d64f495119b6b00ce8b3"
 }

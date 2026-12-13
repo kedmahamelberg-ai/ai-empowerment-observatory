@@ -7,38 +7,38 @@
   "period_end": "2026-12-31",
   "observed_week_start": "2026-11-30",
   "observed_week_end": "2026-12-13",
-  "generated_at": "2026-12-13T16:31:15.586670Z",
-  "revision": 2,
+  "generated_at": "2026-12-13T20:34:09.694353Z",
+  "revision": 3,
   "weekly_release_ids": [
     "2026-W49",
     "2026-W50"
   ],
   "weekly_revisions": {
     "2026-W49": 2,
-    "2026-W50": 1
+    "2026-W50": 2
   },
   "reality": {
-    "distinct_event_records": 276,
-    "new_developments": 276,
-    "first_time_event_records": 276,
+    "distinct_event_records": 277,
+    "new_developments": 277,
+    "first_time_event_records": 277,
     "follow_on_developments": 0,
     "active_story_families": 0
   },
   "attention": {
     "published_coverage_articles": 288,
     "coverage_episode_count": 288,
-    "recurring_event_appearances": 1,
+    "recurring_event_appearances": 0,
     "resurfaced_event_appearances": 0,
-    "same_event_new_coverage_articles": 1,
+    "same_event_new_coverage_articles": 0,
     "rediscovered_article_records": 9,
     "unique_publications": 193,
     "unique_domains": 190
   },
   "replication_delay": {
-    "observed_recurrence_count": 1,
-    "median_days": 6.64,
-    "p75_days": 6.64,
-    "p90_days": 6.64
+    "observed_recurrence_count": 0,
+    "median_days": null,
+    "p75_days": null,
+    "p90_days": null
   },
   "article_rediscovery_delay": {
     "observed_rediscovery_count": 9,
@@ -49,19 +49,19 @@
   "distributions": {
     "topics": {
       "other": 129,
-      "government_regulation": 36,
+      "government_regulation": 37,
       "education_research": 27,
-      "infrastructure_investment": 21,
+      "infrastructure_investment": 19,
+      "business_productivity": 15,
       "healthcare": 14,
-      "business_productivity": 13,
+      "creativity_ip": 12,
       "work_employment": 12,
-      "creativity_ip": 11,
-      "privacy_security": 9,
+      "privacy_security": 8,
       "consumer_services": 4
     },
     "empowerment_status": {
-      "non_empowerment": 165,
-      "expanding": 61,
+      "non_empowerment": 164,
+      "expanding": 63,
       "mixed": 39,
       "contracting": 6,
       "unclear": 5
@@ -76,13 +76,13 @@
     "current_through": "2026-12-13T16:01:06.84319+00:00",
     "weekly_revisions_included": {
       "2026-W49": 2,
-      "2026-W50": 1
+      "2026-W50": 2
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
-  "story": "AIEO observed 288 newly published AI-news articles. They represented 276 new developments and 1 appearances of developments already in memory.",
+  "story": "AIEO observed 288 newly published AI-news articles. They represented 277 new developments.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
-  "revision_reason": "A newly completed weekly release was added to this period.",
+  "revision_reason": "An included weekly release was restated after longitudinal reconciliation.",
   "revision_history": [
     {
       "revision": 2,
@@ -92,8 +92,17 @@
         "2026-W49": 2,
         "2026-W50": 1
       }
+    },
+    {
+      "revision": 3,
+      "changed_at": "2026-12-13T20:34:09.694353Z",
+      "reason": "An included weekly release was restated after longitudinal reconciliation.",
+      "weekly_revisions": {
+        "2026-W49": 2,
+        "2026-W50": 2
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/monthly/archive/2026-12/revision-1.json",
-  "content_sha256": "071d94ea04a3e3f7373a1d696b0c00f4f7562ce3231b996237ddba12179d8eab"
+  "previous_revision_path": "/data/releases/monthly/archive/2026-12/revision-2.json",
+  "content_sha256": "c4713c3a895267fee0554d0649acf51d5f8018e5ed87f210f2ef1281beede3a8"
 }
