@@ -5,13 +5,14 @@ import hashlib
 import re
 from typing import Any
 
-QUALITY_VERSION = "stored_source_quality_v3"
+QUALITY_VERSION = "stored_source_quality_v4"
 ACCESS_GATES = (
     r"you have\s+\d+(?:[.,]\d+)?\s*%\s+of (?:this|the) article",
     r"(?:remaining|reste)\s+\d+(?:[.,]\d+)?\s*%",
     r"(?:subscribe|sign in|log in) to (?:continue reading|read (?:the full|this) article)",
     r"(?:cet article|la suite de cet article) est r[eé]serv[eé](?:e)? aux abonn[eé]s",
     r"already (?:a subscriber|subscribed)\??\s*(?:sign|log) in",
+    r"sign in\s+below\s+or\s+create\s+a\s+free\s+account\s+to\s+read\s+\d+\s+free\s+articles?",
     r"enable javascript and cookies to continue",
     r"checking (?:your browser|if the site connection is secure)",
 )
