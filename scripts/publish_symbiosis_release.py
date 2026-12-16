@@ -13,6 +13,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from classification_database_reads import read_id_rows
+from source_evidence_quality import verified_access_gate
 from supabase import Client, create_client
 from public_directional_release import (release_corrections, build_directional_release, validate_directional_release, export_public_csv)
 from symbiosis_publication_reads import PublicationReader, PublicationReadError
@@ -140,11 +142,57 @@ def full_text_sources_used(row: dict[str, Any] | None) -> int:
     return evidence_basis_strength(content_basis, summary)[0]
 
 
+def unavailable_without_model(row, aid):
+    raw = row.get("raw_output") or {}
+    evidence = raw.get("input_evidence") or {}
+    return (row.get("review_status") == "pending"
+            and raw.get("classification_not_run") is True
+            and raw.get("reason") == "full_article_body_unavailable"
+            and raw.get("content_basis") == "not_available"
+            and evidence.get("source_count") == evidence.get("not_available_sources") == 1
+            and evidence.get("full_text_sources") == 0
+            and evidence.get("source_quality") == {
+                aid: {"flags": ["no_usable_complete_body"], "usable_complete_body": False}})
+
+
+def verified_withdrawals(client, release, coverage, events, stale_articles, stale_events, protected):
+    """Retire a false full-body floor only for a matched pair of explicit holds."""
+    pairs = {}
+    for item in release.get("evidence") or []:
+        eid = item.get("effective_event_id") or item.get("event_id")
+        members = item.get("member_article_ids") or [s.get("article_id") for s in item.get("sources") or []]
+        if eid not in stale_events or eid in protected or len(members) != 1:
+            continue
+        aid = members[0]
+        if aid not in stale_articles:
+            continue
+        article, event = coverage.get(aid) or {}, events.get(eid) or {}
+        run = article.get("symbiosis_run_id")
+        if (run and run == event.get("symbiosis_run_id")
+                and unavailable_without_model(article, aid) and unavailable_without_model(event, aid)):
+            pairs[aid] = eid
+    if not pairs:
+        return {}
+    rows = read_id_rows(
+        client, "brief_article_content_snapshots", "article_id,body_text,text_sha256,paywall_detected",
+        sorted(pairs), apply=lambda q: q.eq("is_current", True), batch_size=20, page_size=25,
+    )
+    counts = Counter(row["article_id"] for row in rows)
+    verified = {}
+    for row in rows:
+        aid = row["article_id"]
+        if aid in pairs and counts[aid] == 1 and verified_access_gate(row):
+            verified[aid] = pairs[aid]
+            print("Verified access hold:", aid, pairs[aid], row["text_sha256"])
+    return verified
+
+
 def require_current_full_text_lineage(
     release: dict[str, Any],
     coverage_rows: dict[str, dict[str, Any]],
     event_rows: dict[str, dict[str, Any]],
     source_body_corrections: dict[str, dict[str, Any]],
+    *, client=None, owner_gold=None,
 ) -> None:
     """Refuse to republish headline rows after full bodies became available."""
     coverage_required, event_required = release_full_text_requirements(release)
@@ -162,6 +210,11 @@ def require_current_full_text_lineage(
             used = max(used, full_text_sources_used(correction))
         if used < required:
             stale_events.append(event_id)
+    if client is not None and stale_coverage and stale_events:
+        held = verified_withdrawals(client, release, coverage_rows, event_rows, stale_coverage,
+                                    stale_events, set(source_body_corrections) | set(owner_gold or {}))
+        stale_coverage = [aid for aid in stale_coverage if aid not in held]
+        stale_events = [eid for eid in stale_events if eid not in held.values()]
     if stale_coverage or stale_events:
         raise PublishError(
             "Saved successful relationship rows are stale relative to the current full-body release: "
@@ -722,7 +775,7 @@ def main() -> int:
         release,
         coverage_rows,
         event_rows,
-        source_body_corrections,
+        source_body_corrections, client=client, owner_gold=owner_gold,
     )
     event_display_overrides = {
         event_id: resolved_public_payload(

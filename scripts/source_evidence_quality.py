@@ -78,3 +78,10 @@ def evidence_chunks(text: str, *, limit: int = 6000, overlap: int = 240) -> list
             break
         start = end - overlap
     return result
+
+
+def verified_access_gate(row: dict[str, Any]) -> bool:
+    """Require intact saved bytes and positive access-gate evidence."""
+    result = assess_body(row)
+    return bool(result["body_sha256"] and result["body_sha256"] == row.get("text_sha256")
+                and {"access_gate_recorded", "subscriber_preview_or_access_gate"}.intersection(result["flags"]))
