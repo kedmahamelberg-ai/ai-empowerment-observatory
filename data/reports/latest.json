@@ -9,30 +9,30 @@
   "observation_window": "07 December - 13 December 2026",
   "source_of_truth": "/data/analysis/current.json",
   "source_release_sha256": "3baa0e18ec66a5fa39daa413fa027abd9f626954b1ea33f7f25f567ee0a96344",
-  "source_relationship_sha256": "0c173b934724be13cf3916510083a0ae3f06606643e37e75b1717a1b22325c14",
+  "source_relationship_sha256": "90719ce7eab64ddbf9625572ae0dce7a6319268d6b59bede740fa241e6f4eee4",
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
-    "total": 74,
-    "evidence_complete": 74,
+    "total": 73,
+    "evidence_complete": 73,
     "human": {
       "gain": 32,
       "loss": 13,
       "mixed": 17,
-      "none": 12,
+      "none": 11,
       "unresolved": 0
     },
     "ai": {
       "gain": 47,
       "loss": 6,
       "mixed": 9,
-      "none": 12,
+      "none": 11,
       "unresolved": 0
     }
   },
   "file": "/reports/ai-empowerment-pulse-latest.pdf",
-  "coverage_units": 78,
-  "event_units": 74,
+  "coverage_units": 77,
+  "event_units": 73,
   "collection_inventory": {
     "coverage_units": 145,
     "event_units": 139,
@@ -41,25 +41,25 @@
     "directional_amplification_gap": 8.3635,
     "scope": "Legacy collection indices; not complete-content findings."
   },
-  "coverage_event_ratio": 1.054054054054054,
+  "coverage_event_ratio": 1.0547945205479452,
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "bb499e64380bda79ba3ae7c6de81be6281767722065e138662cc3ef837b6303f",
+    "content_sha256": "8c76a4957eda5251e9e667cd6e1e38d1cae1a8eb43f1b1ef9bd6bb5afff3e166",
     "counts": {
       "collected_developments": 139,
       "collected_sources": 145,
-      "eligible_developments": 74,
-      "eligible_sources": 78,
-      "excluded_developments": 65,
-      "excluded_sources": 67
+      "eligible_developments": 73,
+      "eligible_sources": 77,
+      "excluded_developments": 66,
+      "excluded_sources": 68
     },
     "denominator": {
       "unit": "distinct_development",
-      "value": 74
+      "value": 73
     }
   },
   "pages": 2,
   "schema_version": "aieo_public_brief_v2",
-  "pdf_sha256": "9bdc1420b424ce7cb9d7df690faa341d75e00c6b875b065892d7730daab3b830",
-  "generated_at": "2026-12-13T20:35:36.435912+00:00"
+  "pdf_sha256": "0899bcbd4e5c52fac14bcda7223b0f0c208469a63aae467cc2ebd4d80b923d82",
+  "generated_at": "2026-12-16T00:13:20.130198+00:00"
 }
