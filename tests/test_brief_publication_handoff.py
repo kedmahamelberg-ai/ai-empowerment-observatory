@@ -69,7 +69,8 @@ class HandoffTests(unittest.TestCase):
         workflow = yaml.safe_load((root / '.github/workflows/publish-observatory-release.yml').read_text())
         job = workflow['jobs']['notify-brief']
         self.assertEqual(set(job['needs']), {'validate-and-build', 'deploy'})
-        self.assertNotIn('if', job)  # Default success-only condition must remain.
+        # Default success() also checks the skipped consent-only ancestor.
+        self.assertEqual(job['if'], "!cancelled() && needs.validate-and-build.result == 'success' && needs.deploy.result == 'success'")
         notifier = yaml.safe_load((root / '.github/workflows/notify-brief-publication.yml').read_text())
         token = next(s for s in notifier['jobs']['notify']['steps'] if s.get('id') == 'app-token')
         self.assertEqual(token['with']['repositories'], 'aieo-brief')

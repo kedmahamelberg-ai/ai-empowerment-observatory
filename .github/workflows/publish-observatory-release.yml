@@ -225,6 +225,9 @@ jobs:
 
   notify-brief:
     needs: [validate-and-build, deploy]
+    # The sibling consent-only build is skipped on full publications.
+    # Check both required jobs explicitly so that skip cannot propagate.
+    if: "!cancelled() && needs.validate-and-build.result == 'success' && needs.deploy.result == 'success'"
     uses: ./.github/workflows/notify-brief-publication.yml
     with:
       release_id: ${{ needs.validate-and-build.outputs.brief_release_id }}
