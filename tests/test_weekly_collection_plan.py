@@ -62,8 +62,16 @@ class WeeklyCollectionPlan(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         # BaseLoader preserves the GitHub YAML key "on" as a string.
         pipeline = yaml.load((root / '.github/workflows/weekly-observatory.yml').read_text(), Loader=yaml.BaseLoader)
-        self.assertEqual(pipeline['on']['schedule'], [{'cron': '0 16 * * 0', 'timezone': 'Europe/Amsterdam'}])
+        self.assertEqual(pipeline['on']['schedule'], [
+            {'cron': '0 16 * * 0', 'timezone': 'Europe/Amsterdam'},
+            {'cron': '7 14,15 * * 0'},
+            {'cron': '37 15,16 * * 0'},
+        ])
         watchdog = yaml.load((root / '.github/workflows/ensure-weekly-observatory.yml').read_text(), Loader=yaml.BaseLoader)
         schedules = watchdog['on']['schedule']
-        self.assertEqual(schedules[0], {'cron': '17,47 16 * * 0', 'timezone': 'Europe/Amsterdam'})
-        self.assertTrue(all(entry['timezone'] == 'Europe/Amsterdam' for entry in schedules))
+        self.assertEqual(schedules, [
+            {'cron': '17,47 16 * * 0', 'timezone': 'Europe/Amsterdam'},
+            {'cron': '17 18,21 * * 0', 'timezone': 'Europe/Amsterdam'},
+            {'cron': '23,53 14-22 * * 0'},
+            {'cron': '17 2,7,10 * * 1', 'timezone': 'Europe/Amsterdam'},
+        ])
