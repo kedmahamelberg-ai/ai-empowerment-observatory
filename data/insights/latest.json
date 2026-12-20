@@ -1,20 +1,20 @@
 {
   "meta": {
     "version": "public_insights_v4_release_bound",
-    "generated_at": "2026-12-18T10:08:17.954913Z",
-    "release_id": "2026-W50",
-    "release_revision": 2,
-    "classification_run_id": "5857000c-3a0d-48c7-8b21-f48e944dfc27",
-    "collection_run_id": "b8dfa69e-ebd5-4d86-a28c-144021689f1d",
-    "observation_start": "2026-12-07",
-    "observation_end": "2026-12-13",
+    "generated_at": "2026-12-20T17:30:44.135791Z",
+    "release_id": "2026-W51",
+    "release_revision": 1,
+    "classification_run_id": "c941fc24-3888-4d57-9c1e-a8458cac844e",
+    "collection_run_id": "793176b4-9338-41e2-8754-57e0690f7985",
+    "observation_start": "2026-12-14",
+    "observation_end": "2026-12-20",
     "source_of_truth": "/data/analysis/current.json",
-    "coverage_units": 77,
-    "event_units": 73,
-    "extra_coverage": 6,
-    "first_time_event_records": 139,
+    "coverage_units": 73,
+    "event_units": 67,
+    "extra_coverage": 9,
+    "first_time_event_records": 133,
     "follow_on_event_records": 0,
-    "recurring_event_records": 0,
+    "recurring_event_records": 1,
     "source_method": "Publications and organisations are dynamically observed through the current discovery workflow; this is not a fixed journal whitelist.",
     "theme_method": "Descriptive themes are a separate navigation layer. They do not affect the empowerment index.",
     "population": "complete_content_developments"
@@ -22,138 +22,74 @@
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
-    "total": 73,
-    "evidence_complete": 73,
+    "total": 67,
+    "evidence_complete": 67,
     "human": {
-      "gain": 32,
-      "loss": 13,
-      "mixed": 17,
-      "none": 11,
+      "gain": 36,
+      "loss": 7,
+      "mixed": 10,
+      "none": 14,
       "unresolved": 0
     },
     "ai": {
-      "gain": 47,
-      "loss": 6,
-      "mixed": 9,
-      "none": 11,
+      "gain": 40,
+      "loss": 4,
+      "mixed": 5,
+      "none": 18,
       "unresolved": 0
     }
   },
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "8c76a4957eda5251e9e667cd6e1e38d1cae1a8eb43f1b1ef9bd6bb5afff3e166",
+    "content_sha256": "6c0d14b5cc0869dade4b0abb3a4f8abaa1c34536da6e07deaa7ecda45fb156a2",
     "counts": {
-      "collected_developments": 139,
-      "collected_sources": 145,
-      "eligible_developments": 73,
-      "eligible_sources": 77,
-      "excluded_developments": 66,
-      "excluded_sources": 68
+      "collected_developments": 134,
+      "collected_sources": 143,
+      "eligible_developments": 67,
+      "eligible_sources": 73,
+      "excluded_developments": 67,
+      "excluded_sources": 70
     },
     "denominator": {
       "unit": "distinct_development",
-      "value": 73
+      "value": 67
     }
   },
   "collection_inventory": {
-    "coverage_units": 145,
-    "event_units": 139,
+    "coverage_units": 143,
+    "event_units": 134,
     "scope": "Collection inventory; excluded from complete-content findings.",
     "legacy_distributions": {
       "discovery_markets": [
         {
           "country_iso3": "CAN",
           "name": "Canada",
-          "article_count": 58,
-          "unique_publishers": 47,
+          "article_count": 54,
+          "unique_publishers": 37,
           "languages": [
             "en",
             "fr"
           ],
           "top_publishers": [
             {
-              "publisher": "The Globe and Mail",
-              "article_count": 5
+              "publisher": "Le Devoir",
+              "article_count": 6
             },
             {
               "publisher": "arabcanadanews.ca",
-              "article_count": 5
+              "article_count": 4
             },
             {
-              "publisher": "Le Devoir",
+              "publisher": "La Presse",
+              "article_count": 4
+            },
+            {
+              "publisher": "Radio-Canada",
               "article_count": 3
             },
             {
-              "publisher": "Les Echos",
+              "publisher": "The Globe and Mail",
               "article_count": 2
-            },
-            {
-              "publisher": "98.5 Montréal",
-              "article_count": 1
-            }
-          ],
-          "note": "Discovery-market counts can overlap because the same article may appear in more than one search market."
-        },
-        {
-          "country_iso3": "FRA",
-          "name": "France",
-          "article_count": 30,
-          "unique_publishers": 28,
-          "languages": [
-            "fr"
-          ],
-          "top_publishers": [
-            {
-              "publisher": "Les Echos",
-              "article_count": 3
-            },
-            {
-              "publisher": "La Croix",
-              "article_count": 1
-            },
-            {
-              "publisher": "RFI",
-              "article_count": 1
-            },
-            {
-              "publisher": "Europe 1",
-              "article_count": 1
-            },
-            {
-              "publisher": "Carenews",
-              "article_count": 1
-            }
-          ],
-          "note": "Discovery-market counts can overlap because the same article may appear in more than one search market."
-        },
-        {
-          "country_iso3": "USA",
-          "name": "United States",
-          "article_count": 29,
-          "unique_publishers": 29,
-          "languages": [
-            "en"
-          ],
-          "top_publishers": [
-            {
-              "publisher": "Florida Atlantic University",
-              "article_count": 1
-            },
-            {
-              "publisher": "Phys.org",
-              "article_count": 1
-            },
-            {
-              "publisher": "The College Voice",
-              "article_count": 1
-            },
-            {
-              "publisher": "Beth Israel Deaconess Medical Center",
-              "article_count": 1
-            },
-            {
-              "publisher": "KUOW",
-              "article_count": 1
             }
           ],
           "note": "Discovery-market counts can overlap because the same article may appear in more than one search market."
@@ -161,30 +97,62 @@
         {
           "country_iso3": "CHN",
           "name": "China",
-          "article_count": 28,
-          "unique_publishers": 21,
+          "article_count": 30,
+          "unique_publishers": 20,
           "languages": [
             "zh-cn"
           ],
           "top_publishers": [
             {
-              "publisher": "上海国际人才网",
-              "article_count": 3
+              "publisher": "新华网",
+              "article_count": 5
+            },
+            {
+              "publisher": "上海外国语大学",
+              "article_count": 2
+            },
+            {
+              "publisher": "江南大学新闻网",
+              "article_count": 2
             },
             {
               "publisher": "中国科技网",
               "article_count": 2
             },
             {
-              "publisher": "北京市人民政府门户网站",
+              "publisher": "UN News",
+              "article_count": 2
+            }
+          ],
+          "note": "Discovery-market counts can overlap because the same article may appear in more than one search market."
+        },
+        {
+          "country_iso3": "FRA",
+          "name": "France",
+          "article_count": 29,
+          "unique_publishers": 24,
+          "languages": [
+            "fr"
+          ],
+          "top_publishers": [
+            {
+              "publisher": "France 24",
               "article_count": 2
             },
             {
-              "publisher": "BBC",
+              "publisher": "Courrier international",
               "article_count": 2
             },
             {
-              "publisher": "新华网",
+              "publisher": "Église catholique en France",
+              "article_count": 2
+            },
+            {
+              "publisher": "Next.ink",
+              "article_count": 2
+            },
+            {
+              "publisher": "BFM",
               "article_count": 2
             }
           ],
@@ -193,6 +161,38 @@
         {
           "country_iso3": "GBR",
           "name": "United Kingdom",
+          "article_count": 29,
+          "unique_publishers": 27,
+          "languages": [
+            "en"
+          ],
+          "top_publishers": [
+            {
+              "publisher": "Fstoppers",
+              "article_count": 2
+            },
+            {
+              "publisher": "Legal 500",
+              "article_count": 2
+            },
+            {
+              "publisher": "The Telegraph",
+              "article_count": 1
+            },
+            {
+              "publisher": "Bank Policy Institute",
+              "article_count": 1
+            },
+            {
+              "publisher": "The Independent",
+              "article_count": 1
+            }
+          ],
+          "note": "Discovery-market counts can overlap because the same article may appear in more than one search market."
+        },
+        {
+          "country_iso3": "USA",
+          "name": "United States",
           "article_count": 27,
           "unique_publishers": 23,
           "languages": [
@@ -200,23 +200,23 @@
           ],
           "top_publishers": [
             {
-              "publisher": "The Guardian",
+              "publisher": "CNBC",
               "article_count": 3
             },
             {
-              "publisher": "Daily Sabah",
+              "publisher": "TechCrunch",
               "article_count": 2
             },
             {
-              "publisher": "Bloomberg.com",
+              "publisher": "Georgetown University",
               "article_count": 2
             },
             {
-              "publisher": "The Decoder",
+              "publisher": "Bank Policy Institute",
               "article_count": 1
             },
             {
-              "publisher": "Phys.org",
+              "publisher": "AppleInsider",
               "article_count": 1
             }
           ],
@@ -224,50 +224,110 @@
         }
       ],
       "sources": {
-        "unique_publishers": 121,
+        "unique_publishers": 106,
         "rows": [
           {
-            "publisher": "arabcanadanews.ca",
-            "article_count": 5,
-            "unique_event_count": 5
-          },
-          {
-            "publisher": "The Globe and Mail",
-            "article_count": 5,
-            "unique_event_count": 5
-          },
-          {
-            "publisher": "Bloomberg.com",
-            "article_count": 3,
-            "unique_event_count": 3
-          },
-          {
             "publisher": "Le Devoir",
+            "article_count": 6,
+            "unique_event_count": 6
+          },
+          {
+            "publisher": "新华网",
+            "article_count": 5,
+            "unique_event_count": 5
+          },
+          {
+            "publisher": "arabcanadanews.ca",
+            "article_count": 4,
+            "unique_event_count": 4
+          },
+          {
+            "publisher": "La Presse",
+            "article_count": 4,
+            "unique_event_count": 4
+          },
+          {
+            "publisher": "CNBC",
             "article_count": 3,
             "unique_event_count": 3
           },
           {
-            "publisher": "Les Echos",
+            "publisher": "Radio-Canada",
             "article_count": 3,
             "unique_event_count": 3
           },
           {
-            "publisher": "The Guardian",
-            "article_count": 3,
-            "unique_event_count": 3
-          },
-          {
-            "publisher": "上海国际人才网",
-            "article_count": 3,
-            "unique_event_count": 3
-          },
-          {
-            "publisher": "BBC",
+            "publisher": "BFM",
             "article_count": 2,
             "unique_event_count": 2
           },
           {
-            "publisher": "Daily Sabah",
+            "publisher": "Courrier international",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "France 24",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "Fstoppers",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "Georgetown University",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "Legal 500",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "Nature",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "Next.ink",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "TechCrunch",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "The Conversation",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "The Globe and Mail",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "UN News",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "World Economic Forum",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "Église catholique en France",
+            "article_count": 2,
+            "unique_event_count": 2
+          },
+          {
+            "publisher": "上海外国语大学",
             "article_count": 2,
             "unique_event_count": 2
           },
@@ -277,32 +337,17 @@
             "unique_event_count": 2
           },
           {
-            "publisher": "人民日报",
+            "publisher": "江南大学新闻网",
             "article_count": 2,
             "unique_event_count": 2
           },
           {
-            "publisher": "北京市人民政府门户网站",
+            "publisher": "中华人民共和国外交部",
             "article_count": 2,
-            "unique_event_count": 2
-          },
-          {
-            "publisher": "新华网",
-            "article_count": 2,
-            "unique_event_count": 2
-          },
-          {
-            "publisher": "21财经",
-            "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "98.5 Montréal",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "ABC7 Bay Area",
+            "publisher": "Acteurs Publics",
             "article_count": 1,
             "unique_event_count": 1
           },
@@ -312,102 +357,77 @@
             "unique_event_count": 1
           },
           {
-            "publisher": "africaradio.com",
+            "publisher": "Africanews",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "AIMultiple",
+            "publisher": "Al Jazeera",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Aleteia",
+            "publisher": "Anadolu Ajansı",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "American Library Association",
+            "publisher": "AppleInsider",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Ash Center",
+            "publisher": "Bank Policy Institute",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Beth Israel Deaconess Medical Center",
+            "publisher": "BBC",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "BFM",
+            "publisher": "Chris Skinner's blog",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Brantford Expositor",
+            "publisher": "Cigref",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "C-SPAN",
+            "publisher": "CNET",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Carenews",
+            "publisher": "College of Policing",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Castanet",
+            "publisher": "Cornell Chronicle",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "CityNews Vancouver",
+            "publisher": "Creative Boom",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Education Week",
+            "publisher": "CyberScoop",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "ESA",
+            "publisher": "ec.europa.eu",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Europe 1",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Exponential View | Azeem Azhar",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Florida Atlantic University",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Fortune",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "France 24",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Franceinfo",
+            "publisher": "Finance et Investissement",
             "article_count": 1,
             "unique_event_count": 1
           },
@@ -417,137 +437,92 @@
             "unique_event_count": 1
           },
           {
-            "publisher": "Futura, le média qui explore le monde",
+            "publisher": "Harvard Medical School",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Galaxy",
+            "publisher": "https://padel-magazine.co.uk/",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "House Judiciary Committee Republicans | (.gov)",
+            "publisher": "IAI TV",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Hürriyet Daily News",
+            "publisher": "Indo-Pacific Defense FORUM",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Iberdrola",
+            "publisher": "Infosecurity Magazine",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "International Labour Organization",
+            "publisher": "JDN",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "JD Supra",
+            "publisher": "Journal de Québec",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Journaldesvoisins.com",
+            "publisher": "L'Echo touristique",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "KCRA",
+            "publisher": "La Gazette France",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Keiser University",
+            "publisher": "Le Bulletin des agriculteurs",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "KUOW",
+            "publisher": "Lefebvre Dalloz Compétences",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "L'Express",
+            "publisher": "Legis1",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "l'Opinion",
+            "publisher": "Les Echos",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "L'Opinion Indépendante",
+            "publisher": "Lien Multimédia",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "L'Usine Digitale",
+            "publisher": "Made in Marseille",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "La Croix",
+            "publisher": "Massachusetts Daily Collegian",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "La Presse",
+            "publisher": "Ministère de la Culture",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Lawfare",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Le Club de Mediapart",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Le Figaro",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Le Monde.fr",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Le Temps",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Les Affaires",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "LTTS",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "L’actualité",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Michigan Farm News",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "Ministère des Armées",
+            "publisher": "MIT News",
             "article_count": 1,
             "unique_event_count": 1
           },
@@ -557,32 +532,37 @@
             "unique_event_count": 1
           },
           {
-            "publisher": "Nasdaq",
+            "publisher": "MV Times",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "News-Medical",
+            "publisher": "National Newswatch",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "next.ink",
+            "publisher": "National Post",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Next.ink",
+            "publisher": "NBC 6 South Florida",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "NTT Data",
+            "publisher": "Nextgov/FCW",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Ottawa Citizen",
+            "publisher": "Niagara-on-the-Lake Local",
+            "article_count": 1,
+            "unique_event_count": 1
+          },
+          {
+            "publisher": "Oral Health Group",
             "article_count": 1,
             "unique_event_count": 1
           },
@@ -592,7 +572,12 @@
             "unique_event_count": 1
           },
           {
-            "publisher": "Radio France",
+            "publisher": "Politics.co.uk",
+            "article_count": 1,
+            "unique_event_count": 1
+          },
+          {
+            "publisher": "Pèse sur start",
             "article_count": 1,
             "unique_event_count": 1
           },
@@ -602,22 +587,17 @@
             "unique_event_count": 1
           },
           {
-            "publisher": "Reuters",
+            "publisher": "Research Information",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "RFI",
+            "publisher": "Rexecode",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Route One",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "SC Media",
+            "publisher": "Sciences et Avenir",
             "article_count": 1,
             "unique_event_count": 1
           },
@@ -627,172 +607,132 @@
             "unique_event_count": 1
           },
           {
-            "publisher": "SiliconANGLE",
+            "publisher": "Semafor",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Sud Ouest",
+            "publisher": "Siècle Digital",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The 74 Million",
+            "publisher": "Sky News",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The American Journal of Managed Care",
+            "publisher": "Telos-eu.",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The Bookseller",
+            "publisher": "The Independent",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The College Voice",
+            "publisher": "The Institute of Cancer Research (ICR)",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The CPA Journal",
+            "publisher": "The New York Times",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The Decoder",
+            "publisher": "The Telegraph",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The Free Press",
+            "publisher": "The Verge",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The Intercept",
+            "publisher": "TheBanker.com",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The National",
+            "publisher": "Touteleurope.eu",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "The Western Producer",
+            "publisher": "TVA Nouvelles",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "TIME France",
+            "publisher": "TVBEurope",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Tomorrow's Affairs",
+            "publisher": "Université Marie & Louis Pasteur",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Toronto Star",
+            "publisher": "Vatican News",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "UConn Today",
+            "publisher": "World Trade Organization",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "UN News",
+            "publisher": "WSJ",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "UNSA",
+            "publisher": "www.coe.int",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Vancouver Sun",
+            "publisher": "York College",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Virginia Mercury",
+            "publisher": "الهيئة العامة للاستعلامات",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "VTDigger",
+            "publisher": "中国教育新闻网",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "WDBJ7",
+            "publisher": "人民日报",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "WSLS",
+            "publisher": "人民论坛网",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "WUSA9",
+            "publisher": "北京日报",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Yahoo Finance UK",
+            "publisher": "华东政法大学",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "Yahoo! Finance Canada",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "سانا",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "وكالة الأنباء السعودية",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "东方财富网",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "中国日报网",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "人大新闻网",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "光明网",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "北京大学新闻网",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "同济大学新闻网",
+            "publisher": "华南师范大学新闻网",
             "article_count": 1,
             "unique_event_count": 1
           },
@@ -802,32 +742,17 @@
             "unique_event_count": 1
           },
           {
-            "publisher": "学术桥",
+            "publisher": "深圳政府在线",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "安全内参",
+            "publisher": "财新",
             "article_count": 1,
             "unique_event_count": 1
           },
           {
-            "publisher": "杭州网",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "武汉理工大学",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "清华大学",
-            "article_count": 1,
-            "unique_event_count": 1
-          },
-          {
-            "publisher": "财联社",
+            "publisher": "驻德国大使馆",
             "article_count": 1,
             "unique_event_count": 1
           }
@@ -837,142 +762,138 @@
         "themes": [
           {
             "label": "Other AI developments",
-            "count": 28,
-            "share": 0.1931
+            "count": 36,
+            "share": 0.2517
           },
           {
             "label": "Government & rules",
-            "count": 20,
-            "share": 0.1379
+            "count": 21,
+            "share": 0.1469
           },
           {
             "label": "Education & research",
-            "count": 18,
-            "share": 0.1241
+            "count": 16,
+            "share": 0.1119
           },
           {
             "label": "Business & productivity",
-            "count": 13,
-            "share": 0.0897
-          },
-          {
-            "label": "Safety, security & misinformation",
-            "count": 9,
-            "share": 0.0621
-          },
-          {
-            "label": "Healthcare",
-            "count": 8,
-            "share": 0.0552
-          },
-          {
-            "label": "Work & jobs",
-            "count": 8,
-            "share": 0.0552
-          },
-          {
-            "label": "Government, rights & regulation",
-            "count": 7,
-            "share": 0.0483
-          },
-          {
-            "label": "AI products & model releases",
-            "count": 6,
-            "share": 0.0414
-          },
-          {
-            "label": "Business, markets & investment",
-            "count": 6,
-            "share": 0.0414
-          },
-          {
-            "label": "Infrastructure & investment",
-            "count": 5,
-            "share": 0.0345
-          },
-          {
-            "label": "Creativity & intellectual property",
-            "count": 4,
-            "share": 0.0276
-          },
-          {
-            "label": "International affairs & defence",
-            "count": 3,
-            "share": 0.0207
+            "count": 14,
+            "share": 0.0979
           },
           {
             "label": "Consumer services",
-            "count": 2,
-            "share": 0.0138
+            "count": 9,
+            "share": 0.0629
           },
           {
-            "label": "Events & ecosystem",
+            "label": "Creativity & intellectual property",
+            "count": 9,
+            "share": 0.0629
+          },
+          {
+            "label": "Government, rights & regulation",
+            "count": 9,
+            "share": 0.0629
+          },
+          {
+            "label": "Safety, security & misinformation",
+            "count": 5,
+            "share": 0.035
+          },
+          {
+            "label": "Privacy & security",
+            "count": 4,
+            "share": 0.028
+          },
+          {
+            "label": "Business, markets & investment",
+            "count": 3,
+            "share": 0.021
+          },
+          {
+            "label": "Infrastructure & investment",
+            "count": 3,
+            "share": 0.021
+          },
+          {
+            "label": "Science & research",
+            "count": 3,
+            "share": 0.021
+          },
+          {
+            "label": "AI products & model releases",
             "count": 2,
-            "share": 0.0138
+            "share": 0.014
+          },
+          {
+            "label": "Education & learning",
+            "count": 2,
+            "share": 0.014
           },
           {
             "label": "Health & medicine",
             "count": 2,
-            "share": 0.0138
+            "share": 0.014
           },
           {
-            "label": "Work, jobs & skills",
+            "label": "Infrastructure, chips & energy",
             "count": 2,
-            "share": 0.0138
+            "share": 0.014
           },
           {
-            "label": "Privacy & security",
+            "label": "Healthcare",
             "count": 1,
-            "share": 0.0069
+            "share": 0.007
           },
           {
-            "label": "Science & research",
+            "label": "International affairs & defence",
             "count": 1,
-            "share": 0.0069
+            "share": 0.007
+          },
+          {
+            "label": "Work & jobs",
+            "count": 1,
+            "share": 0.007
           }
         ],
         "by_status": {
-          "contracting": {
-            "count": 3,
-            "share": 0.0207
-          },
           "expanding": {
-            "count": 27,
-            "share": 0.1862
+            "count": 30,
+            "share": 0.2098
           },
           "mixed": {
-            "count": 34,
-            "share": 0.2345
+            "count": 33,
+            "share": 0.2308
           },
           "non_empowerment": {
-            "count": 16,
-            "share": 0.1103
+            "count": 17,
+            "share": 0.1189
           },
           "unclear": {
-            "count": 65,
-            "share": 0.4483
+            "count": 63,
+            "share": 0.4406
           }
         },
         "by_narrative": {
           "contested": {
-            "count": 33,
-            "share": 0.2276
+            "count": 31,
+            "share": 0.2168
           },
           "descriptive_neutral": {
-            "count": 6,
-            "share": 0.0414
+            "count": 7,
+            "share": 0.049
           },
           "opportunity": {
-            "count": 34,
-            "share": 0.2345
+            "count": 35,
+            "share": 0.2448
           },
           "threat": {
-            "count": 7,
-            "share": 0.0483
+            "count": 6,
+            "share": 0.042
           },
           "unclear": {
-            "count": 65,
-            "share": 0.4483
+            "count": 64,
+            "share": 0.4476
           }
         }
       },
@@ -980,263 +901,265 @@
         "themes": [
           {
             "label": "Other AI developments",
-            "count": 27,
-            "share": 0.1942
-          },
-          {
-            "label": "Education & research",
-            "count": 18,
-            "share": 0.1295
+            "count": 33,
+            "share": 0.2463
           },
           {
             "label": "Government & rules",
-            "count": 18,
-            "share": 0.1295
+            "count": 20,
+            "share": 0.1493
+          },
+          {
+            "label": "Education & research",
+            "count": 15,
+            "share": 0.1119
           },
           {
             "label": "Business & productivity",
-            "count": 11,
-            "share": 0.0791
-          },
-          {
-            "label": "Safety, security & misinformation",
-            "count": 9,
-            "share": 0.0647
-          },
-          {
-            "label": "Healthcare",
-            "count": 8,
-            "share": 0.0576
-          },
-          {
-            "label": "Work & jobs",
-            "count": 8,
-            "share": 0.0576
+            "count": 14,
+            "share": 0.1045
           },
           {
             "label": "Government, rights & regulation",
-            "count": 7,
-            "share": 0.0504
-          },
-          {
-            "label": "Business, markets & investment",
-            "count": 6,
-            "share": 0.0432
-          },
-          {
-            "label": "AI products & model releases",
-            "count": 5,
-            "share": 0.036
-          },
-          {
-            "label": "Infrastructure & investment",
-            "count": 5,
-            "share": 0.036
-          },
-          {
-            "label": "Creativity & intellectual property",
-            "count": 4,
-            "share": 0.0288
-          },
-          {
-            "label": "International affairs & defence",
-            "count": 3,
-            "share": 0.0216
+            "count": 9,
+            "share": 0.0672
           },
           {
             "label": "Consumer services",
-            "count": 2,
-            "share": 0.0144
+            "count": 8,
+            "share": 0.0597
           },
           {
-            "label": "Events & ecosystem",
+            "label": "Creativity & intellectual property",
+            "count": 6,
+            "share": 0.0448
+          },
+          {
+            "label": "Safety, security & misinformation",
+            "count": 5,
+            "share": 0.0373
+          },
+          {
+            "label": "Privacy & security",
+            "count": 4,
+            "share": 0.0299
+          },
+          {
+            "label": "Business, markets & investment",
+            "count": 3,
+            "share": 0.0224
+          },
+          {
+            "label": "Infrastructure & investment",
+            "count": 3,
+            "share": 0.0224
+          },
+          {
+            "label": "Science & research",
+            "count": 3,
+            "share": 0.0224
+          },
+          {
+            "label": "AI products & model releases",
             "count": 2,
-            "share": 0.0144
+            "share": 0.0149
+          },
+          {
+            "label": "Education & learning",
+            "count": 2,
+            "share": 0.0149
           },
           {
             "label": "Health & medicine",
             "count": 2,
-            "share": 0.0144
+            "share": 0.0149
           },
           {
-            "label": "Work, jobs & skills",
+            "label": "Infrastructure, chips & energy",
             "count": 2,
-            "share": 0.0144
+            "share": 0.0149
           },
           {
-            "label": "Privacy & security",
+            "label": "Healthcare",
             "count": 1,
-            "share": 0.0072
+            "share": 0.0075
           },
           {
-            "label": "Science & research",
+            "label": "International affairs & defence",
             "count": 1,
-            "share": 0.0072
+            "share": 0.0075
+          },
+          {
+            "label": "Work & jobs",
+            "count": 1,
+            "share": 0.0075
           }
         ],
         "by_status": {
-          "contracting": {
-            "count": 3,
-            "share": 0.0216
-          },
           "expanding": {
-            "count": 26,
-            "share": 0.1871
+            "count": 25,
+            "share": 0.1866
           },
           "mixed": {
-            "count": 31,
-            "share": 0.223
+            "count": 32,
+            "share": 0.2388
           },
           "non_empowerment": {
-            "count": 78,
-            "share": 0.5612
-          },
-          "unclear": {
-            "count": 1,
-            "share": 0.0072
+            "count": 77,
+            "share": 0.5746
           }
         },
         "by_narrative": {
           "contested": {
-            "count": 32,
-            "share": 0.2302
+            "count": 28,
+            "share": 0.209
           },
           "descriptive_neutral": {
             "count": 6,
-            "share": 0.0432
+            "share": 0.0448
           },
           "opportunity": {
-            "count": 31,
-            "share": 0.223
+            "count": 33,
+            "share": 0.2463
           },
           "threat": {
-            "count": 7,
-            "share": 0.0504
+            "count": 6,
+            "share": 0.0448
           },
           "unclear": {
-            "count": 63,
-            "share": 0.4532
+            "count": 61,
+            "share": 0.4552
           }
         }
       },
       "non_empowerment": {
         "coverage": {
-          "unit_count": 16,
+          "unit_count": 17,
           "themes": [
             {
               "label": "Business & productivity",
               "count": 5,
-              "share": 0.3125
-            },
-            {
-              "label": "Infrastructure & investment",
-              "count": 4,
-              "share": 0.25
-            },
-            {
-              "label": "Education & research",
-              "count": 3,
-              "share": 0.1875
-            },
-            {
-              "label": "Work & jobs",
-              "count": 2,
-              "share": 0.125
+              "share": 0.2941
             },
             {
               "label": "Government & rules",
+              "count": 4,
+              "share": 0.2353
+            },
+            {
+              "label": "Infrastructure & investment",
+              "count": 3,
+              "share": 0.1765
+            },
+            {
+              "label": "Creativity & intellectual property",
+              "count": 2,
+              "share": 0.1176
+            },
+            {
+              "label": "Consumer services",
               "count": 1,
-              "share": 0.0625
+              "share": 0.0588
             },
             {
               "label": "Other AI developments",
               "count": 1,
-              "share": 0.0625
+              "share": 0.0588
+            },
+            {
+              "label": "Privacy & security",
+              "count": 1,
+              "share": 0.0588
             }
           ]
         },
         "event": {
-          "unit_count": 78,
+          "unit_count": 77,
           "themes": [
             {
               "label": "Other AI developments",
-              "count": 27,
-              "share": 0.3462
-            },
-            {
-              "label": "Safety, security & misinformation",
-              "count": 9,
-              "share": 0.1154
+              "count": 33,
+              "share": 0.4286
             },
             {
               "label": "Government, rights & regulation",
-              "count": 7,
-              "share": 0.0897
-            },
-            {
-              "label": "Business, markets & investment",
-              "count": 6,
-              "share": 0.0769
-            },
-            {
-              "label": "AI products & model releases",
-              "count": 5,
-              "share": 0.0641
+              "count": 9,
+              "share": 0.1169
             },
             {
               "label": "Business & productivity",
-              "count": 4,
-              "share": 0.0513
-            },
-            {
-              "label": "Infrastructure & investment",
-              "count": 4,
-              "share": 0.0513
-            },
-            {
-              "label": "Education & research",
-              "count": 3,
-              "share": 0.0385
-            },
-            {
-              "label": "Events & ecosystem",
-              "count": 2,
-              "share": 0.0256
+              "count": 5,
+              "share": 0.0649
             },
             {
               "label": "Government & rules",
+              "count": 4,
+              "share": 0.0519
+            },
+            {
+              "label": "Safety, security & misinformation",
+              "count": 4,
+              "share": 0.0519
+            },
+            {
+              "label": "Business, markets & investment",
+              "count": 3,
+              "share": 0.039
+            },
+            {
+              "label": "Infrastructure & investment",
+              "count": 3,
+              "share": 0.039
+            },
+            {
+              "label": "Science & research",
+              "count": 3,
+              "share": 0.039
+            },
+            {
+              "label": "AI products & model releases",
               "count": 2,
-              "share": 0.0256
+              "share": 0.026
+            },
+            {
+              "label": "Creativity & intellectual property",
+              "count": 2,
+              "share": 0.026
+            },
+            {
+              "label": "Education & learning",
+              "count": 2,
+              "share": 0.026
             },
             {
               "label": "Health & medicine",
               "count": 2,
-              "share": 0.0256
+              "share": 0.026
+            },
+            {
+              "label": "Infrastructure, chips & energy",
+              "count": 2,
+              "share": 0.026
+            },
+            {
+              "label": "Consumer services",
+              "count": 1,
+              "share": 0.013
             },
             {
               "label": "International affairs & defence",
-              "count": 2,
-              "share": 0.0256
-            },
-            {
-              "label": "Work & jobs",
-              "count": 2,
-              "share": 0.0256
-            },
-            {
-              "label": "Work, jobs & skills",
-              "count": 2,
-              "share": 0.0256
-            },
-            {
-              "label": "Science & research",
               "count": 1,
-              "share": 0.0128
+              "share": 0.013
+            },
+            {
+              "label": "Privacy & security",
+              "count": 1,
+              "share": 0.013
             }
           ]
         }
       }
     }
   },
-  "source_relationship_sha256": "90719ce7eab64ddbf9625572ae0dce7a6319268d6b59bede740fa241e6f4eee4"
+  "source_relationship_sha256": "f15b91c22504b37ea500d09c892190d29865d96bd0fbb50fdef845aa5f9ad436"
 }
