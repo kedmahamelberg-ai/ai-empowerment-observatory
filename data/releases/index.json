@@ -1,12 +1,12 @@
 {
   "schema_version": "aieo_release_index_v3.0",
-  "updated_at": "2026-12-20T17:01:37.160976Z",
-  "release_count": 18,
-  "weekly_release_count": 18,
+  "updated_at": "2026-12-20T17:15:53.956757Z",
+  "release_count": 19,
+  "weekly_release_count": 19,
   "historical_snapshot_count": 1,
-  "publication_snapshot_count": 19,
-  "current_release_id": "2026-W50",
-  "current_revision": 3,
+  "publication_snapshot_count": 20,
+  "current_release_id": "2026-W51",
+  "current_revision": 1,
   "data_current_through": "2026-12-20T17:01:19.494454+00:00",
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
@@ -1581,6 +1581,30 @@
       "amplification_gap": 8.3635,
       "audit_status": "pending",
       "validation_status": "passed"
+    },
+    {
+      "release_id": "2026-W51",
+      "release_type": "weekly",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "generated_at": "2026-12-20T17:15:53.956757Z",
+      "articles": 143,
+      "event_records": 134,
+      "revision": 1,
+      "new_event_records": 133,
+      "first_time_event_records": 133,
+      "recurring_event_records": 1,
+      "resurfaced_event_records": 0,
+      "follow_on_event_records": 0,
+      "possible_historical_match_event_records": 0,
+      "unclassified_novelty_event_records": 0,
+      "rediscovered_article_records": 151,
+      "extra_coverage": 9,
+      "coverage_index": 20.4167,
+      "event_index": 9.9502,
+      "amplification_gap": 10.4665,
+      "audit_status": "pending",
+      "validation_status": "passed"
     }
   ],
   "display_series": [
@@ -2107,28 +2131,56 @@
       "label": "Week ending 2026-12-13",
       "comparable_to_weekly_series": true,
       "connect_to_previous": true
+    },
+    {
+      "release_id": "2026-W51",
+      "release_type": "weekly",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "generated_at": "2026-12-20T17:15:53.956757Z",
+      "articles": 143,
+      "event_records": 134,
+      "revision": 1,
+      "new_event_records": 133,
+      "first_time_event_records": 133,
+      "recurring_event_records": 1,
+      "resurfaced_event_records": 0,
+      "follow_on_event_records": 0,
+      "possible_historical_match_event_records": 0,
+      "unclassified_novelty_event_records": 0,
+      "rediscovered_article_records": 151,
+      "extra_coverage": 9,
+      "coverage_index": 20.4167,
+      "event_index": 9.9502,
+      "amplification_gap": 10.4665,
+      "audit_status": "pending",
+      "validation_status": "passed",
+      "series_kind": "weekly",
+      "label": "Week ending 2026-12-20",
+      "comparable_to_weekly_series": true,
+      "connect_to_previous": true
     }
   ],
   "cumulative_standardized_series": {
-    "distinct_articles": 2500,
-    "distinct_event_records": 2387,
-    "release_count": 18,
+    "distinct_articles": 2642,
+    "distinct_event_records": 2520,
+    "release_count": 19,
     "period_start": "2026-08-10",
-    "period_end": "2026-12-13"
+    "period_end": "2026-12-20"
   },
   "cumulative_since_launch": {
-    "distinct_articles": 2500,
-    "distinct_event_records": 2387,
-    "release_count": 18,
+    "distinct_articles": 2642,
+    "distinct_event_records": 2520,
+    "release_count": 19,
     "period_start": "2026-08-10",
-    "period_end": "2026-12-13",
+    "period_end": "2026-12-20",
     "scope": "standardized_weekly_releases_only",
     "historical_snapshots_excluded": 1
   },
   "month_to_date": {
     "month": "2026-12",
-    "distinct_articles": 279,
-    "distinct_event_records": 268
+    "distinct_articles": 421,
+    "distinct_event_records": 401
   },
   "comparison_rule": {
     "weekly_series": "Connect only consecutive, non-overlapping Monday-Sunday releases.",
