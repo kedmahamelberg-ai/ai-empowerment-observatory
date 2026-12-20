@@ -2,64 +2,64 @@
   "slug": "ai-empowerment-pulse-latest",
   "title": "AI Empowerment Pulse",
   "edition": "Weekly source readings",
-  "release_id": "2026-W50",
-  "release_revision": 2,
-  "period_start": "2026-12-07",
-  "period_end": "2026-12-13",
-  "observation_window": "07 December - 13 December 2026",
+  "release_id": "2026-W51",
+  "release_revision": 1,
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-20",
+  "observation_window": "14 December - 20 December 2026",
   "source_of_truth": "/data/analysis/current.json",
-  "source_release_sha256": "3baa0e18ec66a5fa39daa413fa027abd9f626954b1ea33f7f25f567ee0a96344",
-  "source_relationship_sha256": "90719ce7eab64ddbf9625572ae0dce7a6319268d6b59bede740fa241e6f4eee4",
+  "source_release_sha256": "cd24d983d97e95bc72f67115d7444b024b5f8981321b813d3903b466eb157dca",
+  "source_relationship_sha256": "f15b91c22504b37ea500d09c892190d29865d96bd0fbb50fdef845aa5f9ad436",
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
-    "total": 73,
-    "evidence_complete": 73,
+    "total": 67,
+    "evidence_complete": 67,
     "human": {
-      "gain": 32,
-      "loss": 13,
-      "mixed": 17,
-      "none": 11,
+      "gain": 36,
+      "loss": 7,
+      "mixed": 10,
+      "none": 14,
       "unresolved": 0
     },
     "ai": {
-      "gain": 47,
-      "loss": 6,
-      "mixed": 9,
-      "none": 11,
+      "gain": 40,
+      "loss": 4,
+      "mixed": 5,
+      "none": 18,
       "unresolved": 0
     }
   },
   "file": "/reports/ai-empowerment-pulse-latest.pdf",
-  "coverage_units": 77,
-  "event_units": 73,
+  "coverage_units": 73,
+  "event_units": 67,
   "collection_inventory": {
-    "coverage_units": 145,
-    "event_units": 139,
-    "coverage_index": 18.75,
-    "event_index": 10.3865,
-    "directional_amplification_gap": 8.3635,
+    "coverage_units": 143,
+    "event_units": 134,
+    "coverage_index": 20.4167,
+    "event_index": 9.9502,
+    "directional_amplification_gap": 10.4665,
     "scope": "Legacy collection indices; not complete-content findings."
   },
-  "coverage_event_ratio": 1.0547945205479452,
+  "coverage_event_ratio": 1.0895522388059702,
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "8c76a4957eda5251e9e667cd6e1e38d1cae1a8eb43f1b1ef9bd6bb5afff3e166",
+    "content_sha256": "6c0d14b5cc0869dade4b0abb3a4f8abaa1c34536da6e07deaa7ecda45fb156a2",
     "counts": {
-      "collected_developments": 139,
-      "collected_sources": 145,
-      "eligible_developments": 73,
-      "eligible_sources": 77,
-      "excluded_developments": 66,
-      "excluded_sources": 68
+      "collected_developments": 134,
+      "collected_sources": 143,
+      "eligible_developments": 67,
+      "eligible_sources": 73,
+      "excluded_developments": 67,
+      "excluded_sources": 70
     },
     "denominator": {
       "unit": "distinct_development",
-      "value": 73
+      "value": 67
     }
   },
   "pages": 2,
   "schema_version": "aieo_public_brief_v2",
-  "pdf_sha256": "be4ff15195b5e0cdd303a85e16375644422bf3a551466aff2ee5670fee5f1085",
-  "generated_at": "2026-12-18T10:08:18.397032+00:00"
+  "pdf_sha256": "2ad1ce4c80eb1304b4f0bee9cbe65830eeedea22819bb92a1dfad789c023016e",
+  "generated_at": "2026-12-20T17:31:06.668221+00:00"
 }
