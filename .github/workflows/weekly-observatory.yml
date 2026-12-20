@@ -6,6 +6,11 @@ on:
     # The watchdog recovers missed starts without duplicating an active run.
     - cron: "0 16 * * 0"
       timezone: "Europe/Amsterdam"
+    # GitHub may delay or drop a scheduled event, especially on the hour.
+    # UTC fallbacks straddle both Amsterdam offsets. The planner's local
+    # 16:00 cutoff skips the early winter trigger and prevents duplicate work.
+    - cron: "7 14,15 * * 0"
+    - cron: "37 15,16 * * 0"
   workflow_dispatch:
     inputs:
       force:

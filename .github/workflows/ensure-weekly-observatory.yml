@@ -8,12 +8,17 @@ on:
     paths:
       - '.github/workflows/weekly-observatory.yml'
       - '.github/workflows/ensure-weekly-observatory.yml'
+      - 'scripts/ensure_weekly_pipeline.py'
   schedule:
     # Recover missed Sunday starts using the same Amsterdam cutoff as the planner.
     - cron: '17,47 16 * * 0'
       timezone: Europe/Amsterdam
     - cron: '17 18,21 * * 0'
       timezone: Europe/Amsterdam
+    # Independent UTC retries cover both DST offsets and missed timezone
+    # schedules. The watchdog checks the target release and active runs before
+    # dispatching, so extra checks cannot start a second collection.
+    - cron: '23,53 14-22 * * 0'
     # Later checks recover stalled publication and rate-limit interruptions.
     - cron: '17 2,7,10 * * 1'
       timezone: Europe/Amsterdam
