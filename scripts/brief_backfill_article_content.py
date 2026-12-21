@@ -610,8 +610,16 @@ def trim_page_chrome(text: str) -> str:
     return text
 
 def choose_best_extraction(html: str, url: str = ""):
-    candidates = list(recovery.embedded_bodies(html, url))
     soup = BeautifulSoup(html, "html.parser")
+    # Le Devoir embeds unrelated headlines between reporting paragraphs.
+    # Remove only that component before all extractors score the page.
+    if urlsplit(url).hostname in {"ledevoir.com", "www.ledevoir.com"}:
+        rails = soup.select(".article-text .extra.lire-aussi")
+        for rail in rails:
+            rail.decompose()
+        if rails:
+            html = str(soup)
+    candidates = list(recovery.embedded_bodies(html, url))
     selectors = recovery.ARTICLE_SELECTORS
     # The French competition authority puts the full communiqué in this named
     # Drupal field while its short notice uses a different body field.

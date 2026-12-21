@@ -130,6 +130,21 @@ class AcquisitionTests(unittest.TestCase):
         self.assertIn('Final evidence contradicts', picked['text'])
         self.assertNotIn('<p>', picked['text'])
 
+    def test_ledevoir_inline_links_preserve_following_reporting(self):
+        html = (f'<article class="article-text"><p>{BODY}</p>'
+                '<div class="extra lire-aussi"><h3>À lire aussi</h3>'
+                '<a href="/other">Unrelated training headline</a></div>'
+                '<p>The final declaration includes early warnings.</p></article>')
+        text = base.choose_best_extraction(html, "https://www.ledevoir.com/economie/123")["text"]
+        self.assertIn(BODY.split()[0], text)
+        self.assertIn("final declaration", text)
+        self.assertNotIn("Unrelated training", text)
+        self.assertNotIn("À lire aussi", text)
+        from unittest.mock import patch
+        with patch.object(base.recovery, "embedded_bodies", return_value=[]) as embedded:
+            base.choose_best_extraction(html, URL)
+            embedded.assert_called_once_with(html, URL)
+
     def test_article_recommendations_do_not_become_source_evidence(self):
         main = BODY + '\n\nMarc de Beaucorps, CEO chez Finovox.'
         rail = '\n\nARTICLES SIMILAIRES\n\n' + ('Unrelated AI story and navigation.\n\n' * 60)
