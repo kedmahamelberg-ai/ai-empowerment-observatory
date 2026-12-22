@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "public_insights_v4_release_bound",
-    "generated_at": "2026-12-20T19:13:06.851705Z",
+    "generated_at": "2026-12-22T10:47:35.003879Z",
     "release_id": "2026-W51",
     "release_revision": 1,
     "classification_run_id": "c941fc24-3888-4d57-9c1e-a8458cac844e",
@@ -9,8 +9,8 @@
     "observation_start": "2026-12-14",
     "observation_end": "2026-12-20",
     "source_of_truth": "/data/analysis/current.json",
-    "coverage_units": 73,
-    "event_units": 67,
+    "coverage_units": 74,
+    "event_units": 68,
     "extra_coverage": 9,
     "first_time_event_records": 133,
     "follow_on_event_records": 0,
@@ -22,17 +22,17 @@
   "directional_summary": {
     "schema_version": "aieo_independent_directions_v2",
     "policy_version": "source_representations_independent_axes_2026_09",
-    "total": 67,
-    "evidence_complete": 67,
+    "total": 68,
+    "evidence_complete": 68,
     "human": {
       "gain": 36,
       "loss": 7,
       "mixed": 10,
-      "none": 14,
+      "none": 15,
       "unresolved": 0
     },
     "ai": {
-      "gain": 40,
+      "gain": 41,
       "loss": 4,
       "mixed": 5,
       "none": 18,
@@ -41,18 +41,18 @@
   },
   "complete_content": {
     "policy_version": "complete_content_2026_09_v1",
-    "content_sha256": "6c0d14b5cc0869dade4b0abb3a4f8abaa1c34536da6e07deaa7ecda45fb156a2",
+    "content_sha256": "fb0cfd187f4aeb5b2f10a61bda3ddf0f427ae919ab61c6c3ac51f1ac5c182436",
     "counts": {
       "collected_developments": 134,
       "collected_sources": 143,
-      "eligible_developments": 67,
-      "eligible_sources": 73,
-      "excluded_developments": 67,
-      "excluded_sources": 70
+      "eligible_developments": 68,
+      "eligible_sources": 74,
+      "excluded_developments": 66,
+      "excluded_sources": 69
     },
     "denominator": {
       "unit": "distinct_development",
-      "value": 67
+      "value": 68
     }
   },
   "collection_inventory": {
@@ -1161,5 +1161,5 @@
       }
     }
   },
-  "source_relationship_sha256": "f15b91c22504b37ea500d09c892190d29865d96bd0fbb50fdef845aa5f9ad436"
+  "source_relationship_sha256": "4cabd16d375da9da088c09ae6f55433c3bea0c5b83bb30d499c6751c27129161"
 }
