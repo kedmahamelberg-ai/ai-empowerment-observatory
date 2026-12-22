@@ -2,10 +2,10 @@
   "schema_version": "aieo_symbiosis_public_v2.0",
   "release_id": "2026-W51",
   "release_type": "weekly_relationship_lens",
-  "revision": 2,
+  "revision": 3,
   "period_start": "2026-12-14",
   "period_end": "2026-12-20",
-  "generated_at": "2026-12-20T17:29:57.132721Z",
+  "generated_at": "2026-12-22T10:47:29.274863Z",
   "codebook_version": "aieo_news_symbiosis_v0.1",
   "source_release_sha256": "cd24d983d97e95bc72f67115d7444b024b5f8981321b813d3903b466eb157dca",
   "public_status": "current_evidence_reading",
@@ -66,17 +66,17 @@
       "competition": 1,
       "human_enabling_only": 5,
       "human_constraining_only": 3,
-      "ai_enabling_only": 4,
+      "ai_enabling_only": 5,
       "ai_constraining_only": 0,
       "no_clear_relational_signal": 11,
       "ambiguous_relational_signal": 17,
-      "insufficient_evidence": 60
+      "insufficient_evidence": 59
     },
     "display_complete_configuration_count": 34,
-    "display_partial_signal_count": 12,
+    "display_partial_signal_count": 13,
     "display_no_clear_relational_signal_count": 11,
     "display_ambiguous_relational_signal_count": 17,
-    "display_insufficient_evidence_count": 60,
+    "display_insufficient_evidence_count": 59,
     "display_core_four_distribution": {
       "mutualism": 0.794118,
       "ai_benefiting_parasitism": 0.088235,
@@ -85,30 +85,30 @@
     },
     "denominator_note": "The weekly display reports the source evidence available for the current release. A development is kept separate when the available source evidence is not enough to show a clear people outcome.",
     "human_direction_counts": {
-      "neutral": 15,
-      "unclear": 66,
+      "neutral": 16,
+      "unclear": 65,
       "enabling": 36,
       "constraining": 7,
       "mixed": 10
     },
     "ai_direction_counts": {
       "neutral": 20,
-      "unclear": 61,
-      "enabling": 44,
+      "unclear": 60,
+      "enabling": 45,
       "mixed": 5,
       "constraining": 4
     },
     "display_human_direction_counts": {
-      "neutral": 15,
-      "unclear": 66,
+      "neutral": 16,
+      "unclear": 65,
       "enabling": 36,
       "constraining": 7,
       "mixed": 10
     },
     "display_ai_direction_counts": {
       "neutral": 20,
-      "unclear": 61,
-      "enabling": 44,
+      "unclear": 60,
+      "enabling": 45,
       "mixed": 5,
       "constraining": 4
     }
@@ -140,12 +140,12 @@
     "explicit_multi_label_units": 134,
     "distribution_coded_units": 134,
     "body_coverage_counts": {
-      "complete_written_source": 74,
-      "incomplete_written_source": 60
+      "complete_written_source": 75,
+      "incomplete_written_source": 59
     },
     "not_clear_breakdown": {
-      "not_enough_evidence": 66,
-      "no_directional_people_change": 15
+      "not_enough_evidence": 65,
+      "no_directional_people_change": 16
     },
     "overlap_note": "A development may contain more than one signal, so these counts do not have to add up to the weekly total.",
     "relationship_patterns_assessed": 134
@@ -194,17 +194,17 @@
       "competition": 1,
       "human_enabling_only": 4,
       "human_constraining_only": 3,
-      "ai_enabling_only": 6,
+      "ai_enabling_only": 7,
       "ai_constraining_only": 1,
       "no_clear_relational_signal": 7,
       "ambiguous_relational_signal": 20,
-      "insufficient_evidence": 63
+      "insufficient_evidence": 62
     },
     "display_complete_configuration_count": 39,
-    "display_partial_signal_count": 14,
+    "display_partial_signal_count": 15,
     "display_no_clear_relational_signal_count": 7,
     "display_ambiguous_relational_signal_count": 20,
-    "display_insufficient_evidence_count": 63,
+    "display_insufficient_evidence_count": 62,
     "display_core_four_distribution": {
       "ai_benefiting_parasitism": 0.102564,
       "competition": 0.025641,
@@ -8668,21 +8668,28 @@
     {
       "axes": {
         "ai": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "Generative AI is described as widely used in academic writing, with vocabulary patterns associated with its broader adoption appearing in many submitted theses.",
+          "direction": "gain"
         },
         "human": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "The study reports vocabulary shifts in student theses associated with widespread generative-AI use, but it states no resulting human benefit or harm.",
+          "direction": "none"
         },
         "evidence_scope": "written_source",
-        "evidence_types": [],
+        "evidence_types": [
+          "source_representation"
+        ],
         "policy_version": "source_representations_independent_axes_2026_09",
         "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": false,
-        "unresolved_reason": "complete_written_source_unavailable"
+        "evidence_complete": true,
+        "unresolved_reason": ""
       },
-      "relationship_evidence": {},
+      "relationship_evidence": {
+        "mutualism": "",
+        "competition": "",
+        "ai_benefiting_parasitism": "",
+        "human_benefiting_parasitism": ""
+      },
       "relationship_pattern_status": "assessed",
       "event_id": "9f4bb187-cfd7-4bd9-b2a3-834504e1c572",
       "event_title": "Generative AI Used in Most Quebec Theses Changes Vocabulary",
@@ -8700,47 +8707,51 @@
       ],
       "reviewed": false,
       "review_status": "pending",
-      "configuration": "insufficient_evidence",
-      "plain_label": "There is not enough source evidence to classify the relationship",
-      "human_experience_type": "unclear",
-      "ai_expressive_role": "unclear",
-      "human_direction": "unclear",
-      "ai_direction": "unclear",
-      "evidence_status": "insufficient",
-      "content_basis": "not_available",
+      "configuration": "ai_enabling_only",
+      "plain_label": "An AI-side gain is visible; the human side is not established",
+      "human_experience_type": "neutral",
+      "ai_expressive_role": "ai_extension",
+      "human_direction": "neutral",
+      "ai_direction": "enabling",
+      "evidence_status": "sufficient",
+      "content_basis": "full_text",
       "evidence_basis_summary": {
         "input_policy": "full_article_body_required_v1",
         "source_count": 1,
-        "body_coverage": "no_full_body",
+        "body_coverage": "all_sources",
         "source_quality": {
           "5ba07d6098753d46349dbc4659f99fc5": {
-            "flags": [
-              "no_usable_complete_body"
-            ],
-            "usable_complete_body": false
+            "flags": [],
+            "scope": "written_page",
+            "characters": 5474,
+            "body_sha256": "71f5c24f890bb3f601ad6895209b729b02821a65731a8c9df51c72b65386665b",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
           }
         },
         "snippet_sources": 0,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "source_fingerprints": {
-          "5ba07d6098753d46349dbc4659f99fc5": null
+          "5ba07d6098753d46349dbc4659f99fc5": "71f5c24f890bb3f601ad6895209b729b02821a65731a8c9df51c72b65386665b"
         },
         "headline_only_sources": 0,
-        "not_available_sources": 1,
+        "not_available_sources": 0,
         "article_summary_sources": 0
       },
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
-        "source_reading_complete": false,
-        "people_evidence": "",
-        "ai_evidence": "",
-        "flags": [
-          "incomplete_written_source"
-        ]
+        "source_reading_complete": true,
+        "people_evidence": "The study reports vocabulary shifts in student theses associated with widespread generative-AI use, but it states no resulting human benefit or harm.",
+        "ai_evidence": "Generative AI is described as widely used in academic writing, with vocabulary patterns associated with its broader adoption appearing in many submitted theses.",
+        "flags": []
       },
-      "story_country_iso3s": [],
-      "evidence_summary": "No full article body was available, so the source was not model-classified.",
-      "reasoning": "No full article body was available, so the source was not model-classified.",
+      "story_country_iso3s": [
+        "CAN"
+      ],
+      "evidence_summary": "Researchers associate widespread generative-AI use with marked vocabulary changes in Quebec theses, while noting that the study does not prove the documents were directly AI-generated.",
+      "reasoning": "Researchers associate widespread generative-AI use with marked vocabulary changes in Quebec theses, while noting that the study does not prove the documents were directly AI-generated.",
       "relationship_patterns": {
         "mutualism": false,
         "ai_benefiting_parasitism": false,
@@ -8755,7 +8766,7 @@
         "not_clear_yet": true
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "",
+      "public_takeaway": "The study reports vocabulary shifts in student theses associated with widespread generative-AI use, but it states no resulting human benefit or harm.",
       "multi_label_available": true,
       "distribution_coded": true,
       "signal_provenance": "model_classification",
@@ -14631,26 +14642,26 @@
       "gain": 36,
       "loss": 7,
       "mixed": 10,
-      "none": 15,
-      "unresolved": 66
+      "none": 16,
+      "unresolved": 65
     },
     "ai": {
-      "gain": 44,
+      "gain": 45,
       "loss": 4,
       "mixed": 5,
       "none": 20,
-      "unresolved": 61
+      "unresolved": 60
     },
-    "evidence_complete": 74,
+    "evidence_complete": 75,
     "counting_rule": "Each axis partitions the same records. Mixed is one category. The two axes are not added together."
   },
   "direction_policy_version": "source_representations_independent_axes_2026_09",
   "classification_scope": {
     "unit": "development",
     "total": 134,
-    "complete_written_sources": 74,
-    "incomplete_written_sources": 60,
+    "complete_written_sources": 75,
+    "incomplete_written_sources": 59,
     "legacy_configuration_note": "Legacy single-label fields are retained for compatibility; independent axis categories are authoritative under the current policy."
   },
-  "content_sha256": "f15b91c22504b37ea500d09c892190d29865d96bd0fbb50fdef845aa5f9ad436"
+  "content_sha256": "4cabd16d375da9da088c09ae6f55433c3bea0c5b83bb30d499c6751c27129161"
 }

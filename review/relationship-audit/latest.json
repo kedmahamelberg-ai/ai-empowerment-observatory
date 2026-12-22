@@ -1,6 +1,6 @@
 {
   "schema_version": "aieo_relationship_evidence_audit_v1",
-  "generated_at": "2026-12-20T19:13:01.714894Z",
+  "generated_at": "2026-12-22T10:47:29.421036Z",
   "release_id": "2026-W51",
   "period_start": "2026-12-14",
   "period_end": "2026-12-20",
@@ -20,21 +20,21 @@
       "benefit_shown": 36,
       "downside_shown": 7,
       "benefit_and_downside": 10,
-      "no_clear_people_change": 21,
-      "too_little_evidence": 60
+      "no_clear_people_change": 22,
+      "too_little_evidence": 59
     },
     "uneven_effect_count": 7,
     "body_coverage_counts": {
-      "all_sources": 73,
-      "no_full_body": 60,
+      "all_sources": 74,
+      "no_full_body": 59,
       "some_sources": 1
     },
     "reported_body_coverage_counts": {
-      "complete_written_source": 74,
-      "incomplete_written_source": 60
+      "complete_written_source": 75,
+      "incomplete_written_source": 59
     },
     "audit_flag_counts": {
-      "insufficient_evidence": 60
+      "insufficient_evidence": 59
     },
     "plain_language_note": "The five primary outcome counts add up to the weekly total. An uneven effect is a separate detail that can overlap with any outcome."
   },
@@ -3173,40 +3173,40 @@
       "event_id": "9f4bb187-cfd7-4bd9-b2a3-834504e1c572",
       "title": "Generative AI Used in Most Quebec Theses Changes Vocabulary",
       "date": "2026-12-17",
-      "primary_outcome": "too_little_evidence",
-      "primary_outcome_label": "Too little evidence",
+      "primary_outcome": "no_clear_people_change",
+      "primary_outcome_label": "No clear change for people",
       "uneven_effect_noted": false,
       "classification": {
-        "content_basis": "not_available",
-        "evidence_status": "insufficient",
+        "content_basis": "full_text",
+        "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "insufficient_evidence",
+        "configuration": "ai_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
-          "source_reading_complete": false,
-          "people_evidence": "",
-          "ai_evidence": "",
-          "flags": [
-            "incomplete_written_source"
-          ]
+          "source_reading_complete": true,
+          "people_evidence": "The study reports vocabulary shifts in student theses associated with widespread generative-AI use, but it states no resulting human benefit or harm.",
+          "ai_evidence": "Generative AI is described as widely used in academic writing, with vocabulary patterns associated with its broader adoption appearing in many submitted theses.",
+          "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article not available",
+        "label": "Full article used for every source",
         "source_count": 1,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "no_full_body"
+        "body_coverage": "all_sources"
       },
       "source_markets": [
         "CAN",
         "FRA"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "CAN"
+      ],
       "sources": [
         {
           "article_id": "5ba07d6098753d46349dbc4659f99fc5",
@@ -3221,9 +3221,7 @@
           ]
         }
       ],
-      "audit_flags": [
-        "insufficient_evidence"
-      ]
+      "audit_flags": []
     },
     {
       "event_id": "bea94f1b-fc53-4579-964f-09eacea7d874",
