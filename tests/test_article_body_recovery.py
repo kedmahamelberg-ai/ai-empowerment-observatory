@@ -232,6 +232,15 @@ class AcquisitionTests(unittest.TestCase):
         for replacement in ({'link': URL+'-other'}, {'status': 'private'}, {'content': {'rendered': BODY, 'protected': True}}):
             self.assertIsNone(publisher_content(json.dumps({**post, **replacement}).encode(), 'application/json', URL))
 
+    def test_real_blank_pdf_requires_manual_review(self):
+        from pypdf import PdfWriter
+        writer = PdfWriter()
+        writer.add_blank_page(width=120, height=120)
+        buf = io.BytesIO()
+        writer.write(buf)
+        with self.assertRaisesRegex(ValueError, 'without usable text'):
+            pdf_content(buf.getvalue())
+
     def test_linked_pdf_preserves_all_pages_and_rejects_missing_text(self):
         class Reader:
             is_encrypted = False
