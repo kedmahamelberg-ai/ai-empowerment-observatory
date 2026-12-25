@@ -1,9 +1,10 @@
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from recovery_due_guard import prior_attempt
+from recovery_due_guard import checked_attempt, prior_attempt
 
 
 class RecoveryDueGuardTests(unittest.TestCase):
@@ -36,6 +37,27 @@ class RecoveryDueGuardTests(unittest.TestCase):
             "created_at": "2026-12-10T17:00:00Z", "status": "completed",
         }
         self.assertIsNone(prior_attempt([self.current, old], 22))
+
+    @patch("recovery_due_guard.time.sleep")
+    @patch("recovery_due_guard.github_runs")
+    def test_delayed_visibility_still_checks_prior(self, fetch, sleep):
+        prior = dict(self.current, id=21, event="workflow_dispatch")
+        fetch.side_effect = [[], [self.current, prior]]
+        self.assertEqual(checked_attempt("org/repo", "test", 22), prior)
+        sleep.assert_called_once_with(5)
+
+    @patch("recovery_due_guard.time.sleep")
+    @patch("recovery_due_guard.github_runs", return_value=[])
+    def test_visibility_timeout_blocks_recovery(self, fetch, sleep):
+        with self.assertRaises(ValueError):
+            checked_attempt("org/repo", "test", 22)
+        self.assertEqual(fetch.call_count, 4)
+
+    @patch("recovery_due_guard.github_runs", side_effect=OSError)
+    def test_api_error_does_not_retry(self, fetch):
+        with self.assertRaises(OSError):
+            checked_attempt("org/repo", "test", 22)
+        fetch.assert_called_once()
 
     def test_missing_current_run_fails_closed(self):
         with self.assertRaises(ValueError):

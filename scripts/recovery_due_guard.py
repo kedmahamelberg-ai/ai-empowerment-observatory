@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 from datetime import datetime, timedelta, timezone
 from urllib.request import Request, urlopen
 
@@ -50,11 +51,21 @@ def github_runs(repository: str, token: str) -> list[dict]:
     return payload["workflow_runs"]
 
 
+def checked_attempt(repository: str, token: str, current_id: int) -> dict | None:
+    # A newly started run can be absent from the list. Only retry this read.
+    for delay in (0, 5, 15, 30):
+        if delay:
+            time.sleep(delay)
+        runs = github_runs(repository, token)
+        if any(run.get("id") == current_id for run in runs):
+            return prior_attempt(runs, current_id)
+        print(f"Run {current_id} absent from recovery list after {delay}s delay.")
+    raise ValueError("Current recovery run is missing from GitHub's run list")
+
+
 def main() -> int:
-    should_run = True
-    prior = prior_attempt(github_runs(os.environ["GITHUB_REPOSITORY"],
-                                      os.environ["GITHUB_TOKEN"]),
-                          int(os.environ["GITHUB_RUN_ID"]))
+    prior = checked_attempt(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"],
+                            int(os.environ["GITHUB_RUN_ID"]))
     should_run = prior is None
     if prior is not None:
         print(f"Recovery already attempted in the 16-hour window: run {prior['id']}.")
