@@ -1,8 +1,44 @@
 """Add crawler-readable public identity metadata and a sitemap to the artifact."""
 import json, re, html
+from datetime import date
 from pathlib import Path
 from xml.sax.saxutils import escape
 BASE='https://observatory.hamelberg-ai.com'
+
+
+def render_weekly_summary(site, cohort):
+    """Render the published sample before the interactive view takes over."""
+    first, last = (date.fromisoformat(cohort[key]) for key in ('period_start', 'period_end'))
+    period = f'{first.day} {first:%B %Y} – {last.day} {last:%B %Y}'
+    counts = cohort['counts']
+    directions = cohort['directional_summary']['human']
+    included = counts['eligible_developments']
+    if sum(directions.values()) != included:
+        raise ValueError('Weekly summary does not match the published sample')
+    evidence = (
+        f'The Observatory analysed {included} of {counts["collected_developments"]} developments '
+        f'using {counts["eligible_sources"]} complete source pages.'
+    )
+    findings = (
+        f'<p>The reporting described benefits only for people in {directions["gain"]} cases, '
+        f'downsides only in {directions["loss"]} and both in {directions["mixed"]}. '
+        f'In {directions["none"]} cases, the reporting indicated no clear direction for people.</p>'
+    )
+    if directions.get('unresolved'):
+        findings += f'<p>Evidence was incomplete for {directions["unresolved"]} cases.</p>'
+    findings += ('<p>These counts describe news coverage. They do not measure real-world impact. '
+                 '<a href="/methodology/">How the sample is selected</a> · '
+                 '<a href="/data/analysis/current.csv">Weekly classifications (CSV)</a></p>')
+    for relative, placeholder in (('index.html', 'Loading the source evidence…'),
+                                  ('edu/index.html', 'Loading the weekly evidence…')):
+        path = Path(site) / relative
+        markup = path.read_text(encoding='utf-8').replace('Loading dates…', period, 1)
+        if relative == 'index.html':
+            marker = '<div id="primary-findings" aria-live="polite">'
+            markup = markup.replace(marker, marker + findings, 1)
+        else:
+            evidence += ' <a href="/data/analysis/current.csv">Weekly classifications (CSV)</a>'
+        path.write_text(markup.replace(placeholder, evidence, 1), encoding='utf-8')
 
 def add_metadata(root, site):
     identity=json.loads((Path(root)/'config/search-identity.json').read_text())
