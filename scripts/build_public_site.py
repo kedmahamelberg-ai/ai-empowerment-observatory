@@ -19,7 +19,7 @@ from pathlib import Path
 from complete_content import build_cohort, brief_export, export_audit_csv
 from publication_source_reviews import publication_source_views
 from public_directional_release import export_public_csv
-from search_metadata import add_metadata
+from search_metadata import add_metadata, render_weekly_summary
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_site"
@@ -204,6 +204,7 @@ def main() -> None:
     release, relationship = publication_source_views(release, relationship)
     (SITE / "data/releases/current.json").write_text(json.dumps(release, ensure_ascii=False) + "\n", encoding="utf-8")
     cohort = build_cohort(release, relationship)
+    render_weekly_summary(SITE, cohort)
     export = brief_export(release, relationship, cohort)
     relationship["complete_content"] = cohort
     relationship_path.write_text(json.dumps(relationship, ensure_ascii=False) + "\n", encoding="utf-8")
