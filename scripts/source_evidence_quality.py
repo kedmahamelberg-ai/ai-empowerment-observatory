@@ -31,6 +31,10 @@ def assess_body(row: dict[str, Any], *, language: str = "") -> dict[str, Any]:
     actual_hash = hashlib.sha256(str(row.get("body_text") or "").encode("utf-8")).hexdigest()
     if not body:
         flags.append("body_missing")
+    # A video-only ministry page can yield a long link directory.
+    if (re.match(r'^相关链接[：:]\s*[-•]?\s*中央部委', body)
+            and '中国政府网' in body and '干部考录' in body):
+        flags.append("ministry_navigation_only")
     if syndicated_summary_only(body):
         flags.append("syndicated_summary_only")
     if re.search(r"cet [eé]v[eéè]nement est pass[eé]", body, re.I):
