@@ -1,13 +1,13 @@
 {
   "schema_version": "aieo_reconciliation_v1.0",
-  "generated_at": "2026-12-20T17:01:19.493454Z",
-  "run_key": "reconcile_20261220T165945Z",
+  "generated_at": "2026-12-27T19:39:12.878312Z",
+  "run_key": "reconcile_20261227T193727Z",
   "mode": "weekly",
   "status": "success",
   "historical_pool": {
-    "registry_snapshot_id": "registry_e502a980e4bc1d889ba7",
+    "registry_snapshot_id": "registry_a872ebf645ba7efb2a1f",
     "starts_at": "2026-08-05T09:11:42.719519Z",
-    "considered_through": "2026-12-20T16:23:51.620791Z",
+    "considered_through": "2026-12-27T19:16:50.172973Z",
     "canonical_event_count": 989,
     "alias_event_count": 11,
     "story_family_count": 1,
@@ -15,7 +15,7 @@
     "reconciler_version": "longitudinal_v1.4-openai-human-gated"
   },
   "summary": {
-    "candidate_events_checked": 2,
+    "candidate_events_checked": 1,
     "same_event_merges": 0,
     "same_event_merges_human": 0,
     "same_event_merges_model": 0,
@@ -24,8 +24,8 @@
     "follow_on_candidates_for_review": 0,
     "possible_matches_for_review": 0,
     "manual_decisions_applied": 0,
-    "same_topic_only": 2,
-    "occurrences_recorded": 151,
+    "same_topic_only": 1,
+    "occurrences_recorded": 148,
     "strict_merge_lag_days_median": null,
     "resurface_threshold_days": 28.0
   },
