@@ -6,9 +6,9 @@
   "period_start": "2026-01-01",
   "period_end": "2026-12-31",
   "observed_week_start": "2026-08-10",
-  "observed_week_end": "2026-12-20",
-  "generated_at": "2026-12-20T17:30:21.786698Z",
-  "revision": 23,
+  "observed_week_end": "2026-12-27",
+  "generated_at": "2026-12-27T20:02:26.826665Z",
+  "revision": 24,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
@@ -28,45 +28,47 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
   ],
   "weekly_revisions": {
-    "2026-W33": 21,
-    "2026-W34": 19,
-    "2026-W35": 20,
-    "2026-W36": 16,
-    "2026-W37": 15,
-    "2026-W38": 14,
-    "2026-W39": 13,
-    "2026-W40": 13,
-    "2026-W41": 11,
-    "2026-W42": 10,
-    "2026-W43": 9,
-    "2026-W44": 8,
-    "2026-W45": 7,
-    "2026-W46": 6,
-    "2026-W47": 5,
-    "2026-W48": 4,
-    "2026-W49": 3,
-    "2026-W50": 3,
-    "2026-W51": 1
+    "2026-W33": 22,
+    "2026-W34": 20,
+    "2026-W35": 21,
+    "2026-W36": 17,
+    "2026-W37": 16,
+    "2026-W38": 15,
+    "2026-W39": 14,
+    "2026-W40": 14,
+    "2026-W41": 12,
+    "2026-W42": 11,
+    "2026-W43": 10,
+    "2026-W44": 9,
+    "2026-W45": 8,
+    "2026-W46": 7,
+    "2026-W47": 6,
+    "2026-W48": 5,
+    "2026-W49": 4,
+    "2026-W50": 4,
+    "2026-W51": 2,
+    "2026-W52": 1
   },
   "reality": {
-    "distinct_event_records": 2520,
-    "new_developments": 2467,
-    "first_time_event_records": 2466,
+    "distinct_event_records": 2655,
+    "new_developments": 2602,
+    "first_time_event_records": 2601,
     "follow_on_developments": 1,
     "active_story_families": 1
   },
   "attention": {
-    "published_coverage_articles": 2642,
-    "coverage_episode_count": 2664,
-    "recurring_event_appearances": 27,
+    "published_coverage_articles": 2783,
+    "coverage_episode_count": 2807,
+    "recurring_event_appearances": 29,
     "resurfaced_event_appearances": 0,
     "same_event_new_coverage_articles": 2,
-    "rediscovered_article_records": 663,
-    "unique_publications": 1153,
-    "unique_domains": 1099
+    "rediscovered_article_records": 666,
+    "unique_publications": 1181,
+    "unique_domains": 1130
   },
   "replication_delay": {
     "observed_recurrence_count": 2,
@@ -75,63 +77,64 @@
     "p90_days": 6.92
   },
   "article_rediscovery_delay": {
-    "observed_rediscovery_count": 513,
+    "observed_rediscovery_count": 516,
     "median_days": 0.0,
     "p75_days": 0.0,
-    "p90_days": 6.74
+    "p90_days": 6.79
   },
   "distributions": {
     "topics": {
-      "other": 1245,
-      "government_regulation": 371,
-      "education_research": 221,
-      "infrastructure_investment": 197,
-      "creativity_ip": 112,
-      "healthcare": 94,
-      "work_employment": 87,
-      "business_productivity": 80,
-      "privacy_security": 73,
-      "consumer_services": 40
+      "other": 1322,
+      "government_regulation": 384,
+      "education_research": 230,
+      "infrastructure_investment": 201,
+      "creativity_ip": 115,
+      "healthcare": 96,
+      "business_productivity": 91,
+      "work_employment": 91,
+      "privacy_security": 79,
+      "consumer_services": 46
     },
     "empowerment_status": {
-      "non_empowerment": 1534,
-      "expanding": 492,
-      "mixed": 270,
-      "unclear": 180,
-      "contracting": 44
+      "non_empowerment": 1620,
+      "expanding": 509,
+      "mixed": 298,
+      "unclear": 183,
+      "contracting": 45
     }
   },
   "historical_pool": {
     "starts_at": "2026-08-05T09:11:42.719519+00:00",
-    "considered_through": "2026-12-20T16:23:51.620791+00:00",
+    "considered_through": "2026-12-27T19:16:50.172973+00:00",
     "scope": "All prior event records available to the included reconciliations."
   },
   "reconciliation": {
-    "current_through": "2026-12-20T17:01:19.494454+00:00",
+    "current_through": "2026-12-27T19:39:12.879252+00:00",
     "weekly_revisions_included": {
-      "2026-W33": 21,
-      "2026-W34": 19,
-      "2026-W35": 20,
-      "2026-W36": 16,
-      "2026-W37": 15,
-      "2026-W38": 14,
-      "2026-W39": 13,
-      "2026-W40": 13,
-      "2026-W41": 11,
-      "2026-W42": 10,
-      "2026-W43": 9,
-      "2026-W44": 8,
-      "2026-W45": 7,
-      "2026-W46": 6,
-      "2026-W47": 5,
-      "2026-W48": 4,
-      "2026-W49": 3,
-      "2026-W50": 3,
-      "2026-W51": 1
+      "2026-W33": 22,
+      "2026-W34": 20,
+      "2026-W35": 21,
+      "2026-W36": 17,
+      "2026-W37": 16,
+      "2026-W38": 15,
+      "2026-W39": 14,
+      "2026-W40": 14,
+      "2026-W41": 12,
+      "2026-W42": 11,
+      "2026-W43": 10,
+      "2026-W44": 9,
+      "2026-W45": 8,
+      "2026-W46": 7,
+      "2026-W47": 6,
+      "2026-W48": 5,
+      "2026-W49": 4,
+      "2026-W50": 4,
+      "2026-W51": 2,
+      "2026-W52": 1
     },
     "revision_policy": "Original weekly revisions remain accessible; this summary uses the latest accepted restatement."
   },
-  "story": "AIEO observed 2642 newly published AI-news articles. They represented 2467 new developments and 27 appearances of developments already in memory.",
+  "story": "AIEO observed 2783 newly published AI-news articles. They represented 2602 new developments and 29 appearances of developments already in memory.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
   "revision_reason": "A newly completed weekly release was added to this period.",
   "revision_history": [
@@ -527,8 +530,35 @@
         "2026-W50": 3,
         "2026-W51": 1
       }
+    },
+    {
+      "revision": 24,
+      "changed_at": "2026-12-27T20:02:26.826665Z",
+      "reason": "A newly completed weekly release was added to this period.",
+      "weekly_revisions": {
+        "2026-W33": 22,
+        "2026-W34": 20,
+        "2026-W35": 21,
+        "2026-W36": 17,
+        "2026-W37": 16,
+        "2026-W38": 15,
+        "2026-W39": 14,
+        "2026-W40": 14,
+        "2026-W41": 12,
+        "2026-W42": 11,
+        "2026-W43": 10,
+        "2026-W44": 9,
+        "2026-W45": 8,
+        "2026-W46": 7,
+        "2026-W47": 6,
+        "2026-W48": 5,
+        "2026-W49": 4,
+        "2026-W50": 4,
+        "2026-W51": 2,
+        "2026-W52": 1
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/annual/archive/2026/revision-22.json",
-  "content_sha256": "de3ef6614c9ea87e2715d54f09ae2b0984a6eb69420c2591ac86f0ee5de4a038"
+  "previous_revision_path": "/data/releases/annual/archive/2026/revision-23.json",
+  "content_sha256": "27b0a7ee02d7bcc1d63f95020a7bf30ededa010e24e8d26710025a7591b8f1aa"
 }
