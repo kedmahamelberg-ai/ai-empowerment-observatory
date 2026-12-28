@@ -15,13 +15,14 @@ function openPage({ url = site + '/edu/', referrer = '', hidden = false, online 
   const document = {
     referrer,
     visibilityState: hidden ? 'hidden' : 'visible',
-    head: { appendChild: script => scripts.push(script) },
-    createElement: () => ({}),
+    head: { appendChild: node => { if (node.src) scripts.push(node); } },
+    body: { appendChild() {} }, cookie: "", querySelector: () => null,
+    createElement: () => ({ setAttribute() {}, addEventListener() {} }),
     addEventListener: (event, callback) => listeners.set(event, callback),
     removeEventListener: event => listeners.delete(event)
   };
   runInNewContext(code, {
-    window, document, URL, URLSearchParams, location: new URL(url), navigator,
+    window, document, URL, URLSearchParams, history: {replaceState() {}}, location: new URL(url), navigator,
     fetch: (url, options) => {
       requests.push({ url, options });
       return Promise.resolve();
