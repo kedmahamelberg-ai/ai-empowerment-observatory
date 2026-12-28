@@ -2,10 +2,10 @@
   "schema_version": "aieo_symbiosis_public_v2.0",
   "release_id": "2026-W52",
   "release_type": "weekly_relationship_lens",
-  "revision": 2,
+  "revision": 3,
   "period_start": "2026-12-21",
   "period_end": "2026-12-27",
-  "generated_at": "2026-12-27T20:02:02.383766Z",
+  "generated_at": "2026-12-28T20:48:08.302720Z",
   "codebook_version": "aieo_news_symbiosis_v0.1",
   "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
   "public_status": "current_evidence_reading",
@@ -64,18 +64,18 @@
       "ai_benefiting_parasitism": 4,
       "human_benefiting_parasitism": 0,
       "competition": 2,
-      "human_enabling_only": 0,
-      "human_constraining_only": 1,
+      "human_enabling_only": 2,
+      "human_constraining_only": 2,
       "ai_enabling_only": 9,
       "ai_constraining_only": 1,
       "no_clear_relational_signal": 6,
-      "ambiguous_relational_signal": 21,
+      "ambiguous_relational_signal": 18,
       "insufficient_evidence": 74
     },
     "display_complete_configuration_count": 25,
-    "display_partial_signal_count": 11,
+    "display_partial_signal_count": 14,
     "display_no_clear_relational_signal_count": 6,
-    "display_ambiguous_relational_signal_count": 21,
+    "display_ambiguous_relational_signal_count": 18,
     "display_insufficient_evidence_count": 74,
     "display_core_four_distribution": {
       "mutualism": 0.76,
@@ -85,29 +85,29 @@
     },
     "denominator_note": "The weekly display reports the source evidence available for the current release. A development is kept separate when the available source evidence is not enough to show a clear people outcome.",
     "human_direction_counts": {
-      "unclear": 78,
+      "constraining": 8,
+      "unclear": 74,
       "neutral": 18,
-      "mixed": 15,
-      "constraining": 7,
-      "enabling": 19
+      "mixed": 16,
+      "enabling": 21
     },
     "ai_direction_counts": {
-      "neutral": 10,
-      "unclear": 75,
+      "neutral": 11,
+      "unclear": 74,
       "constraining": 3,
       "enabling": 44,
       "mixed": 5
     },
     "display_human_direction_counts": {
-      "unclear": 78,
+      "constraining": 8,
+      "unclear": 74,
       "neutral": 18,
-      "mixed": 15,
-      "constraining": 7,
-      "enabling": 19
+      "mixed": 16,
+      "enabling": 21
     },
     "display_ai_direction_counts": {
-      "neutral": 10,
-      "unclear": 75,
+      "neutral": 11,
+      "unclear": 74,
       "constraining": 3,
       "enabling": 44,
       "mixed": 5
@@ -124,11 +124,11 @@
       "competition": 3
     },
     "people_signal_counts": {
-      "people_gaining": 34,
-      "people_losing_ground": 22,
-      "mixed_picture": 15,
+      "people_gaining": 37,
+      "people_losing_ground": 24,
+      "mixed_picture": 16,
       "not_everyone_benefits": 9,
-      "not_clear_yet": 96
+      "not_clear_yet": 92
     },
     "availability": {
       "people_gaining": true,
@@ -144,11 +144,11 @@
       "incomplete_written_source": 74
     },
     "not_clear_breakdown": {
-      "not_enough_evidence": 78,
+      "not_enough_evidence": 74,
       "no_directional_people_change": 18
     },
     "overlap_note": "A development may contain more than one signal, so these counts do not have to add up to the weekly total.",
-    "relationship_patterns_assessed": 137
+    "relationship_patterns_assessed": 133
   },
   "source_body_qc": {
     "review_file": null,
@@ -260,30 +260,25 @@
   "evidence": [
     {
       "axes": {
-        "ai": {
-          "evidence": "AI agents are described as sending messages, but no clear capability gain, constraint, or degradation is established in the resolved development.",
-          "direction": "none"
-        },
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
         "human": {
-          "evidence": "The host warns that rapid AI development could threaten humanity, but the article states no realized human loss or gain.",
-          "direction": "unresolved"
+          "direction": "loss",
+          "evidence": "Joe Scarborough urged Congress to act quickly, citing warnings that unchecked AI development could threaten human survival."
         },
+        "ai": {
+          "direction": "none",
+          "evidence": "Scarborough called for regulation. The report describes no new restriction on AI or change in what the agents can do."
+        },
+        "evidence_complete": true,
         "evidence_scope": "written_source",
         "evidence_types": [
           "source_representation"
         ],
-        "policy_version": "source_representations_independent_axes_2026_09",
-        "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": true,
         "unresolved_reason": ""
       },
-      "relationship_evidence": {
-        "mutualism": "",
-        "competition": "",
-        "ai_benefiting_parasitism": "",
-        "human_benefiting_parasitism": ""
-      },
-      "relationship_pattern_status": "assessed",
+      "relationship_evidence": {},
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
       "event_id": "004ff72e-be9f-43f1-853a-3814144c7d9e",
       "event_title": "‘We don’t have 6 months’: Joe Scarborough’s ‘11th hour’ warning on AI regulation",
       "event_date": "2026-12-22",
@@ -299,19 +294,19 @@
         }
       ],
       "reviewed": false,
-      "review_status": "pending",
-      "configuration": "ambiguous_relational_signal",
+      "review_status": "source_audit_correction",
+      "configuration": "human_constraining_only",
       "plain_label": "A relationship is suggested, but its direction is unclear",
       "human_experience_type": "unclear",
       "ai_expressive_role": "neutral",
-      "human_direction": "unclear",
+      "human_direction": "constraining",
       "ai_direction": "neutral",
       "evidence_status": "sufficient",
       "content_basis": "full_text",
       "evidence_basis_summary": {
-        "input_policy": "full_article_body_required_v1",
+        "input_policy": "source_representations_independent_axes_2026_09",
         "source_count": 1,
-        "body_coverage": "all_sources",
+        "body_coverage": "complete_written_source",
         "source_quality": {
           "f4a982d1fa20a9e0a684ef43aca447cd": {
             "flags": [],
@@ -336,15 +331,15 @@
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
         "source_reading_complete": true,
-        "people_evidence": "The host warns that rapid AI development could threaten humanity, but the article states no realized human loss or gain.",
-        "ai_evidence": "AI agents are described as sending messages, but no clear capability gain, constraint, or degradation is established in the resolved development.",
+        "people_evidence": "Joe Scarborough urged Congress to act quickly, citing warnings that unchecked AI development could threaten human survival.",
+        "ai_evidence": "Scarborough called for regulation. The report describes no new restriction on AI or change in what the agents can do.",
         "flags": []
       },
       "story_country_iso3s": [
         "USA"
       ],
-      "evidence_summary": "A TV host urges Congress to regulate AI quickly, citing rapid development and fears about future risks.",
-      "reasoning": "A TV host urges Congress to regulate AI quickly, citing rapid development and fears about future risks.",
+      "evidence_summary": "Joe Scarborough urged Congress to act quickly, citing warnings that unchecked AI development could threaten human survival.",
+      "reasoning": "The warning describes a risk. The messages described in the report do not establish machine consciousness.",
       "relationship_patterns": {
         "mutualism": false,
         "ai_benefiting_parasitism": false,
@@ -353,20 +348,42 @@
       },
       "public_signals": {
         "people_gaining": false,
-        "people_losing_ground": false,
+        "people_losing_ground": true,
         "mixed_picture": false,
         "not_everyone_benefits": false,
-        "not_clear_yet": true
+        "not_clear_yet": false
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "The host warns that rapid AI development could threaten humanity, but the article states no realized human loss or gain.",
+      "public_takeaway": "Joe Scarborough urged Congress to act quickly, citing warnings that unchecked AI development could threaten human survival.",
       "multi_label_available": true,
       "distribution_coded": true,
-      "signal_provenance": "model_classification",
+      "signal_provenance": "source_audit_correction",
       "empowerment_secondary": {
         "status": null,
         "degree": null,
         "reasoning": null
+      },
+      "source_note": "The warning describes a risk. The messages described in the report do not establish machine consciousness.",
+      "display_scope": "The warning describes a risk. The messages described in the report do not establish machine consciousness.",
+      "correction_provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "f4a982d1fa20a9e0a684ef43aca447cd": "4ea82a7f50128fa85db22d224ab51ba970f7f14e9c12a53207c769973ec47454"
+        },
+        "source_quality": {
+          "f4a982d1fa20a9e0a684ef43aca447cd": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 2220,
+            "body_sha256": "4ea82a7f50128fa85db22d224ab51ba970f7f14e9c12a53207c769973ec47454",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
       }
     },
     {
@@ -894,30 +911,25 @@
     },
     {
       "axes": {
-        "ai": {
-          "evidence": "The committee meeting and discussion are reported, but no AI deployment, capability gain, operational constraint, or degradation is stated.",
-          "direction": "none"
-        },
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
         "human": {
-          "evidence": "The Prime Minister described potential future benefits and safety goals, but the article reports no realized human outcome or explicit human capability gained or limited.",
-          "direction": "unresolved"
+          "direction": "gain",
+          "evidence": "The UK prime minister said AI could improve health care and create jobs if safeguards were in place."
         },
+        "ai": {
+          "direction": "none",
+          "evidence": "The committee discussed security measures and international cooperation. The statement describes no new AI deployment or operating restriction."
+        },
+        "evidence_complete": true,
         "evidence_scope": "written_source",
         "evidence_types": [
           "source_representation"
         ],
-        "policy_version": "source_representations_independent_axes_2026_09",
-        "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": true,
         "unresolved_reason": ""
       },
-      "relationship_evidence": {
-        "mutualism": "",
-        "competition": "",
-        "ai_benefiting_parasitism": "",
-        "human_benefiting_parasitism": ""
-      },
-      "relationship_pattern_status": "assessed",
+      "relationship_evidence": {},
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
       "event_id": "084a1dca-ee8a-4db5-9d90-e984d5fb87f7",
       "event_title": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
       "event_date": "2026-12-22",
@@ -933,19 +945,19 @@
         }
       ],
       "reviewed": false,
-      "review_status": "pending",
-      "configuration": "ambiguous_relational_signal",
+      "review_status": "source_audit_correction",
+      "configuration": "human_enabling_only",
       "plain_label": "A relationship is suggested, but its direction is unclear",
       "human_experience_type": "unclear",
       "ai_expressive_role": "neutral",
-      "human_direction": "unclear",
+      "human_direction": "enabling",
       "ai_direction": "neutral",
       "evidence_status": "sufficient",
       "content_basis": "full_text",
       "evidence_basis_summary": {
-        "input_policy": "full_article_body_required_v1",
+        "input_policy": "source_representations_independent_axes_2026_09",
         "source_count": 1,
-        "body_coverage": "all_sources",
+        "body_coverage": "complete_written_source",
         "source_quality": {
           "af0a1298761b8707cfba18571fcf2106": {
             "flags": [],
@@ -970,15 +982,15 @@
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
         "source_reading_complete": true,
-        "people_evidence": "The Prime Minister described potential future benefits and safety goals, but the article reports no realized human outcome or explicit human capability gained or limited.",
-        "ai_evidence": "The committee meeting and discussion are reported, but no AI deployment, capability gain, operational constraint, or degradation is stated.",
+        "people_evidence": "The UK prime minister said AI could improve health care and create jobs if safeguards were in place.",
+        "ai_evidence": "The committee discussed security measures and international cooperation. The statement describes no new AI deployment or operating restriction.",
         "flags": []
       },
       "story_country_iso3s": [
         "GBR"
       ],
-      "evidence_summary": "The UK Cabinet Committee discussed AI benefits and cyber security, while the cited benefits remain prospective.",
-      "reasoning": "The UK Cabinet Committee discussed AI benefits and cyber security, while the cited benefits remain prospective.",
+      "evidence_summary": "The UK prime minister said AI could improve health care and create jobs if safeguards were in place.",
+      "reasoning": "The statement describes conditional benefits and plans for cyber defence.",
       "relationship_patterns": {
         "mutualism": false,
         "ai_benefiting_parasitism": false,
@@ -986,21 +998,43 @@
         "competition": false
       },
       "public_signals": {
-        "people_gaining": false,
+        "people_gaining": true,
         "people_losing_ground": false,
         "mixed_picture": false,
         "not_everyone_benefits": false,
-        "not_clear_yet": true
+        "not_clear_yet": false
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "The Prime Minister described potential future benefits and safety goals, but the article reports no realized human outcome or explicit human capability gained or limited.",
+      "public_takeaway": "The UK prime minister said AI could improve health care and create jobs if safeguards were in place.",
       "multi_label_available": true,
       "distribution_coded": true,
-      "signal_provenance": "model_classification",
+      "signal_provenance": "source_audit_correction",
       "empowerment_secondary": {
         "status": null,
         "degree": null,
         "reasoning": null
+      },
+      "source_note": "The statement describes conditional benefits and plans for cyber defence.",
+      "display_scope": "The statement describes conditional benefits and plans for cyber defence.",
+      "correction_provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "af0a1298761b8707cfba18571fcf2106": "41de0b139708270f265f4665877c4b62b8e60dfda33da7277dc5fd1a51902a34"
+        },
+        "source_quality": {
+          "af0a1298761b8707cfba18571fcf2106": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 1084,
+            "body_sha256": "41de0b139708270f265f4665877c4b62b8e60dfda33da7277dc5fd1a51902a34",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
       }
     },
     {
@@ -5857,30 +5891,25 @@
     },
     {
       "axes": {
-        "ai": {
-          "evidence": "AI is described as increasingly entering financial service delivery, including agents that may execute consumer transactions.",
-          "direction": "gain"
-        },
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
         "human": {
-          "evidence": "The hearing discusses possible consumer benefits and risks from AI-enabled financial services, but does not establish a concrete human outcome.",
-          "direction": "unresolved"
+          "direction": "mixed",
+          "evidence": "The hearing covered how consumers could delegate payments to AI agents and the risks of errors, fraud and difficulty getting help from a person."
         },
+        "ai": {
+          "direction": "gain",
+          "evidence": "The report describes growing use of AI in financial services, including tools to detect suspicious transactions and agents that can make payments."
+        },
+        "evidence_complete": true,
         "evidence_scope": "written_source",
         "evidence_types": [
           "source_representation"
         ],
-        "policy_version": "source_representations_independent_axes_2026_09",
-        "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": true,
         "unresolved_reason": ""
       },
-      "relationship_evidence": {
-        "mutualism": "",
-        "competition": "",
-        "ai_benefiting_parasitism": "",
-        "human_benefiting_parasitism": ""
-      },
-      "relationship_pattern_status": "assessed",
+      "relationship_evidence": {},
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
       "event_id": "676fabd0-a23d-45cf-ab6f-97e82d2d56ce",
       "event_title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
       "event_date": "2026-12-24",
@@ -5896,19 +5925,19 @@
         }
       ],
       "reviewed": false,
-      "review_status": "pending",
+      "review_status": "source_audit_correction",
       "configuration": "ambiguous_relational_signal",
       "plain_label": "A relationship is suggested, but its direction is unclear",
       "human_experience_type": "unclear",
       "ai_expressive_role": "ai_extension",
-      "human_direction": "unclear",
+      "human_direction": "mixed",
       "ai_direction": "enabling",
       "evidence_status": "sufficient",
       "content_basis": "full_text",
       "evidence_basis_summary": {
-        "input_policy": "full_article_body_required_v1",
+        "input_policy": "source_representations_independent_axes_2026_09",
         "source_count": 1,
-        "body_coverage": "all_sources",
+        "body_coverage": "complete_written_source",
         "source_quality": {
           "5c0b6df078795fee0fdb9554776b5c9e": {
             "flags": [],
@@ -5933,15 +5962,15 @@
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
         "source_reading_complete": true,
-        "people_evidence": "The hearing discusses possible consumer benefits and risks from AI-enabled financial services, but does not establish a concrete human outcome.",
-        "ai_evidence": "AI is described as increasingly entering financial service delivery, including agents that may execute consumer transactions.",
+        "people_evidence": "The hearing covered how consumers could delegate payments to AI agents and the risks of errors, fraud and difficulty getting help from a person.",
+        "ai_evidence": "The report describes growing use of AI in financial services, including tools to detect suspicious transactions and agents that can make payments.",
         "flags": []
       },
       "story_country_iso3s": [
         "USA"
       ],
-      "evidence_summary": "The hearing considers AI's growing role in financial services and the safeguards needed around its use.",
-      "reasoning": "The hearing considers AI's growing role in financial services and the safeguards needed around its use.",
+      "evidence_summary": "The hearing covered how consumers could delegate payments to AI agents and the risks of errors, fraud and difficulty getting help from a person.",
+      "reasoning": "The account of the hearing discusses potential benefits and risks for consumers.",
       "relationship_patterns": {
         "mutualism": false,
         "ai_benefiting_parasitism": false,
@@ -5949,21 +5978,43 @@
         "competition": false
       },
       "public_signals": {
-        "people_gaining": false,
-        "people_losing_ground": false,
-        "mixed_picture": false,
+        "people_gaining": true,
+        "people_losing_ground": true,
+        "mixed_picture": true,
         "not_everyone_benefits": false,
-        "not_clear_yet": true
+        "not_clear_yet": false
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "The hearing discusses possible consumer benefits and risks from AI-enabled financial services, but does not establish a concrete human outcome.",
+      "public_takeaway": "The hearing covered how consumers could delegate payments to AI agents and the risks of errors, fraud and difficulty getting help from a person.",
       "multi_label_available": true,
       "distribution_coded": true,
-      "signal_provenance": "model_classification",
+      "signal_provenance": "source_audit_correction",
       "empowerment_secondary": {
         "status": null,
         "degree": null,
         "reasoning": null
+      },
+      "source_note": "The account of the hearing discusses potential benefits and risks for consumers.",
+      "display_scope": "The account of the hearing discusses potential benefits and risks for consumers.",
+      "correction_provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "5c0b6df078795fee0fdb9554776b5c9e": "ebce8f221041a23c9d07e1448e9497887d3b7dc3a5d0b5a6d9815896206a0940"
+        },
+        "source_quality": {
+          "5c0b6df078795fee0fdb9554776b5c9e": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 9369,
+            "body_sha256": "ebce8f221041a23c9d07e1448e9497887d3b7dc3a5d0b5a6d9815896206a0940",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
       }
     },
     {
@@ -7538,30 +7589,25 @@
     },
     {
       "axes": {
-        "ai": {
-          "evidence": "The meetings and proposed assessment are governance planning; no AI capability, deployment, adoption, or actual operational restriction is reported.",
-          "direction": "unresolved"
-        },
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
         "human": {
-          "evidence": "The report describes plans to assess risks to minors and cultivate responsible AI use, but states no realized human benefit or constraint.",
-          "direction": "unresolved"
+          "direction": "gain",
+          "evidence": "Hong Kong officials said they wanted to protect children online and help them learn to use AI responsibly."
         },
+        "ai": {
+          "direction": "none",
+          "evidence": "A task force will assess risks to minors and consider possible safeguards. The announcement introduces no new restrictions on AI."
+        },
+        "evidence_complete": true,
         "evidence_scope": "written_source",
         "evidence_types": [
           "source_representation"
         ],
-        "policy_version": "source_representations_independent_axes_2026_09",
-        "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": true,
         "unresolved_reason": ""
       },
-      "relationship_evidence": {
-        "mutualism": "",
-        "competition": "",
-        "ai_benefiting_parasitism": "",
-        "human_benefiting_parasitism": ""
-      },
-      "relationship_pattern_status": "assessed",
+      "relationship_evidence": {},
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
       "event_id": "84ac30cc-30c3-4a95-9b78-863d148f1252",
       "event_title": "Cross-departmental meetings to promote artificial intelligence governance",
       "event_date": "2026-12-24",
@@ -7577,19 +7623,19 @@
         }
       ],
       "reviewed": false,
-      "review_status": "pending",
-      "configuration": "ambiguous_relational_signal",
+      "review_status": "source_audit_correction",
+      "configuration": "human_enabling_only",
       "plain_label": "A relationship is suggested, but its direction is unclear",
       "human_experience_type": "unclear",
       "ai_expressive_role": "unclear",
-      "human_direction": "unclear",
-      "ai_direction": "unclear",
+      "human_direction": "enabling",
+      "ai_direction": "neutral",
       "evidence_status": "sufficient",
       "content_basis": "full_text",
       "evidence_basis_summary": {
-        "input_policy": "full_article_body_required_v1",
+        "input_policy": "source_representations_independent_axes_2026_09",
         "source_count": 1,
-        "body_coverage": "all_sources",
+        "body_coverage": "complete_written_source",
         "source_quality": {
           "496b01173e4947c31ced74bf07cf6683": {
             "flags": [],
@@ -7614,15 +7660,15 @@
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
         "source_reading_complete": true,
-        "people_evidence": "The report describes plans to assess risks to minors and cultivate responsible AI use, but states no realized human benefit or constraint.",
-        "ai_evidence": "The meetings and proposed assessment are governance planning; no AI capability, deployment, adoption, or actual operational restriction is reported.",
+        "people_evidence": "Hong Kong officials said they wanted to protect children online and help them learn to use AI responsibly.",
+        "ai_evidence": "A task force will assess risks to minors and consider possible safeguards. The announcement introduces no new restrictions on AI.",
         "flags": []
       },
       "story_country_iso3s": [
         "CHN"
       ],
-      "evidence_summary": "Hong Kong officials convened cross-departmental groups to plan AI governance and review possible social-media safeguards for minors.",
-      "reasoning": "Hong Kong officials convened cross-departmental groups to plan AI governance and review possible social-media safeguards for minors.",
+      "evidence_summary": "Hong Kong officials said they wanted to protect children online and help them learn to use AI responsibly.",
+      "reasoning": "The announcement describes policy goals and a planned review.",
       "relationship_patterns": {
         "mutualism": false,
         "ai_benefiting_parasitism": false,
@@ -7630,21 +7676,43 @@
         "competition": false
       },
       "public_signals": {
-        "people_gaining": false,
+        "people_gaining": true,
         "people_losing_ground": false,
         "mixed_picture": false,
         "not_everyone_benefits": false,
-        "not_clear_yet": true
+        "not_clear_yet": false
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "The report describes plans to assess risks to minors and cultivate responsible AI use, but states no realized human benefit or constraint.",
+      "public_takeaway": "Hong Kong officials said they wanted to protect children online and help them learn to use AI responsibly.",
       "multi_label_available": true,
       "distribution_coded": true,
-      "signal_provenance": "model_classification",
+      "signal_provenance": "source_audit_correction",
       "empowerment_secondary": {
         "status": null,
         "degree": null,
         "reasoning": null
+      },
+      "source_note": "The announcement describes policy goals and a planned review.",
+      "display_scope": "The announcement describes policy goals and a planned review.",
+      "correction_provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "496b01173e4947c31ced74bf07cf6683": "125d89a217fe6dc19074c9655f0a745fc605f2e3feb15b99793234b6136e2120"
+        },
+        "source_quality": {
+          "496b01173e4947c31ced74bf07cf6683": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 634,
+            "body_sha256": "125d89a217fe6dc19074c9655f0a745fc605f2e3feb15b99793234b6136e2120",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
       }
     },
     {
@@ -14749,18 +14817,18 @@
     "policy_version": "source_representations_independent_axes_2026_09",
     "total": 137,
     "human": {
-      "gain": 19,
-      "loss": 7,
-      "mixed": 15,
+      "gain": 21,
+      "loss": 8,
+      "mixed": 16,
       "none": 18,
-      "unresolved": 78
+      "unresolved": 74
     },
     "ai": {
       "gain": 44,
       "loss": 3,
       "mixed": 5,
-      "none": 10,
-      "unresolved": 75
+      "none": 11,
+      "unresolved": 74
     },
     "evidence_complete": 63,
     "counting_rule": "Each axis partitions the same records. Mixed is one category. The two axes are not added together."
@@ -14773,5 +14841,5 @@
     "incomplete_written_sources": 74,
     "legacy_configuration_note": "Legacy single-label fields are retained for compatibility; independent axis categories are authoritative under the current policy."
   },
-  "content_sha256": "64b1512243ba52a58c70cc933eb23a454e21e5725a539452a082f2ae6c828096"
+  "content_sha256": "898f6b99f197c80b63e46c18e9ac6f010621ab3917b249aaaf21cef633c2f5d7"
 }

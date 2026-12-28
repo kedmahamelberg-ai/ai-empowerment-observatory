@@ -1,6 +1,6 @@
 {
   "schema_version": "aieo_relationship_evidence_audit_v1",
-  "generated_at": "2026-12-28T20:38:59.584855Z",
+  "generated_at": "2026-12-28T20:48:08.475060Z",
   "release_id": "2026-W52",
   "period_start": "2026-12-21",
   "period_end": "2026-12-27",
@@ -17,15 +17,16 @@
   "summary": {
     "development_count": 137,
     "primary_outcome_counts": {
-      "benefit_shown": 19,
-      "downside_shown": 7,
-      "benefit_and_downside": 15,
-      "no_clear_people_change": 22,
+      "benefit_shown": 21,
+      "downside_shown": 8,
+      "benefit_and_downside": 16,
+      "no_clear_people_change": 18,
       "too_little_evidence": 74
     },
     "uneven_effect_count": 9,
     "body_coverage_counts": {
-      "all_sources": 61,
+      "all_sources": 57,
+      "complete_written_source": 4,
       "no_full_body": 74,
       "some_sources": 2
     },
@@ -2575,32 +2576,32 @@
       "event_id": "84ac30cc-30c3-4a95-9b78-863d148f1252",
       "title": "Cross-departmental meetings to promote artificial intelligence governance",
       "date": "2026-12-24",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
-        "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "review_status": "source_audit_correction",
+        "configuration": "human_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The report describes plans to assess risks to minors and cultivate responsible AI use, but states no realized human benefit or constraint.",
-          "ai_evidence": "The meetings and proposed assessment are governance planning; no AI capability, deployment, adoption, or actual operational restriction is reported.",
+          "people_evidence": "Hong Kong officials said they wanted to protect children online and help them learn to use AI responsibly.",
+          "ai_evidence": "A task force will assess risks to minors and consider possible safeguards. The announcement introduces no new restrictions on AI.",
           "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article used for every source",
+        "label": "Full article used with other source evidence",
         "source_count": 1,
         "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "all_sources"
+        "body_coverage": "complete_written_source"
       },
       "source_markets": [
         "CHN"
@@ -3477,32 +3478,32 @@
       "event_id": "676fabd0-a23d-45cf-ab6f-97e82d2d56ce",
       "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
       "date": "2026-12-24",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
-        "review_status": "pending",
+        "review_status": "source_audit_correction",
         "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The hearing discusses possible consumer benefits and risks from AI-enabled financial services, but does not establish a concrete human outcome.",
-          "ai_evidence": "AI is described as increasingly entering financial service delivery, including agents that may execute consumer transactions.",
+          "people_evidence": "The hearing covered how consumers could delegate payments to AI agents and the risks of errors, fraud and difficulty getting help from a person.",
+          "ai_evidence": "The report describes growing use of AI in financial services, including tools to detect suspicious transactions and agents that can make payments.",
           "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article used for every source",
+        "label": "Full article used with other source evidence",
         "source_count": 1,
         "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "all_sources"
+        "body_coverage": "complete_written_source"
       },
       "source_markets": [
         "USA"
@@ -5401,32 +5402,32 @@
       "event_id": "084a1dca-ee8a-4db5-9d90-e984d5fb87f7",
       "title": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
       "date": "2026-12-22",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
-        "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "review_status": "source_audit_correction",
+        "configuration": "human_enabling_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The Prime Minister described potential future benefits and safety goals, but the article reports no realized human outcome or explicit human capability gained or limited.",
-          "ai_evidence": "The committee meeting and discussion are reported, but no AI deployment, capability gain, operational constraint, or degradation is stated.",
+          "people_evidence": "The UK prime minister said AI could improve health care and create jobs if safeguards were in place.",
+          "ai_evidence": "The committee discussed security measures and international cooperation. The statement describes no new AI deployment or operating restriction.",
           "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article used for every source",
+        "label": "Full article used with other source evidence",
         "source_count": 1,
         "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "all_sources"
+        "body_coverage": "complete_written_source"
       },
       "source_markets": [
         "GBR"
@@ -7329,32 +7330,32 @@
       "event_id": "004ff72e-be9f-43f1-853a-3814144c7d9e",
       "title": "‘We don’t have 6 months’: Joe Scarborough’s ‘11th hour’ warning on AI regulation",
       "date": "2026-12-22",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "downside_shown",
+      "primary_outcome_label": "Clear downside shown",
       "uneven_effect_noted": false,
       "classification": {
         "content_basis": "full_text",
         "evidence_status": "sufficient",
         "reviewed": false,
-        "review_status": "pending",
-        "configuration": "ambiguous_relational_signal",
+        "review_status": "source_audit_correction",
+        "configuration": "human_constraining_only",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The host warns that rapid AI development could threaten humanity, but the article states no realized human loss or gain.",
-          "ai_evidence": "AI agents are described as sending messages, but no clear capability gain, constraint, or degradation is established in the resolved development.",
+          "people_evidence": "Joe Scarborough urged Congress to act quickly, citing warnings that unchecked AI development could threaten human survival.",
+          "ai_evidence": "Scarborough called for regulation. The report describes no new restriction on AI or change in what the agents can do.",
           "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article used for every source",
+        "label": "Full article used with other source evidence",
         "source_count": 1,
         "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "all_sources"
+        "body_coverage": "complete_written_source"
       },
       "source_markets": [
         "GBR"
