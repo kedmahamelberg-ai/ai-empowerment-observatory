@@ -655,6 +655,24 @@ def choose_best_extraction(html: str, url: str = ""):
         if other_method in {"semantic_html", "jsonld_articleBody", "embedded_json_article_body", "embedded_json_article_blocks"}:
             if compact in normalize_space(other) and len(other) > len(text):
                 method, text, compact = other_method, other, normalize_space(other)
+    # UN News renders its introduction outside the article body. Restore it
+    # only when the chosen text is exactly that body, optionally with its H1.
+    # A separate tracker below the story also contains leads for other news.
+    if urlsplit(url).hostname == "news.un.org" and re.fullmatch(r"/zh/story/\d{4}/\d{2}/\d+/?", urlsplit(url).path):
+        leads = soup.select("main#content #block-views-block-content-fields-block-lead .views-field-field-news-story-lead")
+        bodies = soup.select("main#content #block-views-block-content-fields-block-body")
+        if len(leads) == len(bodies) == 1:
+            lead = clean_text(recovery.html_text(str(leads[0])).replace("\n", " "))
+            actual = "".join(recovery.html_text(str(bodies[0])).split())
+            heading = soup.select_one("main#content h1")
+            title = heading.get_text(strip=True) if heading else ""
+            prefix = title + "\n\n" if title and text.startswith(title + "\n\n") else ""
+            article = text[len(prefix):]
+            if (actual and "".join(article.split()) == actual and 30 <= len(lead) <= 1200
+                    and "".join(lead.split()) not in actual):
+                candidate = prefix + lead + "\n\n" + article
+                if assess_body({"body_text": candidate})["usable_complete_body"]:
+                    method, text = "semantic_html", candidate
     return {"text": text, "method": method, "word_count": word_count(text), "quality": extraction_quality(text, method)}
 
 
