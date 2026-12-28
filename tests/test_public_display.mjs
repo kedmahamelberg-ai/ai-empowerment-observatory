@@ -30,3 +30,19 @@ test('all visible weekly pages use the same model and the public build includes 
 
 test('insufficient evidence cannot simultaneously establish a benefit',()=>{const [r,s]=fixture();s.evidence[0].evidence_status='insufficient';assert.equal(weeklyModel(r,s).ready,false);});
 test('missing release provenance does not pass as a current assessment',()=>{const [r,s]=fixture();delete s.source_release_sha256;assert.equal(weeklyModel(r,s).ready,false);});
+
+test('grouped reports stay accessible without adding developments', async () => {
+  const {groupedSources} = await import('../site.js');
+  const reports = ['First', 'Second & Co', 'Third'].map((publisher, i) =>
+    ({publisher, url: 'https://news.example/' + i}));
+  const model = {rows: new Map([['a', {event_title:'A < B', sources:reports}],
+    ['b', {event_title:'Other story', sources:[reports[0]]}]]), articles:4, total:2};
+  const html = groupedSources(model);
+  assert.match(html, /4 source pages cover 2 developments/);
+  assert.match(html, /A &lt; B/);
+  assert.match(html, /Second &amp; Co/);
+  assert.doesNotMatch(html, /Other story/);
+  for (const source of reports) assert.ok(html.includes('href="' + source.url + '"'));
+  model.rows.delete('a');
+  assert.equal(groupedSources(model), '');
+});
