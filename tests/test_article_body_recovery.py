@@ -40,6 +40,24 @@ def response(raw, mime="text/html", status=200, url=URL):
 
 
 class AcquisitionTests(unittest.TestCase):
+    def test_un_news_separate_lead_is_bound_to_matching_main_body(self):
+        url = "https://news.un.org/zh/story/2026/12/12345"
+        lead = "Officials urged countries to protect children before releasing new tools."
+        block = ('<div id="block-views-block-content-fields-block-lead">'
+                 f'<div class="views-field-field-news-story-lead"><p>{lead}</p></div></div>')
+        def read(prefix=block, source=url, body=BODY):
+            html = (f'<main id="content"><h1>{TITLE}</h1>{prefix}'
+                    f'<div id="block-views-block-content-fields-block-body">{body}</div></main>'
+                    '<aside class="views-field-field-news-story-lead">Unrelated report</aside>')
+            with patch.object(base.trafilatura, "extract", return_value=TITLE+"\n\n"+BODY):
+                return base.choose_best_extraction(html, source)["text"]
+        result = read()
+        self.assertEqual(result.count(lead), 1)
+        self.assertTrue(result.startswith(TITLE+"\n\n"+lead))
+        self.assertNotIn("Unrelated report", result)
+        for other in (read(prefix=block*2), read(source=URL), read(body="Different story"), read(prefix="")):
+            self.assertNotIn(lead, other)
+
     def test_nested_hidden_styles_do_not_crash_or_contribute_visible_text(self):
         for style in ('display: none', 'visibility:hidden'):
             with self.subTest(style=style):
