@@ -40,6 +40,63 @@ def render_weekly_summary(site, cohort):
             evidence += ' <a href="/data/analysis/current.csv">Weekly classifications (CSV)</a>'
         path.write_text(markup.replace(placeholder, evidence, 1), encoding='utf-8')
 
+def render_weekly_archive(site, current):
+    """Build permanent, source-linked pages from the saved weekly collection releases."""
+    markets = {'CAN': 'Canada', 'CHN': 'China', 'FRA': 'France', 'GBR': 'United Kingdom', 'USA': 'United States'}
+    base = Path(site)
+    weeks = {}
+    for path in sorted((base / 'data/releases/weekly').glob('*.json')):
+        if not re.fullmatch(r'\d{4}-W\d{2}', path.stem):
+            continue
+        release = json.loads(path.read_text())
+        if path.stem != release['release_id']:
+            raise ValueError(f'Weekly archive identity differs from filename: {path}')
+        week = path.stem
+        counts = release['counts']
+        represented = counts['represented_event_records']
+        single = counts['singleton_event_records']
+        start, end = [date.fromisoformat(release[k]) for k in ('period_start','period_end')]
+        period = f'{start:%d %B %Y} to {end:%d %B %Y}'
+        countries = ', '.join(markets.get(code, html.escape(code))
+                              for code, count in release['sources']['discovery_markets'].items() if count)
+        title = f'AI news coverage, {period}'
+        summary = (f'The Observatory collected {counts["observed_article_records"]} article records '
+                   f'covering {represented} distinct developments. Of these, {single} were represented '
+                   'by a single article in the sample.')
+        url = f'/reports/weekly/{week.lower()}/'
+        destination = base / url.strip('/') / 'index.html'
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} | AI Empowerment Observatory</title><meta name="description" content="{summary}">
+<link rel="stylesheet" href="/reports/reports.css"><link rel="stylesheet" href="/editorial.css">
+<link rel="icon" href="/favicon.svg"></head><body>
+<header class="site-header"><a class="brand" href="/">AI Empowerment Observatory</a>
+<nav><a href="/reports/">Report archive</a> · <a href="/methodology/">Methods</a></nav></header>
+<main id="main-content"><article class="reports-hero"><div class="hero-copy"><h1>{title}</h1>
+<p>{summary}</p><p>Discovery markets represented in the release: {countries}.</p>
+<p>The same development can appear in several articles. A single article means one record in this collection.
+Other publications may also have covered it. These figures measure reporting activity.</p>
+<p><a href="/data/releases/weekly/{week}.json">Weekly data, source articles and revision record (JSON)</a></p>
+<p>Research by <a href="/about/">Kedma Hamelberg, AI Empowerment Observatory</a>.</p></div></article></main>
+<footer><nav><a href="/reports/#weekly-reports">All weekly reports</a> · <a href="/privacy/">Privacy</a></nav></footer>
+<script src="/analytics.js"></script></body></html>""", encoding='utf-8')
+        weeks[week] = (url, period)
+    url, period = weeks[current]
+    latest = f'<p><a href="{url}">Weekly evidence and sources for {period}</a></p>'
+    for name in ('index.html', 'edu/index.html', 'pro/index.html'):
+        path = base / name
+        markup = path.read_text()
+        marker = '<!-- dated-weekly-report -->'
+        if marker not in markup:
+            raise ValueError(f'Missing weekly report link in {name}')
+        path.write_text(markup.replace(marker, latest))
+    links = ''.join(f'<li><a href="{url}">{label}</a></li>' for url, label in reversed(weeks.values()))
+    path = base / 'reports/index.html'
+    path.write_text(path.read_text().replace('<!-- weekly-report-list -->',
+        f'<section id="weekly-reports"><h2>Weekly evidence and source data</h2><ul>{links}</ul></section>'))
+
+
 def add_metadata(root, site):
     identity=json.loads((Path(root)/'config/search-identity.json').read_text())
     locations=[]

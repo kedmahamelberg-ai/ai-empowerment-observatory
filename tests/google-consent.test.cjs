@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 function load(site, saved = {}, path = '/') {
  const storage = new Map(Object.entries(saved)), nodes = [], listeners = {}, counts = [], historyCalls = [], footer = {appendChild(n) { nodes.push(n); }};
- const doc = { visibilityState:'visible',cookie:'',title:'Test',head:{appendChild(n){nodes.push(n)}},body:{dataset:{},appendChild(n){nodes.push(n)}}, createElement(tag){return {tag,dataset:{},style:{},listeners:{},setAttribute(){},addEventListener(name,fn){this.listeners[name]=fn},querySelector(){return {focus(){}}}}},getElementById(id){return id==='brief-config'?{textContent:JSON.stringify({ga4_measurement_id:'G-TEST',adsense:{},is_preview:false})}:{checked:false}},querySelector(selector){return selector.startsWith('footer')?footer:null},querySelectorAll(){return []},addEventListener(name,fn){listeners[name]=fn} };
+ const doc = { referrer:'https://chatgpt.com/c/private-view', visibilityState:'visible',cookie:'',title:'Test',head:{appendChild(n){nodes.push(n)}},body:{dataset:{},appendChild(n){nodes.push(n)}}, createElement(tag){return {tag,dataset:{},style:{},listeners:{},setAttribute(){},addEventListener(name,fn){this.listeners[name]=fn},querySelector(){return {focus(){}}}}},getElementById(id){return id==='brief-config'?{textContent:JSON.stringify({ga4_measurement_id:'G-TEST',adsense:{},is_preview:false})}:{checked:false}},querySelector(selector){return selector.startsWith('footer')?footer:null},querySelectorAll(){return []},addEventListener(name,fn){listeners[name]=fn} };
  const ctx={document:doc,location:{origin:site==='brief'?'https://brief.hamelberg-ai.com':'https://observatory.hamelberg-ai.com',hostname:site==='brief'?'brief.hamelberg-ai.com':'observatory.hamelberg-ai.com',pathname:path,search:'?signal=positive',hash:'#evidence'},navigator:{onLine:true,userAgent:'human'},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},URL,URLSearchParams,Date,JSON,console,fetch:(url,options)=>{counts.push(JSON.parse(options.body));return Promise.resolve({ok:true})},CustomEvent:function(){},setInterval(){},history:{state:{keep:'state'},replaceState(state,title,url){historyCalls.push({state,url})}},addEventListener(name,fn){listeners[name]=fn},dispatchEvent(){},matchMedia:()=>({matches:false,addEventListener(){}}),BriefCore:{consentValid:()=>false}};ctx.window=ctx;
  vm.runInNewContext(fs.readFileSync('analytics.js','utf8'),ctx);
  const panel=nodes.find(x=>x.className==='aieo-ga-choice'),settings=nodes.find(x=>x.className==='aieo-ga-settings');
@@ -50,4 +50,17 @@ test('a hidden or offline cached return waits for a visible online visit',()=>{
  assert.equal(p.counts.length,1);
  p.ctx.navigator.onLine=true;p.emit('online');p.emit('visibilitychange');
  assert.equal(p.counts.length,2);
+});
+
+test('consented campaign arrivals carry source labels and only the referring origin', () => {
+  const page = load('observatory');
+  page.ctx.location.search = '?utm_source=linkedin&utm_medium=organic_social&utm_campaign=weekly&utm_content=name%40example.org&email=private';
+  page.click('granted');
+  const event = page.calls().findLast(call => call[0] === 'event' && call[2]?.campaign_source);
+  assert.equal(event[2].campaign_source, 'linkedin');
+  assert.equal(event[2].campaign_medium, 'organic_social');
+  assert.equal(event[2].campaign_name, 'weekly');
+  assert.equal(event[2].campaign_content, undefined);
+  assert.equal(event[2].page_referrer, 'https://chatgpt.com');
+  assert.doesNotMatch(JSON.stringify(event), /private|example.org/);
 });

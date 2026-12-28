@@ -10,7 +10,8 @@
     "/pro/", "/report/", "/reports/", "/status/"
   ]);
   const pagePath = location.pathname.replace(/\/index(?:\.html)?$/, "/");
-  if (!pages.has(pagePath)) return;
+  const weeklyReport = /^\/reports\/weekly\/\d{4}-w\d{2}\/$/.test(pagePath);
+  if (!pages.has(pagePath) && !weeklyReport) return;
   // The tag also reads location.href on a cached Back/Forward return. Normalise
   // the document alias before loading it, retaining filters and fragment links.
   if (location.pathname !== pagePath) {
@@ -70,7 +71,31 @@
     "quarterly_report_download", "newsletter_signup_click",
     "organisation_enquiry_click", "pro_interest_click"
   ]);
-  const pageFields = { page_location: site + pagePath, page_referrer: "", page_path: pagePath };
+  function campaignFields() {
+    const fields = {};
+    if (!location.search) return fields;
+    const query = new URL(location.origin + '/' + location.search).searchParams;
+    for (const [key, field] of [['utm_source', 'campaign_source'], ['utm_medium', 'campaign_medium'],
+                                ['utm_campaign', 'campaign_name'], ['utm_content', 'campaign_content']]) {
+      const value = query.get(key);
+      if (value && /^[a-z0-9][a-z0-9_.-]{0,79}$/i.test(value)) fields[field] = value;
+    }
+    return fields;
+  }
+  function referrerOrigin() {
+    try {
+      const url = new URL(document.referrer);
+      return /^https?:$/.test(url.protocol) ? url.origin : '';
+    } catch { return ''; }
+  }
+  function pageFields() {
+    const fields = {page_location: site + pagePath, page_path: pagePath, page_referrer: ''};
+    if (googleChoice.isGranted() && !restored) {
+      fields.page_referrer = referrerOrigin();
+      Object.assign(fields, campaignFields());
+    }
+    return fields;
+  }
   let recorded = false;
   let tagStarted = false;
   let restored = false;
@@ -92,7 +117,7 @@
 
   function trackEvent(name, params = {}) {
     if (!recorded || !permittedEvents.has(name)) return;
-    const fields = { ...pageFields };
+    const fields = { ...pageFields() };
     if (name === "quarterly_report_download" && /^[a-z0-9_-]{1,80}$/i.test(params.report_id)) {
       fields.report_id = params.report_id;
     }
@@ -113,7 +138,7 @@
     if (googleChoice.isGranted()) window.gtag("consent", "update", { analytics_storage: "granted" });
     window.gtag("js", new Date());
     window.gtag("config", measurementId, {
-      ...pageFields,
+      page_path: pagePath, page_location: site + pagePath, page_referrer: "",
       // This script owns document and cached-return views. The stream's
       // "Page changes based on browser history events" must remain off too:
       // send_page_view:false alone does not disable that automatic trigger.
@@ -131,7 +156,7 @@
   function recordVisiblePage() {
     if (navigator.onLine === false || recorded || document.visibilityState !== "visible") return;
     recorded = true;
-    fetch("https://tricsbvxamjzfeckivhz.supabase.co/rest/v1/rpc/observatory_record_page_view", {
+    if (!weeklyReport) fetch("https://tricsbvxamjzfeckivhz.supabase.co/rest/v1/rpc/observatory_record_page_view", {
       method: "POST",
       credentials: "omit",
       referrerPolicy: "no-referrer",
@@ -143,12 +168,21 @@
       startGoogleAnalytics();
       tagStarted = true;
     }
-    window.gtag("event", "page_view", pageFields);
+    window.gtag("event", "page_view", pageFields());
   }
 
   googleChoice.listen(value => {
     if (!tagStarted) return;
     window.gtag("consent", "update", { analytics_storage: value });
+    if (value === "granted" && !restored) {
+      const fields = pageFields();
+      if (fields.campaign_source || fields.page_referrer) {
+        window.gtag("event", "campaign_details", {
+          ...fields, source: fields.campaign_source, medium: fields.campaign_medium,
+          campaign: fields.campaign_name, content: fields.campaign_content
+        });
+      }
+    }
   });
 
   document.addEventListener("click", (event) => {
