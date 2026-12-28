@@ -1,0 +1,217 @@
+{
+  "schema_version": "aieo_release_corrections_v2",
+  "release_id": "2026-W52",
+  "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
+  "policy_version": "source_representations_independent_axes_2026_09",
+  "source_audit_complete": false,
+  "partial_corrections_allowed": true,
+  "publication_scope": "Four W52 sources with complete text and unresolved readings. Forecasts, policy goals and risks remain attributed to the sources.",
+  "records": [
+    {
+      "audit_id": "001",
+      "event_id": "004ff72e-be9f-43f1-853a-3814144c7d9e",
+      "article_ids": [
+        "f4a982d1fa20a9e0a684ef43aca447cd"
+      ],
+      "source_urls": [
+        "https://www.ms.now/news/ai-regulation-machine-consciousness-congress"
+      ],
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "loss",
+          "evidence": "Joe Scarborough urged Congress to act quickly, citing warnings that unchecked AI development could threaten human survival."
+        },
+        "ai": {
+          "direction": "none",
+          "evidence": "Scarborough called for regulation. The report describes no new restriction on AI or change in what the agents can do."
+        },
+        "evidence_complete": true,
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "unresolved_reason": ""
+      },
+      "source_note": "The warning describes a risk. The messages described in the report do not establish machine consciousness.",
+      "display_scope": "The warning describes a risk. The messages described in the report do not establish machine consciousness.",
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
+      "provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "f4a982d1fa20a9e0a684ef43aca447cd": "4ea82a7f50128fa85db22d224ab51ba970f7f14e9c12a53207c769973ec47454"
+        },
+        "source_quality": {
+          "f4a982d1fa20a9e0a684ef43aca447cd": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 2220,
+            "body_sha256": "4ea82a7f50128fa85db22d224ab51ba970f7f14e9c12a53207c769973ec47454",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
+      }
+    },
+    {
+      "audit_id": "002",
+      "event_id": "084a1dca-ee8a-4db5-9d90-e984d5fb87f7",
+      "article_ids": [
+        "af0a1298761b8707cfba18571fcf2106"
+      ],
+      "source_urls": [
+        "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december"
+      ],
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "gain",
+          "evidence": "The UK prime minister said AI could improve health care and create jobs if safeguards were in place."
+        },
+        "ai": {
+          "direction": "none",
+          "evidence": "The committee discussed security measures and international cooperation. The statement describes no new AI deployment or operating restriction."
+        },
+        "evidence_complete": true,
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "unresolved_reason": ""
+      },
+      "source_note": "The statement describes conditional benefits and plans for cyber defence.",
+      "display_scope": "The statement describes conditional benefits and plans for cyber defence.",
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
+      "provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "af0a1298761b8707cfba18571fcf2106": "41de0b139708270f265f4665877c4b62b8e60dfda33da7277dc5fd1a51902a34"
+        },
+        "source_quality": {
+          "af0a1298761b8707cfba18571fcf2106": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 1084,
+            "body_sha256": "41de0b139708270f265f4665877c4b62b8e60dfda33da7277dc5fd1a51902a34",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
+      }
+    },
+    {
+      "audit_id": "003",
+      "event_id": "676fabd0-a23d-45cf-ab6f-97e82d2d56ce",
+      "article_ids": [
+        "5c0b6df078795fee0fdb9554776b5c9e"
+      ],
+      "source_urls": [
+        "https://www.consumerfinancemonitor.com/2026/12/24/house-financial-services-committee-examines-the-future-of-financial-services-innovation-artificial-intelligence-payments-and-consumer-protection"
+      ],
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "mixed",
+          "evidence": "The hearing covered how consumers could delegate payments to AI agents and the risks of errors, fraud and difficulty getting help from a person."
+        },
+        "ai": {
+          "direction": "gain",
+          "evidence": "The report describes growing use of AI in financial services, including tools to detect suspicious transactions and agents that can make payments."
+        },
+        "evidence_complete": true,
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "unresolved_reason": ""
+      },
+      "source_note": "The account of the hearing discusses potential benefits and risks for consumers.",
+      "display_scope": "The account of the hearing discusses potential benefits and risks for consumers.",
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
+      "provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "5c0b6df078795fee0fdb9554776b5c9e": "ebce8f221041a23c9d07e1448e9497887d3b7dc3a5d0b5a6d9815896206a0940"
+        },
+        "source_quality": {
+          "5c0b6df078795fee0fdb9554776b5c9e": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 9369,
+            "body_sha256": "ebce8f221041a23c9d07e1448e9497887d3b7dc3a5d0b5a6d9815896206a0940",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
+      }
+    },
+    {
+      "audit_id": "004",
+      "event_id": "84ac30cc-30c3-4a95-9b78-863d148f1252",
+      "article_ids": [
+        "496b01173e4947c31ced74bf07cf6683"
+      ],
+      "source_urls": [
+        "https://www.hmo.gov.cn/2026/12/24/ARTI5Q6JsrpKwD9k6Wf3QQHx261224.shtml"
+      ],
+      "axes": {
+        "schema_version": "aieo_independent_directions_v2",
+        "policy_version": "source_representations_independent_axes_2026_09",
+        "human": {
+          "direction": "gain",
+          "evidence": "Hong Kong officials said they wanted to protect children online and help them learn to use AI responsibly."
+        },
+        "ai": {
+          "direction": "none",
+          "evidence": "A task force will assess risks to minors and consider possible safeguards. The announcement introduces no new restrictions on AI."
+        },
+        "evidence_complete": true,
+        "evidence_scope": "written_source",
+        "evidence_types": [
+          "source_representation"
+        ],
+        "unresolved_reason": ""
+      },
+      "source_note": "The announcement describes policy goals and a planned review.",
+      "display_scope": "The announcement describes policy goals and a planned review.",
+      "relationship_pattern_status": "not_assessed_at_linked_claim_level",
+      "provenance": {
+        "kind": "source_bound_editorial_audit_correction",
+        "owner_gold": false,
+        "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
+        "stored_body_hashes": {
+          "496b01173e4947c31ced74bf07cf6683": "125d89a217fe6dc19074c9655f0a745fc605f2e3feb15b99793234b6136e2120"
+        },
+        "source_quality": {
+          "496b01173e4947c31ced74bf07cf6683": {
+            "flags": [],
+            "scope": "written_page",
+            "characters": 634,
+            "body_sha256": "125d89a217fe6dc19074c9655f0a745fc605f2e3feb15b99793234b6136e2120",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
+          }
+        }
+      }
+    }
+  ]
+}
