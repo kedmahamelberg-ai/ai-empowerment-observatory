@@ -88,6 +88,33 @@ def error_response(code="57014", status=500):
 
 
 class PublicationReadTests(unittest.TestCase):
+    def test_partial_correction_does_not_freeze_current_recovery(self):
+        choose = publisher.use_frozen_correction_snapshot
+        with patch.object(publisher, "canonical_current_release_id", return_value="2026-W52"):
+            ids = ["corrected", "recovered"]
+            patch_rows = {"corrected": {}}
+            self.assertFalse(choose("2026-W52", ids, patch_rows, False))
+            self.assertTrue(choose("2026-W52", ids, patch_rows, True))
+            self.assertTrue(choose("2026-W51", ids, patch_rows, False))
+            self.assertTrue(choose("2026-W52", ids, dict.fromkeys(ids), False))
+            self.assertFalse(choose("2026-W52", ids, {}, False))
+
+    def test_partial_correction_needs_complete_live_inputs(self):
+        args = argparse.Namespace(release_id="", offline_corrections=False, require_complete=False)
+        release = {"release_id": "2026-W52", "evidence": [
+            {"event_id": key, "member_article_ids": [key]} for key in ["a", "b"]]}
+        with patch.object(publisher, "parse_args", return_value=args), \
+             patch.object(publisher, "read_json", return_value=release), \
+             patch.object(publisher, "release_corrections", return_value={"a": {}}), \
+             patch.object(publisher, "required_env", return_value="fixture"), \
+             patch.object(publisher, "create_client"), patch.object(publisher, "PublicationReader") as reader, \
+             patch.object(publisher, "latest_rows", side_effect=[{"a": {}, "b": {}}, {"a": {}}]), \
+             patch.object(publisher, "persist_release_payload") as persist:
+            reader.return_value.reviewed_events.return_value = {}
+            with self.assertRaisesRegex(publisher.PublishError, "complete saved"):
+                publisher.main()
+            persist.assert_not_called()
+
     def setUp(self):
         self.output = io.StringIO()
         redirect = redirect_stdout(self.output)

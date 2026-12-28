@@ -735,6 +735,14 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def use_frozen_correction_snapshot(release_id, event_ids, corrections, offline):
+    """A partial review must not freeze unrelated live recovery results."""
+    return bool(corrections) and (
+        offline or set(corrections) == set(event_ids)
+        or release_id != canonical_current_release_id()
+    )
+
+
 def main() -> int:
     args = parse_args()
     release = read_json(release_path(args.release_id or None))
@@ -743,7 +751,7 @@ def main() -> int:
         raise PublishError("Release JSON lacks release_id.")
     article_ids, event_ids, evidence = unit_ids(release)
     corrections = release_corrections(release)
-    if corrections:
+    if use_frozen_correction_snapshot(release_id, event_ids, corrections, args.offline_corrections):
         target = OUTPUT_DIR / "weekly" / f"{release_id}.json"
         original = read_json(target)
         if not args.offline_corrections:
@@ -769,6 +777,12 @@ def main() -> int:
     reader = PublicationReader(client)
     coverage_rows = latest_rows(client, release_id=release_id, lens="coverage", ids=article_ids, reader=reader)
     event_rows = latest_rows(client, release_id=release_id, lens="event", ids=event_ids, reader=reader)
+    if corrections:
+        # Preserve accepted decisions from earlier classifier versions, just
+        # as in an offline snapshot. All other events use the latest readings.
+        event_rows.update(reader.reviewed_events(release_id=release_id, ids=event_ids))
+        if set(event_ids) - set(event_rows) or set(article_ids) - set(coverage_rows):
+            raise PublishError("Partial correction requires complete saved event and coverage readings")
     owner_gold = owner_gold_for_release(release_id)
     source_body_corrections = source_body_corrections_for_release(release_id)
     require_current_full_text_lineage(
@@ -865,7 +879,7 @@ def main() -> int:
         ),
     }
 
-    payload = build_directional_release(release, payload, owner_gold=owner_gold)
+    payload = build_directional_release(release, payload, corrections=corrections, owner_gold=owner_gold)
     validate_directional_release(release, payload)
     target = OUTPUT_DIR / "weekly" / f"{release_id}.json"
     revision, changed, canonical_current, is_current_release = persist_release_payload(
