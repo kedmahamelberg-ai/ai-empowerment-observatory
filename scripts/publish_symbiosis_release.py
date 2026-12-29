@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 from classification_database_reads import read_id_rows
-from source_evidence_quality import verified_access_gate
+from source_evidence_quality import verified_access_gate, verified_navigation_only
 from supabase import Client, create_client
 from public_directional_release import (release_corrections, build_directional_release, validate_directional_release, export_public_csv)
 from symbiosis_publication_reads import PublicationReader, PublicationReadError
@@ -181,9 +181,9 @@ def verified_withdrawals(client, release, coverage, events, stale_articles, stal
     verified = {}
     for row in rows:
         aid = row["article_id"]
-        if aid in pairs and counts[aid] == 1 and verified_access_gate(row):
+        if aid in pairs and counts[aid] == 1 and (verified_access_gate(row) or verified_navigation_only(row)):
             verified[aid] = pairs[aid]
-            print("Verified access hold:", aid, pairs[aid], row["text_sha256"])
+            print("Verified source hold:", aid, pairs[aid], row["text_sha256"])
     return verified
 
 
