@@ -1,5 +1,6 @@
 """Apply exact source-reviewed date metadata without rewriting source readings."""
 from copy import deepcopy
+from datetime import date as calendar_date
 import json
 from pathlib import Path
 from publisher_publication import timestamp
@@ -33,10 +34,22 @@ def publication_date_views(release, relationship, manifest=None):
             raise ValueError("Publication date source membership changed: " + eid)
         if (row.get("evidence_basis_summary", {}).get("source_fingerprints") or {}).get(aid) != review["body_sha256"]:
             raise ValueError("Publication date source bytes changed: " + eid)
-        parsed = timestamp(review["published_at"])
-        if parsed is None:
-            raise ValueError("Publication date has no native timezone")
-        date = parsed.astimezone(ZoneInfo("Europe/Amsterdam")).date().isoformat()
+        if "publisher_calendar_day" in review:
+            if "published_at" in review:
+                raise ValueError("Ambiguous publication date precision")
+            date = calendar_date.fromisoformat(review["publisher_calendar_day"]).isoformat()
+        else:
+            parsed = timestamp(review["published_at"])
+            if parsed is None:
+                raise ValueError("Publication date has no native timezone")
+            date = parsed.astimezone(ZoneInfo("Europe/Amsterdam")).date().isoformat()
+        title = review.get("translated_headline")
+        if title:
+            allowed = {review["previous_headline"], title}
+            for item in (event, row):
+                if item.get("event_title") not in allowed:
+                    raise ValueError("Reviewed headline changed: " + eid)
+                item["event_title"] = title
         if not release["period_start"] <= date <= release["period_end"]:
             raise ValueError("Publication date moves source outside selected edition")
         replacements = {"published_date": date, "source_language": review["source_language"]}
@@ -47,7 +60,15 @@ def publication_date_views(release, relationship, manifest=None):
             if source.get("url") != review["source_url"] or source.get("published_date") not in {date, review["previous_published_date"]}:
                 raise ValueError("Publication date source identity changed: " + eid)
             source.update(replacements)
-            if "published_at" in source:
+            if title:
+                for field in ("headline", "headline_english"):
+                    if field in source:
+                        if source[field] not in allowed:
+                            raise ValueError("Reviewed headline changed: " + eid)
+                        source[field] = title
+            if "publisher_calendar_day" in review:
+                source.pop("published_at", None)
+            elif "published_at" in source:
                 source["published_at"] = review["published_at"]
         if review.get("event_date_basis") == "single_source_publication":
             for item in [event, row]:
