@@ -2,10 +2,10 @@
   "schema_version": "aieo_symbiosis_public_v2.0",
   "release_id": "2026-W52",
   "release_type": "weekly_relationship_lens",
-  "revision": 3,
+  "revision": 4,
   "period_start": "2026-12-21",
   "period_end": "2026-12-27",
-  "generated_at": "2026-12-28T20:48:08.302720Z",
+  "generated_at": "2026-12-29T11:48:01.627283Z",
   "codebook_version": "aieo_news_symbiosis_v0.1",
   "source_release_sha256": "70443494ffefbca0c77ddaad973a2d50779d32997e4f8baa1eb14a729c4afc27",
   "public_status": "current_evidence_reading",
@@ -68,15 +68,15 @@
       "human_constraining_only": 2,
       "ai_enabling_only": 9,
       "ai_constraining_only": 1,
-      "no_clear_relational_signal": 6,
-      "ambiguous_relational_signal": 18,
-      "insufficient_evidence": 74
+      "no_clear_relational_signal": 5,
+      "ambiguous_relational_signal": 20,
+      "insufficient_evidence": 73
     },
     "display_complete_configuration_count": 25,
     "display_partial_signal_count": 14,
-    "display_no_clear_relational_signal_count": 6,
-    "display_ambiguous_relational_signal_count": 18,
-    "display_insufficient_evidence_count": 74,
+    "display_no_clear_relational_signal_count": 5,
+    "display_ambiguous_relational_signal_count": 20,
+    "display_insufficient_evidence_count": 73,
     "display_core_four_distribution": {
       "mutualism": 0.76,
       "ai_benefiting_parasitism": 0.16,
@@ -86,31 +86,31 @@
     "denominator_note": "The weekly display reports the source evidence available for the current release. A development is kept separate when the available source evidence is not enough to show a clear people outcome.",
     "human_direction_counts": {
       "constraining": 8,
-      "unclear": 74,
-      "neutral": 18,
-      "mixed": 16,
+      "unclear": 73,
+      "neutral": 17,
+      "mixed": 18,
       "enabling": 21
     },
     "ai_direction_counts": {
-      "neutral": 11,
-      "unclear": 74,
+      "neutral": 9,
+      "unclear": 73,
       "constraining": 3,
-      "enabling": 44,
-      "mixed": 5
+      "enabling": 45,
+      "mixed": 7
     },
     "display_human_direction_counts": {
       "constraining": 8,
-      "unclear": 74,
-      "neutral": 18,
-      "mixed": 16,
+      "unclear": 73,
+      "neutral": 17,
+      "mixed": 18,
       "enabling": 21
     },
     "display_ai_direction_counts": {
-      "neutral": 11,
-      "unclear": 74,
+      "neutral": 9,
+      "unclear": 73,
       "constraining": 3,
-      "enabling": 44,
-      "mixed": 5
+      "enabling": 45,
+      "mixed": 7
     }
   },
   "people_signals": {
@@ -118,17 +118,17 @@
     "expected_units": 137,
     "classified_units": 137,
     "relationship_pattern_counts": {
-      "mutualism": 31,
-      "ai_benefiting_parasitism": 14,
+      "mutualism": 33,
+      "ai_benefiting_parasitism": 16,
       "human_benefiting_parasitism": 2,
       "competition": 3
     },
     "people_signal_counts": {
-      "people_gaining": 37,
-      "people_losing_ground": 24,
-      "mixed_picture": 16,
-      "not_everyone_benefits": 9,
-      "not_clear_yet": 92
+      "people_gaining": 39,
+      "people_losing_ground": 26,
+      "mixed_picture": 18,
+      "not_everyone_benefits": 10,
+      "not_clear_yet": 90
     },
     "availability": {
       "people_gaining": true,
@@ -140,12 +140,12 @@
     "explicit_multi_label_units": 137,
     "distribution_coded_units": 137,
     "body_coverage_counts": {
-      "complete_written_source": 63,
-      "incomplete_written_source": 74
+      "complete_written_source": 64,
+      "incomplete_written_source": 73
     },
     "not_clear_breakdown": {
-      "not_enough_evidence": 74,
-      "no_directional_people_change": 18
+      "not_enough_evidence": 73,
+      "no_directional_people_change": 17
     },
     "overlap_note": "A development may contain more than one signal, so these counts do not have to add up to the weekly total.",
     "relationship_patterns_assessed": 133
@@ -196,15 +196,15 @@
       "human_constraining_only": 1,
       "ai_enabling_only": 3,
       "ai_constraining_only": 4,
-      "no_clear_relational_signal": 7,
-      "ambiguous_relational_signal": 18,
-      "insufficient_evidence": 80
+      "no_clear_relational_signal": 6,
+      "ambiguous_relational_signal": 20,
+      "insufficient_evidence": 79
     },
     "display_complete_configuration_count": 30,
     "display_partial_signal_count": 8,
-    "display_no_clear_relational_signal_count": 7,
-    "display_ambiguous_relational_signal_count": 18,
-    "display_insufficient_evidence_count": 80,
+    "display_no_clear_relational_signal_count": 6,
+    "display_ambiguous_relational_signal_count": 20,
+    "display_insufficient_evidence_count": 79,
     "display_core_four_distribution": {
       "ai_benefiting_parasitism": 0.233333,
       "competition": 0.033333,
@@ -8794,21 +8794,28 @@
     {
       "axes": {
         "ai": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "AI is explicitly used across everyday tasks and organizations, and its distribution and capabilities are described as expanding across models and agents.",
+          "direction": "gain"
         },
         "human": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "The report describes AI-assisted writing, advice, and decisions, but also job displacement, misinformation, surveillance, and shrinking human input; gains and losses are both represented.",
+          "direction": "mixed"
         },
         "evidence_scope": "written_source",
-        "evidence_types": [],
+        "evidence_types": [
+          "source_representation"
+        ],
         "policy_version": "source_representations_independent_axes_2026_09",
         "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": false,
-        "unresolved_reason": "complete_written_source_unavailable"
+        "evidence_complete": true,
+        "unresolved_reason": ""
       },
-      "relationship_evidence": {},
+      "relationship_evidence": {
+        "mutualism": "",
+        "competition": "",
+        "ai_benefiting_parasitism": "The report describes AI spreading through work and public life while also citing job displacement, misinformation, surveillance, and reduced human input into decisions.",
+        "human_benefiting_parasitism": ""
+      },
       "relationship_pattern_status": "assessed",
       "event_id": "982cdb0b-e943-4b6e-9027-4bc094ea9515",
       "event_title": "Lander Report: Challenges in governing the distributed AI ecosystem",
@@ -8826,62 +8833,64 @@
       ],
       "reviewed": false,
       "review_status": "pending",
-      "configuration": "insufficient_evidence",
-      "plain_label": "There is not enough source evidence to classify the relationship",
+      "configuration": "ambiguous_relational_signal",
+      "plain_label": "A relationship is suggested, but its direction is unclear",
       "human_experience_type": "unclear",
-      "ai_expressive_role": "unclear",
-      "human_direction": "unclear",
-      "ai_direction": "unclear",
-      "evidence_status": "insufficient",
-      "content_basis": "not_available",
+      "ai_expressive_role": "ai_extension",
+      "human_direction": "mixed",
+      "ai_direction": "enabling",
+      "evidence_status": "sufficient",
+      "content_basis": "full_text",
       "evidence_basis_summary": {
         "input_policy": "full_article_body_required_v1",
         "source_count": 1,
-        "body_coverage": "no_full_body",
+        "body_coverage": "all_sources",
         "source_quality": {
           "3290d0d34a14ebc6917fbc37bd6e180c": {
-            "flags": [
-              "no_usable_complete_body"
-            ],
-            "usable_complete_body": false
+            "flags": [],
+            "scope": "written_page",
+            "characters": 7687,
+            "body_sha256": "1efe681e2bedc27b843c4f8e615ca6a0c9ffeb2bea7b672df98e36ddc1b00c58",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
           }
         },
         "snippet_sources": 0,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "source_fingerprints": {
-          "3290d0d34a14ebc6917fbc37bd6e180c": null
+          "3290d0d34a14ebc6917fbc37bd6e180c": "1efe681e2bedc27b843c4f8e615ca6a0c9ffeb2bea7b672df98e36ddc1b00c58"
         },
         "headline_only_sources": 0,
-        "not_available_sources": 1,
+        "not_available_sources": 0,
         "article_summary_sources": 0
       },
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
-        "source_reading_complete": false,
-        "people_evidence": "",
-        "ai_evidence": "",
-        "flags": [
-          "incomplete_written_source"
-        ]
+        "source_reading_complete": true,
+        "people_evidence": "The report describes AI-assisted writing, advice, and decisions, but also job displacement, misinformation, surveillance, and shrinking human input; gains and losses are both represented.",
+        "ai_evidence": "AI is explicitly used across everyday tasks and organizations, and its distribution and capabilities are described as expanding across models and agents.",
+        "flags": []
       },
       "story_country_iso3s": [],
-      "evidence_summary": "No full article body was available, so the source was not model-classified.",
-      "reasoning": "No full article body was available, so the source was not model-classified.",
+      "evidence_summary": "The report portrays AI spreading into work and public life, offering useful assistance while raising risks including job losses, misinformation, surveillance, and reduced human influence.",
+      "reasoning": "The report portrays AI spreading into work and public life, offering useful assistance while raising risks including job losses, misinformation, surveillance, and reduced human influence.",
       "relationship_patterns": {
         "mutualism": false,
-        "ai_benefiting_parasitism": false,
+        "ai_benefiting_parasitism": true,
         "human_benefiting_parasitism": false,
         "competition": false
       },
       "public_signals": {
-        "people_gaining": false,
-        "people_losing_ground": false,
-        "mixed_picture": false,
+        "people_gaining": true,
+        "people_losing_ground": true,
+        "mixed_picture": true,
         "not_everyone_benefits": false,
-        "not_clear_yet": true
+        "not_clear_yet": false
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "",
+      "public_takeaway": "The report describes AI-assisted writing, advice, and decisions, but also job displacement, misinformation, surveillance, and shrinking human input; gains and losses are both represented.",
       "multi_label_available": true,
       "distribution_coded": true,
       "signal_provenance": "model_classification",
@@ -10225,28 +10234,21 @@
     {
       "axes": {
         "ai": {
-          "evidence": "The appointment is an institutional announcement; the source states no AI capability, adoption, reach, or limitation.",
-          "direction": "none"
+          "evidence": "",
+          "direction": "unresolved"
         },
         "human": {
-          "evidence": "The source reports Chen Jie’s appointment but describes no human capability, access, benefit, or constraint.",
-          "direction": "none"
+          "evidence": "",
+          "direction": "unresolved"
         },
         "evidence_scope": "written_source",
-        "evidence_types": [
-          "source_representation"
-        ],
+        "evidence_types": [],
         "policy_version": "source_representations_independent_axes_2026_09",
         "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": true,
-        "unresolved_reason": ""
+        "evidence_complete": false,
+        "unresolved_reason": "complete_written_source_unavailable"
       },
-      "relationship_evidence": {
-        "mutualism": "",
-        "competition": "",
-        "ai_benefiting_parasitism": "",
-        "human_benefiting_parasitism": ""
-      },
+      "relationship_evidence": {},
       "relationship_pattern_status": "assessed",
       "event_id": "ab2d8d38-4a65-4832-8090-55db511e13dd",
       "event_title": "Chen Jie served as the first Secretary-General of the World Artificial Intelligence Cooperation Organization (December 21, 2026).",
@@ -10264,49 +10266,47 @@
       ],
       "reviewed": false,
       "review_status": "pending",
-      "configuration": "no_clear_relational_signal",
-      "plain_label": "No clear human-AI relationship is described",
-      "human_experience_type": "neutral",
-      "ai_expressive_role": "neutral",
-      "human_direction": "neutral",
-      "ai_direction": "neutral",
-      "evidence_status": "sufficient",
-      "content_basis": "full_text",
+      "configuration": "insufficient_evidence",
+      "plain_label": "There is not enough source evidence to classify the relationship",
+      "human_experience_type": "unclear",
+      "ai_expressive_role": "unclear",
+      "human_direction": "unclear",
+      "ai_direction": "unclear",
+      "evidence_status": "insufficient",
+      "content_basis": "not_available",
       "evidence_basis_summary": {
         "input_policy": "full_article_body_required_v1",
         "source_count": 1,
-        "body_coverage": "all_sources",
+        "body_coverage": "no_full_body",
         "source_quality": {
           "4c3a1a3a908966b3c0a1f4449adfc40f": {
-            "flags": [],
-            "scope": "written_page",
-            "characters": 940,
-            "body_sha256": "6c281d866b1e9e700ffc44846d197676592e4a84cb5362bed7a8004e3e9566c0",
-            "quality_version": "stored_source_quality_v4",
-            "source_language": "",
-            "usable_complete_body": true,
-            "automated_check_is_not_completeness_certification": true
+            "flags": [
+              "no_usable_complete_body"
+            ],
+            "usable_complete_body": false
           }
         },
         "snippet_sources": 0,
-        "full_text_sources": 1,
+        "full_text_sources": 0,
         "source_fingerprints": {
-          "4c3a1a3a908966b3c0a1f4449adfc40f": "6c281d866b1e9e700ffc44846d197676592e4a84cb5362bed7a8004e3e9566c0"
+          "4c3a1a3a908966b3c0a1f4449adfc40f": null
         },
         "headline_only_sources": 0,
-        "not_available_sources": 0,
+        "not_available_sources": 1,
         "article_summary_sources": 0
       },
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
-        "source_reading_complete": true,
-        "people_evidence": "The source reports Chen Jie’s appointment but describes no human capability, access, benefit, or constraint.",
-        "ai_evidence": "The appointment is an institutional announcement; the source states no AI capability, adoption, reach, or limitation.",
-        "flags": []
+        "source_reading_complete": false,
+        "people_evidence": "",
+        "ai_evidence": "",
+        "flags": [
+          "incomplete_written_source"
+        ]
       },
       "story_country_iso3s": [],
-      "evidence_summary": "The article announces Chen Jie as the organization’s first Secretary-General without describing effects on people or AI systems.",
-      "reasoning": "The article announces Chen Jie as the organization’s first Secretary-General without describing effects on people or AI systems.",
+      "evidence_summary": "No full article body was available, so the source was not model-classified.",
+      "reasoning": "No full article body was available, so the source was not model-classified.",
       "relationship_patterns": {
         "mutualism": false,
         "ai_benefiting_parasitism": false,
@@ -10321,7 +10321,7 @@
         "not_clear_yet": true
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "The source reports Chen Jie’s appointment but describes no human capability, access, benefit, or constraint.",
+      "public_takeaway": "",
       "multi_label_available": true,
       "distribution_coded": true,
       "signal_provenance": "model_classification",
@@ -10656,11 +10656,11 @@
     {
       "axes": {
         "ai": {
-          "evidence": "The article reports possible AI uses and risks, but no specific change in AI capability, adoption, reach, or constraint is established.",
-          "direction": "none"
+          "evidence": "AI is described as having potential to support education and inclusion, while also posing risks; proposed safeguards are calls for action, not existing constraints.",
+          "direction": "mixed"
         },
         "human": {
-          "evidence": "The article describes potential educational and community benefits, alongside risks to children's rights, learning, creativity, mental health, and relationships.",
+          "evidence": "The article describes potential educational and social benefits for children alongside risks to rights, learning, creativity, mental health, and relationships.",
           "direction": "mixed"
         },
         "evidence_scope": "written_source",
@@ -10673,9 +10673,9 @@
         "unresolved_reason": ""
       },
       "relationship_evidence": {
-        "mutualism": "",
+        "mutualism": "The article says well-managed AI could widen children's access to education and connection, while AI systems operate in these areas.",
         "competition": "",
-        "ai_benefiting_parasitism": "",
+        "ai_benefiting_parasitism": "The article reports risks to children's rights, knowledge retention, and critical thinking as AI becomes more present in their lives.",
         "human_benefiting_parasitism": ""
       },
       "relationship_pattern_status": "assessed",
@@ -10698,9 +10698,9 @@
       "configuration": "ambiguous_relational_signal",
       "plain_label": "A relationship is suggested, but its direction is unclear",
       "human_experience_type": "unclear",
-      "ai_expressive_role": "neutral",
+      "ai_expressive_role": "unclear",
       "human_direction": "mixed",
-      "ai_direction": "neutral",
+      "ai_direction": "mixed",
       "evidence_status": "sufficient",
       "content_basis": "full_text",
       "evidence_basis_summary": {
@@ -10711,8 +10711,8 @@
           "ef15372e6c6db312cb8203852b625feb": {
             "flags": [],
             "scope": "written_page",
-            "characters": 963,
-            "body_sha256": "82c80b1e26af8b93570538515fad006312c809d4d33606a1bdcd52bcff29018b",
+            "characters": 1071,
+            "body_sha256": "8ff4bb9a6e46dd8ff8f2770f1ddf19e7e5897effbb83d47dce0944bd77012ce8",
             "quality_version": "stored_source_quality_v4",
             "source_language": "",
             "usable_complete_body": true,
@@ -10722,7 +10722,7 @@
         "snippet_sources": 0,
         "full_text_sources": 1,
         "source_fingerprints": {
-          "ef15372e6c6db312cb8203852b625feb": "82c80b1e26af8b93570538515fad006312c809d4d33606a1bdcd52bcff29018b"
+          "ef15372e6c6db312cb8203852b625feb": "8ff4bb9a6e46dd8ff8f2770f1ddf19e7e5897effbb83d47dce0944bd77012ce8"
         },
         "headline_only_sources": 0,
         "not_available_sources": 0,
@@ -10731,16 +10731,16 @@
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
         "source_reading_complete": true,
-        "people_evidence": "The article describes potential educational and community benefits, alongside risks to children's rights, learning, creativity, mental health, and relationships.",
-        "ai_evidence": "The article reports possible AI uses and risks, but no specific change in AI capability, adoption, reach, or constraint is established.",
+        "people_evidence": "The article describes potential educational and social benefits for children alongside risks to rights, learning, creativity, mental health, and relationships.",
+        "ai_evidence": "AI is described as having potential to support education and inclusion, while also posing risks; proposed safeguards are calls for action, not existing constraints.",
         "flags": []
       },
       "story_country_iso3s": [],
-      "evidence_summary": "A UN human-rights official says AI could help children but may also threaten their rights and development, and calls for safeguards and children's participation.",
-      "reasoning": "A UN human-rights official says AI could help children but may also threaten their rights and development, and calls for safeguards and children's participation.",
+      "evidence_summary": "The UN human rights chief says AI could help children but also threaten their rights and development without safeguards.",
+      "reasoning": "The UN human rights chief says AI could help children but also threaten their rights and development without safeguards.",
       "relationship_patterns": {
-        "mutualism": false,
-        "ai_benefiting_parasitism": false,
+        "mutualism": true,
+        "ai_benefiting_parasitism": true,
         "human_benefiting_parasitism": false,
         "competition": false
       },
@@ -10752,7 +10752,7 @@
         "not_clear_yet": false
       },
       "distribution_signal": "not_shown",
-      "public_takeaway": "The article describes potential educational and community benefits, alongside risks to children's rights, learning, creativity, mental health, and relationships.",
+      "public_takeaway": "The article describes potential educational and social benefits for children alongside risks to rights, learning, creativity, mental health, and relationships.",
       "multi_label_available": true,
       "distribution_coded": true,
       "signal_provenance": "model_classification",
@@ -11576,21 +11576,28 @@
     {
       "axes": {
         "ai": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "The article describes established AI adoption and commercial reach, alongside compliance uncertainty, but the proposed law's effects on AI operators are not yet known.",
+          "direction": "mixed"
         },
         "human": {
-          "evidence": "",
-          "direction": "unresolved"
+          "evidence": "The article describes existing protections and clearer boundaries, but also burdens on smaller firms and uncertainty for users; effects of the proposed law remain unsettled.",
+          "direction": "mixed"
         },
         "evidence_scope": "written_source",
-        "evidence_types": [],
+        "evidence_types": [
+          "source_representation"
+        ],
         "policy_version": "source_representations_independent_axes_2026_09",
         "schema_version": "aieo_independent_directions_v2",
-        "evidence_complete": false,
-        "unresolved_reason": "complete_written_source_unavailable"
+        "evidence_complete": true,
+        "unresolved_reason": ""
       },
-      "relationship_evidence": {},
+      "relationship_evidence": {
+        "mutualism": "The article says clear, shared rules could reduce uncertainty for AI firms while supporting users and the wider market, but presents this as a possible value of the proposed law.",
+        "competition": "",
+        "ai_benefiting_parasitism": "",
+        "human_benefiting_parasitism": ""
+      },
       "relationship_pattern_status": "assessed",
       "event_id": "c4a40bb6-bedd-417d-b6db-6556d7dab780",
       "event_title": "After three years of deliberation, China's \"Artificial Intelligence Law\" is moving toward review.",
@@ -11608,62 +11615,68 @@
       ],
       "reviewed": false,
       "review_status": "pending",
-      "configuration": "insufficient_evidence",
-      "plain_label": "There is not enough source evidence to classify the relationship",
+      "configuration": "ambiguous_relational_signal",
+      "plain_label": "A relationship is suggested, but its direction is unclear",
       "human_experience_type": "unclear",
       "ai_expressive_role": "unclear",
-      "human_direction": "unclear",
-      "ai_direction": "unclear",
-      "evidence_status": "insufficient",
-      "content_basis": "not_available",
+      "human_direction": "mixed",
+      "ai_direction": "mixed",
+      "evidence_status": "sufficient",
+      "content_basis": "full_text",
       "evidence_basis_summary": {
         "input_policy": "full_article_body_required_v1",
         "source_count": 1,
-        "body_coverage": "no_full_body",
+        "body_coverage": "all_sources",
         "source_quality": {
           "84a709da0d766be111add5af967f934d": {
-            "flags": [
-              "no_usable_complete_body"
-            ],
-            "usable_complete_body": false
+            "flags": [],
+            "scope": "written_page",
+            "characters": 6585,
+            "body_sha256": "3da13ad3f0df01df30915995b0ba7c95da8e58dda4f5e808d52cb1f4f02267bc",
+            "quality_version": "stored_source_quality_v4",
+            "source_language": "",
+            "usable_complete_body": true,
+            "automated_check_is_not_completeness_certification": true
           }
         },
         "snippet_sources": 0,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "source_fingerprints": {
-          "84a709da0d766be111add5af967f934d": null
+          "84a709da0d766be111add5af967f934d": "3da13ad3f0df01df30915995b0ba7c95da8e58dda4f5e808d52cb1f4f02267bc"
         },
         "headline_only_sources": 0,
-        "not_available_sources": 1,
+        "not_available_sources": 0,
         "article_summary_sources": 0
       },
       "classification_audit": {
         "schema_version": "aieo_directional_evidence_audit_v2",
-        "source_reading_complete": false,
-        "people_evidence": "",
-        "ai_evidence": "",
-        "flags": [
-          "incomplete_written_source"
-        ]
+        "source_reading_complete": true,
+        "people_evidence": "The article describes existing protections and clearer boundaries, but also burdens on smaller firms and uncertainty for users; effects of the proposed law remain unsettled.",
+        "ai_evidence": "The article describes established AI adoption and commercial reach, alongside compliance uncertainty, but the proposed law's effects on AI operators are not yet known.",
+        "flags": []
       },
-      "story_country_iso3s": [],
-      "evidence_summary": "No full article body was available, so the source was not model-classified.",
-      "reasoning": "No full article body was available, so the source was not model-classified.",
+      "story_country_iso3s": [
+        "CHN",
+        "USA",
+        "FRA"
+      ],
+      "evidence_summary": "China's proposed comprehensive AI law is moving toward review, with potential to clarify fragmented rules, but its eventual effects on users and AI companies remain uncertain.",
+      "reasoning": "China's proposed comprehensive AI law is moving toward review, with potential to clarify fragmented rules, but its eventual effects on users and AI companies remain uncertain.",
       "relationship_patterns": {
-        "mutualism": false,
+        "mutualism": true,
         "ai_benefiting_parasitism": false,
         "human_benefiting_parasitism": false,
         "competition": false
       },
       "public_signals": {
-        "people_gaining": false,
-        "people_losing_ground": false,
-        "mixed_picture": false,
-        "not_everyone_benefits": false,
-        "not_clear_yet": true
+        "people_gaining": true,
+        "people_losing_ground": true,
+        "mixed_picture": true,
+        "not_everyone_benefits": true,
+        "not_clear_yet": false
       },
-      "distribution_signal": "not_shown",
-      "public_takeaway": "",
+      "distribution_signal": "unequal",
+      "public_takeaway": "The article describes existing protections and clearer boundaries, but also burdens on smaller firms and uncertainty for users; effects of the proposed law remain unsettled.",
       "multi_label_available": true,
       "distribution_coded": true,
       "signal_provenance": "model_classification",
@@ -14819,27 +14832,27 @@
     "human": {
       "gain": 21,
       "loss": 8,
-      "mixed": 16,
-      "none": 18,
-      "unresolved": 74
+      "mixed": 18,
+      "none": 17,
+      "unresolved": 73
     },
     "ai": {
-      "gain": 44,
+      "gain": 45,
       "loss": 3,
-      "mixed": 5,
-      "none": 11,
-      "unresolved": 74
+      "mixed": 7,
+      "none": 9,
+      "unresolved": 73
     },
-    "evidence_complete": 63,
+    "evidence_complete": 64,
     "counting_rule": "Each axis partitions the same records. Mixed is one category. The two axes are not added together."
   },
   "direction_policy_version": "source_representations_independent_axes_2026_09",
   "classification_scope": {
     "unit": "development",
     "total": 137,
-    "complete_written_sources": 63,
-    "incomplete_written_sources": 74,
+    "complete_written_sources": 64,
+    "incomplete_written_sources": 73,
     "legacy_configuration_note": "Legacy single-label fields are retained for compatibility; independent axis categories are authoritative under the current policy."
   },
-  "content_sha256": "898f6b99f197c80b63e46c18e9ac6f010621ab3917b249aaaf21cef633c2f5d7"
+  "content_sha256": "a0d896398ccf1f5451d8f96d6248be85fe5e2d8eee091fa2a5905373185615f1"
 }

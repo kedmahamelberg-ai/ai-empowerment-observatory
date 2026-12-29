@@ -1,6 +1,6 @@
 {
   "schema_version": "aieo_relationship_evidence_audit_v1",
-  "generated_at": "2026-12-28T20:48:08.475060Z",
+  "generated_at": "2026-12-29T11:48:01.863603Z",
   "release_id": "2026-W52",
   "period_start": "2026-12-21",
   "period_end": "2026-12-27",
@@ -19,23 +19,23 @@
     "primary_outcome_counts": {
       "benefit_shown": 21,
       "downside_shown": 8,
-      "benefit_and_downside": 16,
-      "no_clear_people_change": 18,
-      "too_little_evidence": 74
+      "benefit_and_downside": 18,
+      "no_clear_people_change": 17,
+      "too_little_evidence": 73
     },
-    "uneven_effect_count": 9,
+    "uneven_effect_count": 10,
     "body_coverage_counts": {
-      "all_sources": 57,
+      "all_sources": 58,
       "complete_written_source": 4,
-      "no_full_body": 74,
+      "no_full_body": 73,
       "some_sources": 2
     },
     "reported_body_coverage_counts": {
-      "complete_written_source": 63,
-      "incomplete_written_source": 74
+      "complete_written_source": 64,
+      "incomplete_written_source": 73
     },
     "audit_flag_counts": {
-      "insufficient_evidence": 74
+      "insufficient_evidence": 73
     },
     "plain_language_note": "The five primary outcome counts add up to the weekly total. An uneven effect is a separate detail that can overlap with any outcome."
   },
@@ -686,39 +686,41 @@
       "event_id": "c4a40bb6-bedd-417d-b6db-6556d7dab780",
       "title": "After three years of deliberation, China's \"Artificial Intelligence Law\" is moving toward review.",
       "date": "2026-12-22",
-      "primary_outcome": "too_little_evidence",
-      "primary_outcome_label": "Too little evidence",
-      "uneven_effect_noted": false,
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
+      "uneven_effect_noted": true,
       "classification": {
-        "content_basis": "not_available",
-        "evidence_status": "insufficient",
+        "content_basis": "full_text",
+        "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "insufficient_evidence",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
-          "source_reading_complete": false,
-          "people_evidence": "",
-          "ai_evidence": "",
-          "flags": [
-            "incomplete_written_source"
-          ]
+          "source_reading_complete": true,
+          "people_evidence": "The article describes existing protections and clearer boundaries, but also burdens on smaller firms and uncertainty for users; effects of the proposed law remain unsettled.",
+          "ai_evidence": "The article describes established AI adoption and commercial reach, alongside compliance uncertainty, but the proposed law's effects on AI operators are not yet known.",
+          "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article not available",
+        "label": "Full article used for every source",
         "source_count": 1,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "no_full_body"
+        "body_coverage": "all_sources"
       },
       "source_markets": [
         "CHN"
       ],
-      "story_country_iso3s": [],
+      "story_country_iso3s": [
+        "CHN",
+        "USA",
+        "FRA"
+      ],
       "sources": [
         {
           "article_id": "84a709da0d766be111add5af967f934d",
@@ -732,9 +734,7 @@
           ]
         }
       ],
-      "audit_flags": [
-        "insufficient_evidence"
-      ]
+      "audit_flags": []
     },
     {
       "event_id": "df253955-4524-47d5-8d16-9428d3bf59f2",
@@ -2370,32 +2370,34 @@
       "event_id": "ab2d8d38-4a65-4832-8090-55db511e13dd",
       "title": "Chen Jie served as the first Secretary-General of the World Artificial Intelligence Cooperation Organization (December 21, 2026).",
       "date": "2026-12-21",
-      "primary_outcome": "no_clear_people_change",
-      "primary_outcome_label": "No clear change for people",
+      "primary_outcome": "too_little_evidence",
+      "primary_outcome_label": "Too little evidence",
       "uneven_effect_noted": false,
       "classification": {
-        "content_basis": "full_text",
-        "evidence_status": "sufficient",
+        "content_basis": "not_available",
+        "evidence_status": "insufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "no_clear_relational_signal",
+        "configuration": "insufficient_evidence",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
-          "source_reading_complete": true,
-          "people_evidence": "The source reports Chen Jie’s appointment but describes no human capability, access, benefit, or constraint.",
-          "ai_evidence": "The appointment is an institutional announcement; the source states no AI capability, adoption, reach, or limitation.",
-          "flags": []
+          "source_reading_complete": false,
+          "people_evidence": "",
+          "ai_evidence": "",
+          "flags": [
+            "incomplete_written_source"
+          ]
         }
       },
       "body_evidence": {
-        "label": "Full article used for every source",
+        "label": "Full article not available",
         "source_count": 1,
-        "full_text_sources": 1,
+        "full_text_sources": 0,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "all_sources"
+        "body_coverage": "no_full_body"
       },
       "source_markets": [
         "CHN"
@@ -2414,7 +2416,9 @@
           ]
         }
       ],
-      "audit_flags": []
+      "audit_flags": [
+        "insufficient_evidence"
+      ]
     },
     {
       "event_id": "86997c06-30da-4c62-8699-fd7a09007599",
@@ -3441,8 +3445,8 @@
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
           "source_reading_complete": true,
-          "people_evidence": "The article describes potential educational and community benefits, alongside risks to children's rights, learning, creativity, mental health, and relationships.",
-          "ai_evidence": "The article reports possible AI uses and risks, but no specific change in AI capability, adoption, reach, or constraint is established.",
+          "people_evidence": "The article describes potential educational and social benefits for children alongside risks to rights, learning, creativity, mental health, and relationships.",
+          "ai_evidence": "AI is described as having potential to support education and inclusion, while also posing risks; proposed safeguards are calls for action, not existing constraints.",
           "flags": []
         }
       },
@@ -4170,34 +4174,32 @@
       "event_id": "982cdb0b-e943-4b6e-9027-4bc094ea9515",
       "title": "Lander Report: Challenges in governing the distributed AI ecosystem",
       "date": "2026-12-27",
-      "primary_outcome": "too_little_evidence",
-      "primary_outcome_label": "Too little evidence",
+      "primary_outcome": "benefit_and_downside",
+      "primary_outcome_label": "Both benefit and downside shown",
       "uneven_effect_noted": false,
       "classification": {
-        "content_basis": "not_available",
-        "evidence_status": "insufficient",
+        "content_basis": "full_text",
+        "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "insufficient_evidence",
+        "configuration": "ambiguous_relational_signal",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
-          "source_reading_complete": false,
-          "people_evidence": "",
-          "ai_evidence": "",
-          "flags": [
-            "incomplete_written_source"
-          ]
+          "source_reading_complete": true,
+          "people_evidence": "The report describes AI-assisted writing, advice, and decisions, but also job displacement, misinformation, surveillance, and shrinking human input; gains and losses are both represented.",
+          "ai_evidence": "AI is explicitly used across everyday tasks and organizations, and its distribution and capabilities are described as expanding across models and agents.",
+          "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article not available",
+        "label": "Full article used for every source",
         "source_count": 1,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "no_full_body"
+        "body_coverage": "all_sources"
       },
       "source_markets": [
         "CHN"
@@ -4216,9 +4218,7 @@
           ]
         }
       ],
-      "audit_flags": [
-        "insufficient_evidence"
-      ]
+      "audit_flags": []
     },
     {
       "event_id": "c5d51c42-573c-4109-9086-72a0f8379c99",
