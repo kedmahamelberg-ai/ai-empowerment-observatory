@@ -89,3 +89,18 @@ def verified_access_gate(row: dict[str, Any]) -> bool:
     result = assess_body(row)
     return bool(result["body_sha256"] and result["body_sha256"] == row.get("text_sha256")
                 and {"access_gate_recorded", "subscriber_preview_or_access_gate"}.intersection(result["flags"]))
+
+
+
+def verified_navigation_only(row: dict[str, Any]) -> bool:
+    """Confirm an intact directory snapshot, never an abbreviated article."""
+    result = assess_body(row)
+    if (result["flags"] != ["ministry_navigation_only"]
+            or result["body_sha256"] != row.get("text_sha256")):
+        return False
+    lines = [line.strip() for line in row["body_text"].splitlines() if line.strip()]
+    return (len(lines) >= 40 and lines[0] in {"相关链接：", "相关链接:"}
+            and lines[-1] == "- 干部考录"
+            and "- 驻外机构" in lines and "- 外交新媒体" in lines
+            and all(re.fullmatch(r"(?:- )?[\u3400-\u9fff—：:]{1,32}", line)
+                    for line in lines))
