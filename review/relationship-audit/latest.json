@@ -1,6 +1,6 @@
 {
   "schema_version": "aieo_relationship_evidence_audit_v1",
-  "generated_at": "2026-12-29T16:48:52.830466Z",
+  "generated_at": "2026-12-30T11:16:34.808264Z",
   "release_id": "2026-W52",
   "period_start": "2026-12-21",
   "period_end": "2026-12-27",
@@ -17,25 +17,25 @@
   "summary": {
     "development_count": 137,
     "primary_outcome_counts": {
-      "benefit_shown": 21,
+      "benefit_shown": 22,
       "downside_shown": 8,
       "benefit_and_downside": 18,
       "no_clear_people_change": 17,
-      "too_little_evidence": 73
+      "too_little_evidence": 72
     },
     "uneven_effect_count": 10,
     "body_coverage_counts": {
-      "all_sources": 58,
+      "all_sources": 59,
       "complete_written_source": 4,
-      "no_full_body": 73,
+      "no_full_body": 72,
       "some_sources": 2
     },
     "reported_body_coverage_counts": {
-      "complete_written_source": 64,
-      "incomplete_written_source": 73
+      "complete_written_source": 65,
+      "incomplete_written_source": 72
     },
     "audit_flag_counts": {
-      "insufficient_evidence": 73
+      "insufficient_evidence": 72
     },
     "plain_language_note": "The five primary outcome counts add up to the weekly total. An uneven effect is a separate detail that can overlap with any outcome."
   },
@@ -3796,34 +3796,32 @@
       "event_id": "da6b948e-0a3d-40cb-a4b4-60531162d9ad",
       "title": "Humanism and Artificial Intelligence",
       "date": "2026-12-27",
-      "primary_outcome": "too_little_evidence",
-      "primary_outcome_label": "Too little evidence",
+      "primary_outcome": "benefit_shown",
+      "primary_outcome_label": "Clear benefit shown",
       "uneven_effect_noted": false,
       "classification": {
-        "content_basis": "not_available",
-        "evidence_status": "insufficient",
+        "content_basis": "full_text",
+        "evidence_status": "sufficient",
         "reviewed": false,
         "review_status": "pending",
-        "configuration": "insufficient_evidence",
+        "configuration": "mutualism",
         "model_confidence": null,
         "classification_audit": {
           "schema_version": "aieo_directional_evidence_audit_v2",
-          "source_reading_complete": false,
-          "people_evidence": "",
-          "ai_evidence": "",
-          "flags": [
-            "incomplete_written_source"
-          ]
+          "source_reading_complete": true,
+          "people_evidence": "The author argues AI could enable collective deliberation and decision-making at a scale previously materially impossible, while noting these are potential benefits.",
+          "ai_evidence": "AI is described as an existing scientific achievement used to process information, with potential applications in research, education, and coordination.",
+          "flags": []
         }
       },
       "body_evidence": {
-        "label": "Full article not available",
+        "label": "Full article used for every source",
         "source_count": 1,
-        "full_text_sources": 0,
+        "full_text_sources": 1,
         "summary_sources": 0,
         "snippet_sources": 0,
         "headline_only_sources": 0,
-        "body_coverage": "no_full_body"
+        "body_coverage": "all_sources"
       },
       "source_markets": [
         "CAN"
@@ -3842,9 +3840,7 @@
           ]
         }
       ],
-      "audit_flags": [
-        "insufficient_evidence"
-      ]
+      "audit_flags": []
     },
     {
       "event_id": "fa1bf885-9540-4b77-a7fa-62462757acd4",
