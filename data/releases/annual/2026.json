@@ -2,13 +2,13 @@
   "schema_version": "aieo_period_summary_v1.1",
   "period_id": "2026",
   "period_type": "annual",
-  "status": "accumulating",
+  "status": "complete",
   "period_start": "2026-01-01",
   "period_end": "2026-12-31",
   "observed_week_start": "2026-08-10",
   "observed_week_end": "2026-12-27",
-  "generated_at": "2026-12-27T20:02:26.826665Z",
-  "revision": 24,
+  "generated_at": "2027-01-01T11:49:03.800537Z",
+  "revision": 25,
   "weekly_release_ids": [
     "2026-W33",
     "2026-W34",
@@ -136,7 +136,7 @@
   },
   "story": "AIEO observed 2783 newly published AI-news articles. They represented 2602 new developments and 29 appearances of developments already in memory.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
-  "revision_reason": "A newly completed weekly release was added to this period.",
+  "revision_reason": "Accepted reconciliation changed the period-level event or attention history.",
   "revision_history": [
     {
       "revision": 2,
@@ -557,8 +557,35 @@
         "2026-W51": 2,
         "2026-W52": 1
       }
+    },
+    {
+      "revision": 25,
+      "changed_at": "2027-01-01T11:49:03.800537Z",
+      "reason": "Accepted reconciliation changed the period-level event or attention history.",
+      "weekly_revisions": {
+        "2026-W33": 22,
+        "2026-W34": 20,
+        "2026-W35": 21,
+        "2026-W36": 17,
+        "2026-W37": 16,
+        "2026-W38": 15,
+        "2026-W39": 14,
+        "2026-W40": 14,
+        "2026-W41": 12,
+        "2026-W42": 11,
+        "2026-W43": 10,
+        "2026-W44": 9,
+        "2026-W45": 8,
+        "2026-W46": 7,
+        "2026-W47": 6,
+        "2026-W48": 5,
+        "2026-W49": 4,
+        "2026-W50": 4,
+        "2026-W51": 2,
+        "2026-W52": 1
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/annual/archive/2026/revision-23.json",
-  "content_sha256": "27b0a7ee02d7bcc1d63f95020a7bf30ededa010e24e8d26710025a7591b8f1aa"
+  "previous_revision_path": "/data/releases/annual/archive/2026/revision-24.json",
+  "content_sha256": "4573d0378f169c4a5dd50b56ae1562d4e7d49036048e3cda488856e520a938e1"
 }

@@ -2,13 +2,13 @@
   "schema_version": "aieo_period_summary_v1.1",
   "period_id": "2026-Q4",
   "period_type": "quarterly",
-  "status": "accumulating",
+  "status": "complete",
   "period_start": "2026-10-01",
   "period_end": "2026-12-31",
   "observed_week_start": "2026-09-28",
   "observed_week_end": "2026-12-27",
-  "generated_at": "2026-12-27T20:02:26.874095Z",
-  "revision": 16,
+  "generated_at": "2027-01-01T11:49:03.816704Z",
+  "revision": 17,
   "weekly_release_ids": [
     "2026-W40",
     "2026-W41",
@@ -115,7 +115,7 @@
   },
   "story": "AIEO observed 1855 newly published AI-news articles. They represented 1753 new developments and 27 appearances of developments already in memory.",
   "disclosure": "Distinct events are deduplicated across the full period by effective event ID. Recurring appearances remain in the Attention view and are not counted as new developments.",
-  "revision_reason": "A newly completed weekly release was added to this period.",
+  "revision_reason": "Accepted reconciliation changed the period-level event or attention history.",
   "revision_history": [
     {
       "revision": 2,
@@ -336,8 +336,28 @@
         "2026-W51": 2,
         "2026-W52": 1
       }
+    },
+    {
+      "revision": 17,
+      "changed_at": "2027-01-01T11:49:03.816704Z",
+      "reason": "Accepted reconciliation changed the period-level event or attention history.",
+      "weekly_revisions": {
+        "2026-W40": 14,
+        "2026-W41": 12,
+        "2026-W42": 11,
+        "2026-W43": 10,
+        "2026-W44": 9,
+        "2026-W45": 8,
+        "2026-W46": 7,
+        "2026-W47": 6,
+        "2026-W48": 5,
+        "2026-W49": 4,
+        "2026-W50": 4,
+        "2026-W51": 2,
+        "2026-W52": 1
+      }
     }
   ],
-  "previous_revision_path": "/data/releases/quarterly/archive/2026-Q4/revision-15.json",
-  "content_sha256": "098ce3ae74ad0ca02958adf0be7d235ec4df306601e464fc2a7f407d9265d79d"
+  "previous_revision_path": "/data/releases/quarterly/archive/2026-Q4/revision-16.json",
+  "content_sha256": "e6d9a8728d89f04c13c7486b4952ebc12a0a2e00412c7e928ed3f67a0033c3b8"
 }
