@@ -350,6 +350,39 @@
       ],
       "reviewed_at": "2026-11-30",
       "review_basis": "Exact 2026-11-28 Maui Now original and LSBR digest identity verified against Observatory event/article rows, matching date, event slug and discovery thumbnail."
+    },
+    {
+      "decision_id": "w51-2026-12-16-gemini-titanium",
+      "status": "accepted",
+      "event_a_id": "03760f38-bda3-42a7-924f-45e7b2b6e603",
+      "event_b_id": "efce3b09-b385-4c3c-a533-4925e79cadb6",
+      "relationship": "same_event",
+      "canonical_event_id": "03760f38-bda3-42a7-924f-45e7b2b6e603",
+      "confidence": 1,
+      "reason": "CyberScoop and Infosecurity Magazine report the same launch of Google Gemini Titanium for cyber defense. Both cite the same Google announcement for the restricted-access model.",
+      "evidence_urls": [
+        "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon",
+        "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      ],
+      "reviewed_at": "2026-12-20",
+      "review_basis": "Owner reviewed this pair for 2026-W51 and explicitly chose to count both reports as one event while retaining both sources."
+    },
+    {
+      "decision_id": "w51-2026-12-16-cornell-superconductors",
+      "status": "accepted",
+      "event_a_id": "2d4ae1c1-f371-48b9-a742-8a8788636b4a",
+      "event_b_id": "9f85c9ff-6aaf-443a-b95a-4d53b419f87c",
+      "relationship": "same_event",
+      "canonical_event_id": "2d4ae1c1-f371-48b9-a742-8a8788636b4a",
+      "confidence": 1,
+      "reason": "Cornell Chronicle and Phys.org report the same AI-guided discovery of superconducting materials on 16 December. Both have the same headline and describe the same predictive model, lab validation and public research tool.",
+      "evidence_urls": [
+        "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors",
+        "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html"
+      ],
+      "reviewed_at": "2026-12-20",
+      "review_basis": "Owner reviewed this pair for 2026-W51 and explicitly chose to count both reports as one event while retaining both sources."
     }
   ]
 }
